@@ -1,39 +1,183 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+    "resumo": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
+    "data": "2026-11-28T12:49:44.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Qual é a pronúncia correta dos vinhos estrangeiros?",
-    "resumo": "A Europa é o berço do vinho, então nada mais natural que os nomes de uvas, regiões e propriedades mais famosos do mundo sejam franceses, espanhóis ou italianos, por exemplo. Para os apreciadores monoglotas, talvez a maioria, seja complicado ler chardonnay em um rótulo de vinho branco e pronunciar “xardoné”, para ficar em uma uva internaci",
-    "link": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/11/28/qual-e-a-pronuncia-correta-dos-vinhos-estrangeiros.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/U3KKM9SpZKHaKDbYlwdhGG16Hyc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Z/hNt1NJQLWxBsOhTc3GBA/capa-caldora-montepulciano-d-abruzzo-doc-424px.jpg",
+    "titulo": "Justiça de SP condena Tuta, chefe do PCC, a 18 anos de prisão por lavagem de dinheiro e organização criminosa",
+    "resumo": "Tuta, Chefe do PCC apontado como sucessor de Marcola havia sido preso na Bolívia Cedidas por Ariel Melgar/El Deber A Justiça de São Paulo condenou Marcos Roberto de Almeida, conhecido como Tuta e apontado como um dos chefes da facção criminosa Primeiro Comando da Capital (PCC), a 18 anos, nove meses e dez dias de prisão pelos crimes de or",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/28/justica-de-sp-condena-tuta-chefe-do-pcc-a-18-anos-de-prisao-por-lavagem-de-dinheiro-e-organizacao-criminosa.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/vIg6aiVOZrbeaK7DF2LvIJoJQyc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Y/T/3ZDxJdToynM83Kh0jiBQ/captura-de-tela-2025-05-17-155354.png",
+    "data": "2026-11-28T12:43:23.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ação de cidadania oferece serviços jurídicos e de saúde neste sábado, 28, em Belém",
+    "resumo": "Material médico usado por equipes de atendimento à saúde, como estetoscópio. CC0 Public Domain/Divulgação O Tribunal de Justiça do Pará e instituições parceiras realizam neste sábado (28) uma ação de Cidadania na paróquia de São Miguel Arcanjo, no bairro da Cremação, em Belém. O atendimento ocorre até 12h, na avenida Alcindo Cacela, númer",
+    "link": "https://g1.globo.com/pa/para/noticia/2026/11/28/acao-de-cidadania-oferece-servicos-juridicos-e-de-saude-neste-sabado-28-em-belem.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/DE52j5rtKaFMUDMz2HHRCIYyZ8g=/s.glbimg.com/jo/g1/f/original/2016/05/16/plano.jpg",
+    "data": "2026-11-28T12:41:31.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Motociclista morre após tentar atravessar rodovia e bater em carreta na BR-364 em Várzea Grande",
+    "resumo": "Motociclista morreu após colisão com carreta na BR-364, em Várzea Grande Deletran Um motociclista identificado como Luan Henrique Teixeira da Silva de Almeida, morreu após a motocicleta que conduzia bater com uma carreta durante uma tentativa de travessia da BR-364, no km 515, em Várzea Grande, região metropolitana de Cuiabá, nesta sexta-",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/11/28/motociclista-morre-apos-tentar-atravessar-rodovia-e-bater-em-carreta-na-br-364-em-varzea-grande.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/-9mY5jyrbjPHR4eij08syoNTctc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/t/kYClv9RwWIxn3EDXvrBA/enem-3-.jpg",
+    "data": "2026-11-28T12:41:21.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Governo prorroga subvenção ao diesel por mais 30 dias",
+    "resumo": "Gasolina combustível etanol diesel posto de combustíveis bomba Marcelo Camargo/Agência Brasil O Ministério da Fazenda prorrogou a chamada subvenção ao diesel, ou seja, um tipo de subsídio, por mais 30 dias. Portaria assinada pelo titular da pasta nessa sexta-feira (27), o ministro Dario Durigan, manteve em R$ 2,12 a subvenção para manter ",
+    "link": "https://g1.globo.com/economia/noticia/2026/11/28/governo-prorroga-subvencao-ao-diesel-por-mais-30-dias.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/UzKZPNMt7TIiJ9x4DcsAN7uhhCg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/O/z/rlDXVBRl2CHROoKUWBeA/fiscalizacao-postos-de-combustivel-mcamgo-abr-150320211818.webp",
+    "data": "2026-11-28T12:40:37.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Manausprev orienta candidatos a consultar locais de prova de concurso com 18,9 mil inscritos",
+    "resumo": "Fachada da Manaus Previdência Divulgação/Manaus Previdência Os 18.904 candidatos inscritos no concurso da Manaus Previdência (Manausprev) devem consultar os locais de prova para o exame marcado para o dia 6 de dezembro, em Manaus. A informação está disponível no Cartão Informativo, enviado por e-mail e publicado no site da Fundação Carlos",
+    "link": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/11/28/manausprev-orienta-candidatos-a-consultar-locais-de-prova-de-concurso-com-189-mil-inscritos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/9t032iqsh-bug4DHhY69ZfBH7vE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/f/ZDj9n1RPmZwX6OKrT5cA/fachada-da-manaus-previdencia-foto-divulgacao-manausprev.jpg",
+    "data": "2026-11-28T12:37:45.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Argentina's bid to stop Falklands oil drilling rejected",
+    "resumo": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+    "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+    "data": "2026-11-28T12:36:59.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Taiwan opposition party wins re-election in Taipei mayoral race",
+    "resumo": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
+    "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-28T12:36:19.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Responsáveis por lojas de shoppings de Salvador são suspeitos de anunciar falsas ofertas na Black Friday",
+    "resumo": "Polícia Civil da Bahia realiza operação. Ascom Polícia Civil da Bahia Responsáveis por três lojas em shoppings de Salvador foram conduzidos à delegacia para prestar esclarecimentos após serem considerados suspeitos de anunciar falsos descontos na Black Friday. A Polícia Civil realizou ao longo da sexta-feira (27) a Operação Black Friday, ",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/11/28/responsaveis-por-lojas-de-shoppings-de-salvador-sao-suspeitos-de-anunciar-falsas-ofertas-na-black-friday.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/HR8ZDSs7ncJp67z43mje8xxrAig=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/h/d/eXwi8iRqeDAhFSv39vqw/img-3701.jpg",
+    "data": "2026-11-28T12:36:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: MG1 de sábado, 28 de novembro de 2026",
+    "resumo": "Assista aos vídeos das principais notícias de Minas Gerais.",
+    "link": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-sabado-28-de-novembro-de-2026.ghtml",
+    "imagem": null,
+    "data": "2026-11-28T12:31:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: DF2 de sexta-feira, 27 de novembro de 2026",
+    "resumo": "Veja as reportagens do telejornal com as notícias do DF.",
+    "link": "https://g1.globo.com/df/distrito-federal/videos-df2/playlist/videos-df2-de-sexta-feira-27-de-novembro-de-2026.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gFT7E-jEh_hd6qSfRWFX9t_Dj5E=/s01.video.glbimg.com/deo/vi/84/87/15288784",
+    "data": "2026-11-28T12:30:19.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Tribunal internacional barra tentativa da Argentina de impedir exploração de petróleo nas Ilhas Malvinas",
+    "resumo": "Ilhas Malvinas pertencem ao Reino Unido, mas é disputada pela Argentina. Países se envolveram em uma guerra pelo domínio territorial da região. Ricardo Mazalan / AP Photo/Ricardo Mazalan A tentativa da Argentina de bloquear temporariamente a exploração de petróleo nas águas próximas às Ilhas Malvinas, controladas pelo Reino Unido, foi rej",
+    "link": "https://g1.globo.com/mundo/noticia/2026/11/28/argentina-perde-tentativa-de-barrar-exploracao-de-petroleo-nas-ilhas-malvinas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/8fbnZiCP7MV4qG9CIdvYt2XIKlk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/K/ep15cEQwAwT46Qq2GGvQ/ap26332438429311.jpg",
+    "data": "2026-11-28T12:29:08.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Dia do Evangélico: veja o que abre e o que fecha em Alagoas na segunda-feira (30)",
+    "resumo": "Dia do Evangélico Freepik O feriado do Dia do Evangélico, celebrado nesta segunda-feira (30), vai alterar o funcionamento de serviços públicos e estabelecimentos comerciais em Alagoas. Unidades de saúde e Correios estarão fechados, enquanto bancos, comércio, shoppings e trens funcionarão normalmente. 📱Participe do canal do g1 Alagoas O P",
+    "link": "https://g1.globo.com/al/alagoas/noticia/2026/11/28/dia-do-evangelico-veja-o-que-abre-e-o-que-fecha-em-alagoas-na-segunda-feira-30.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/OGjbuIErtjidWgcdwLehVQ7sVZ4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/4/6Kra6iT8KCHpLaClLbNw/crop-student-reading-book-park.jpg",
+    "data": "2026-11-28T12:28:22.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Operação autua mais de 10 estabelecimentos por irregularidades durante a Black Friday, em João Pessoa",
+    "resumo": "MP-Procon autua 12 estabelecimentos durante fiscalização da Black Friday em João Pessoa Reprodução / MPPPB O Ministério Público da Paraíba (MPPB), por meio do MP-Procon, autuou 12 estabelecimentos comerciais durante uma fiscalização da Black Friday 2026, realizada na sexta-feira (27), em João Pessoa. Ao todo, 13 lojas foram fiscalizadas, ",
+    "link": "https://g1.globo.com/pb/paraiba/noticia/2026/11/28/operacao-autua-mais-de-10-estabelecimentos-por-irregularidades-durante-a-black-friday-em-joao-pessoa.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/bu_ToYSTJT0LC3_Y6IubQprOd10=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/S/o41EbcQIiA3rWgqzuZlg/708419e9-ed82-48bb-8aa7-cc83c3bdac8d.jpg",
+    "data": "2026-11-28T12:28:09.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Carro capota na BR-153 e três ocupantes saem ilesos; imagens impressionantes",
+    "resumo": "Carro capota na BR-153 e três ocupantes saem ilesos Um carro capotou no km 436 da BR-153, em Anápolis, a 55 km de Goiânia. Os três ocupantes saíram ilesos, segundo a Polícia Rodoviária Federal (PRF). Uma câmera de monitoramento registrou o momento em que o motorista perdeu o controle da direção e o veículo capotou várias vezes (veja acima",
+    "link": "https://g1.globo.com/go/goias/noticia/2026/11/28/carro-capota-na-br-153-e-tres-ocupantes-saem-ilesos-imagens-impressionantes.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/uT8H3IAxRxylRwwHF2-6xLZKwv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/h/FTfBbVRLAYjzRRGalc4w/imagens-g1-17-.png",
+    "data": "2026-11-28T12:25:06.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Tarantulas, scorpions and more found in luggage at Peru airport",
+    "resumo": "Tarantulas, scorpions and more found in luggage at Peru airport",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-28T12:21:52.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "TV Brasil acompanha Corinthians x Atlético-MG pela Copinha F Petrobras",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/tv-brasil-acompanha-corinthians-x-atletico-mg-pela-copinha-f-petrobras\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/tv-brasil-acompanha-corinthians-x-atletico-mg-pela-copinha-f-petrobras",
+    "imagem": null,
+    "data": "2026-11-28T12:08:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Manchester United vs Brentford LIVE: Premier League",
+    "resumo": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+    "link": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-28T12:06:46.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Lideranças comunitárias discutem saberes tradicionais",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/liderancas-comunitarias-discutem-saberes-tradicionais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>Termina n",
+    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/liderancas-comunitarias-discutem-saberes-tradicionais",
+    "imagem": null,
+    "data": "2026-11-28T12:02:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Whose lane is it anyway? Why the Alberta UCP is wading into municipal issues",
+    "resumo": "Protecting provincial jurisdiction is part of current Premier Danielle Smith’s mantra. Yet, that same government has overruled local decision makers on a growing list of issues in the last two years including bike lanes, photo radar and zoning rules.",
+    "link": "https://www.cbc.ca/news/canada/edmonton/west-of-centre-ucp-municipal-issues-9.7438681?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/7491223a-63a4-4729-9be7-8cfd44419a0f,1795804259659/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-11-28T12:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "MP recomenda concurso público para reduzir número de servidores temporários em cidade do TO",
-    "resumo": "Prefeitura de Divinópolis do Tocantins Reprodução/Google Streets O Ministério Público do Tocantins (MPTO) pediu que a Prefeitura de Divinópolis do Tocantins realize um concurso público para substituir servidores temporários por efetivos. Segundo a recomendação publicada no Diário Oficial do MPTO desta quinta-feira (27), o município não pr",
-    "link": "https://g1.globo.com/to/tocantins/noticia/2026/11/28/mp-recomenda-concurso-publico-para-reduzir-numero-de-servidores-temporarios-em-cidade-do-to.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/4Ay8EkLNZ3C-peTMereRq3DhJrY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/7/3TiPY2RB61SQnKatulCA/copia-de-modelo-foto-fundo-borrado.png",
-    "data": "2026-11-28T11:57:16.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Burning Fest tem shows de rock, churrasco e entrada gratuita em Cubatão; veja a programação",
-    "resumo": "Burning Fest reúne churrasco e shows de rock gratuitos em Cubatão - Imagem ilustrativa Churrascada TGS O Píer do Jardim Casqueiro, em Cubatão (SP), recebe o Burning Fest até domingo (29). A programação reúne churrasco, opções gastronômicas variadas e shows de rock. A entrada é gratuita, e o evento acontece das 12h às 22h (confira a progra",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/28/burning-fest-tem-shows-de-rock-churrasco-e-entrada-gratuita-em-cubatao-veja-a-programacao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/71l0ZFRvAmrZ0JlBRKiRfF8DGJM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/z/fsAGOPTzA1EAWIRvPknA/foto-churrasco-1-.jpg",
-    "data": "2026-11-28T11:56:51.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Corpo é encontrado com mãos amarradas e marcas de tiros, na Grande João Pessoa",
-    "resumo": "Corpo é encontrado com mãos amarradas e marcas de tiros na cabeça, na Grande João Pessoa Flávio Fernandes / TV Cabo Branco O corpo de um homem foi encontrado com as mãos amarradas e marcas de tiros na cabeça, na manhã deste sábado (28), em uma área de mata em Bayeux, na Grande João Pessoa. A vítima não foi identificada. ✅ Clique aqui para",
-    "link": "https://g1.globo.com/pb/paraiba/noticia/2026/11/28/corpo-e-encontrado-com-maos-amarradas-e-marcas-de-tiros-na-grande-joao-pessoa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Z2LPrVpXeQ5ruQYgRzEdq2Tht3g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/F/VFA87aQ3KvHiBTg0oUmQ/bayeux.jpg",
-    "data": "2026-11-28T11:56:49.000Z"
   },
   {
     "categoria": "Internacional",
@@ -45,15 +189,6 @@
     "data": "2026-11-28T11:54:40.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Marinha suspende buscas por pescadores desaparecidos há 9 dias no Pantanal de MS",
-    "resumo": "Marinha usa helicóptero para procurar pescadores desaparecidos no Pantanal Arquivo pessoal A Marinha do Brasil suspendeu, nesta sexta-feira (27), as buscas pelos pescadores Janair Prudêncio, conhecido como Gê, e Israel Alves de Figueiredo, chamado de Figueiredo, desaparecidos na região de Coxim, no Pantanal de Mato Grosso do Sul. Os dois ",
-    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/28/marinha-suspende-buscas-por-pescadores-desaparecidos-ha-9-dias-no-pantanal-de-ms.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/1rQiw6PkQYt1qSySOhW-a8ODFok=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/S/jf0dT9SeuljSJnxeTnHg/yjhkmhjk-.png",
-    "data": "2026-11-28T11:49:37.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Sánchez tenta mobilizar eleitores para barrar ultradireita na Espanha",
@@ -63,67 +198,13 @@
     "data": "2026-11-28T11:49:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEO: Criança escapa por pouco de carro em alta velocidade durante perseguição policial no RS",
-    "resumo": "Criança escapa por pouco de carro em alta velocidade durante perseguição policial no RS Uma criança escapou por pouco de ser atingida por um carro durante uma perseguição policial, na sexta-feira (27), em Canoas, na Região Metropolitana de Porto Alegre. Um vídeo (veja acima) mostra o momento em que o menino tentava entrar pelo portão de u",
-    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/28/menino-escapa-carro-perseguicao-canoas.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/_fpgCjsFizEsp1MrrdyGubwGNSU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/v/FCOSkdRXeNwHYEddtABg/1128.jpg",
-    "data": "2026-11-28T11:47:25.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Incêndio em prédio deixa oito feridos, entre eles um bebê de 4 meses, no Centro de SP",
-    "resumo": "Corpo de Bombeiros Divulgação/Governo do Estado de São Paulo Oito pessoas, entre elas um bebê de quatro meses, foram socorridas após um incêndio em um prédio residencial no Bom Retiro, na região central de São Paulo, na manhã deste sábado (28). Segundo o Corpo de Bombeiros, sete vítimas inalaram fumaça e uma sofreu uma contusão em um dos ",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/28/incendio-em-predio-deixa-oito-feridos-entre-eles-um-bebe-de-4-meses-no-centro-de-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/MU29JAgR-vfHtX47NPt4CLB0Dqo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/N/9/cW0BgXS2aYwBPmyOzqVw/bombeiro.jpg",
-    "data": "2026-11-28T11:47:17.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Homem é preso após cortar fios de energia em cima de poste no interior do Ceará",
-    "resumo": "Homem é preso após cortar fios de energia em cima de poste no interior do Ceará Um homem de 37 anos foi preso em flagrante na noite de quinta-feira (26), enquanto cortava fios da rede elétrica em cima de um poste, no Assentamento Rural Palmares, em Camocim, no litoral oeste do Ceará. Cerca de 200 metros de fios de baixa tensão foram recup",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/11/28/homem-e-preso-apos-cortar-fios-de-energia-em-cima-de-poste-no-interior-do-ceara.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/eRgl-DJoWXYxp1rEgP8EANGCuks=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/A/k8ku7qSTOIvP4YRdTQOQ/caso-15-.jpg",
-    "data": "2026-11-28T11:42:36.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Como funcionava esquema liderado por instrutor de tiro que desviava armas e munições para facções no ES e RJ",
-    "resumo": "Polícia conclui investigação de esquema de venda de munição para facção criminosa Reprodução/TV Gazeta Vendas clandestinas, laranjas e cópias de documentos oficiais faziam parte de um esquema de desvio de armas e munições para facções criminosas do Espírito Santo e Rio de Janeiro. Apontado como operador e chefe da organização, o empresári",
-    "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/11/28/como-funcionava-esquema-liderado-por-instrutor-de-tiro-que-desviava-armas-e-municoes-para-faccoes-no-es-e-rj.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ovd5bggZvVsNIMNn6NEDLb55nas=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/i/MJsI95TAe2YtO0IIIBgA/thumb-videos-g1-72-.jpg",
-    "data": "2026-11-28T11:39:51.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Quem é o chefe da Polícia Civil em Uberaba anunciado por Cleitinho como secretário adjunto de Segurança Pública",
-    "resumo": "Cézar Filipe Colombari Martiza Borges Há cinco anos na chefia do 5º Departamento da Polícia Civil em Uberaba, o delegado Cezar Felipe Colombari da Silva foi anunciado nesta sexta-feira (27) como secretário adjunto de Segurança Pública pelo governador eleito Cleitinho Azevedo. Colombari nasceu em Alto Piquiri, no Paraná, e é formado em Dir",
-    "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/28/quem-e-o-chefe-da-policia-civil-em-uberaba-anunciado-por-cleitinho-como-secretario-adjunto-de-seguranca-publica.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/hemrN2KHZw1DRsOgsot5Gr1gbNI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/o/FnudMgRASsWzD9Vt5ZHQ/delegado-ura.jpg",
-    "data": "2026-11-28T11:37:04.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
+    "categoria": "Internacional",
+    "fonte": "BBC News",
     "titulo": "OpenAI counter-sues Apple over alleged theft of trade secrets",
     "resumo": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
     "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg",
     "data": "2026-11-28T11:35:34.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Sobrevivente do Massacre do Carandiru consegue na Justiça indenização de R$ 100 mil após 34 anos",
-    "resumo": "Maurício Monteiro, sobrevivente do massacre do Carandiru Celso Tavares/g1 A Justiça de São Paulo condenou o Estado a pagar R$ 100 mil de indenização por danos morais a Maurício Monteiro, sobrevivente do massacre do Carandiru, ocorrido em 2 de outubro de 1992. A sentença é da juíza Ana Carolina Gusmão de Souza Costa, da 10ª Vara da Fazenda",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/28/sobrevivente-do-massacre-do-carandiru-consegue-na-justica-indenizacao-de-r-100-mil-apos-34-anos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/MWxf-bO5wo6kkP0cmW9kCE8DGG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/B/c/IlTBVwTM2sJAHqeenYSw/espaco-memoria-carandiru-foto-celso-tavares-g1-37-de-104-.jpg",
-    "data": "2026-11-28T11:33:25.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -133,15 +214,6 @@
     "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2F39%2Feede82314a65a15e81e0bcdb4094%2Fap26310487621671.jpg",
     "data": "2026-11-28T11:32:37.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Terremoto que assustou moradores de João Câmara completa 40 anos; relembre o episódio",
-    "resumo": "João Câmara: 40 anos do terremoto que marcou o Brasil Há 40 anos, no dia 30 de novembro de 1986, um terremoto de magnitude 5,1 atingiu a cidade de João Câmara, na região do Mato Grande, no Rio Grande do Norte. O tremor foi o mais forte de uma sequência de abalos sísmicos que marcou a história do município e provocou medo entre os moradore",
-    "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/11/28/terremoto-que-assustou-moradores-de-joao-camara-completa-40-anos-relembre-o-episodio.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/XTTo_53jy765TTjw8t--Gz1lwlA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/z/WqAjvBT4e5OFA49lYlOg/rtyu.jpg",
-    "data": "2026-11-28T11:32:35.000Z"
   },
   {
     "categoria": "Internacional",
@@ -169,15 +241,6 @@
     "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
     "imagem": null,
     "data": "2026-11-28T11:27:34.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "resumo": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
-    "data": "2026-11-28T11:18:37.000Z"
   },
   {
     "categoria": "Brasil",
@@ -307,15 +370,6 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-    "resumo": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-    "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T09:35:15.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Por que lifting facial atrai pacientes cada vez mais jovens",
     "resumo": "No passado, cirurgia era procurada por pacientes com mais de 60 anos. Porém, essa faixa etária mudou, assim como as técnicas do procedimento.",
@@ -335,19 +389,19 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Did that tip seem steep? The math might have included the tax",
-    "resumo": "You've heard of \"tipflation\" and \"tip creep.\" But what may not be clear when you're prompted to tip your barista, hairdresser or even your mechanic is that you're often tipping on the total — tax included.",
-    "link": "https://www.cbc.ca/radio/costofliving/tipping-on-tax-9.7430587?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/991770b4-1b72-43a2-83fc-4ca86d49e1b6,1795536366240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C300%2C5760%2C3240%29%3B",
+    "titulo": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated",
+    "resumo": "Nine children and a 29-year-old woman with disabilites returned to Ukraine on Friday via Belarus, part of a reunification mission to unite families separated by Russia's war with Ukraine.",
+    "link": "https://www.cbc.ca/news/world/ukraine-russia-children-return-9.7438984?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/aef9e2c6-cb72-41be-9237-368d1a36a520,1795802713936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C181%2C3431%2C1929%29%3B",
     "data": "2026-11-28T09:00:00.000Z"
   },
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Trump has outsized influence in stock markets, but investors grow wary",
-    "resumo": "Stock markets wrapped up a head-spinning week of trading on a positive note Friday, with tech stocks rallying after taking a beating earlier on.",
-    "link": "https://www.cbc.ca/news/business/armstrong-trump-markets-nvidia-9.7439269?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/3181b0c7-0ead-40c5-841b-8f40c5ebcce7,1795815795020/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
+    "titulo": "Did that tip seem steep? The math might have included the tax",
+    "resumo": "You've heard of \"tipflation\" and \"tip creep.\" But what may not be clear when you're prompted to tip your barista, hairdresser or even your mechanic is that you're often tipping on the total — tax included.",
+    "link": "https://www.cbc.ca/radio/costofliving/tipping-on-tax-9.7430587?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/991770b4-1b72-43a2-83fc-4ca86d49e1b6,1795536366240/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C300%2C5760%2C3240%29%3B",
     "data": "2026-11-28T09:00:00.000Z"
   },
   {
@@ -362,10 +416,10 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "X Files creator Chris Carter on Mulder-Scully reunion rumours, a Millennium reboot — and his new movie",
-    "resumo": "Chris Carter spoke to CBC News about the future, and the past, of The X Files and his new, self-financed feature film.",
-    "link": "https://www.cbc.ca/news/entertainment/chris-carter-interview-9.7437140?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/e96dad1e-a1f2-4201-9ff3-ccff4ce82881,1795709637901/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C3000%2C1687%29%3B",
+    "titulo": "Trump has outsized influence in stock markets, but investors grow wary",
+    "resumo": "Stock markets wrapped up a head-spinning week of trading on a positive note Friday, with tech stocks rallying after taking a beating earlier on.",
+    "link": "https://www.cbc.ca/news/business/armstrong-trump-markets-nvidia-9.7439269?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/3181b0c7-0ead-40c5-841b-8f40c5ebcce7,1795815795020/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
     "data": "2026-11-28T09:00:00.000Z"
   },
   {
@@ -378,22 +432,22 @@
     "data": "2026-11-28T09:00:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Spain faces political shift as far right gains ground",
-    "resumo": "Spain faces political shift as far right gains ground",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T08:54:02.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Legal wording once intimidated me. Now, it's becoming a language I can explain",
+    "resumo": "Adu Asare remembers what it felt like to sign a legal document without fully understanding what it meant. Now he's studying to be a paralegal, hoping to help those in his Ghanaian community make sense of legal and government documents.",
+    "link": "https://www.cbc.ca/news/canada/legal-language-immigration-paralegal-9.7433839?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/e2661d69-858f-442b-a1bf-9991ab782bb2,1795530948048/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C3000%2C1687%29%3B",
+    "data": "2026-11-28T09:00:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "What can we learn from successful peace deals? | Episode 2",
-    "resumo": "Top conflict negotiators who brokered historic peace deals reveal the secrets to ending intractable wars.",
-    "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T08:30:00.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "X Files creator Chris Carter on Mulder-Scully reunion rumours, a Millennium reboot — and his new movie",
+    "resumo": "Chris Carter spoke to CBC News about the future, and the past, of The X Files and his new, self-financed feature film.",
+    "link": "https://www.cbc.ca/news/entertainment/chris-carter-interview-9.7437140?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/e96dad1e-a1f2-4201-9ff3-ccff4ce82881,1795709637901/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C154%2C3000%2C1687%29%3B",
+    "data": "2026-11-28T09:00:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -475,15 +529,6 @@
     "link": "https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html",
     "imagem": "https://static01.nyt.com/images/2026/11/27/multimedia/27dc-planning-pzmq/27dc-planning-pzmq-mediumSquareAt3X.jpg",
     "data": "2026-11-28T02:33:52.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Judge reserves decision in bestselling author Steven Galloway's defamation lawsuit",
-    "resumo": "Steven Galloway is suing a woman and three other defendants over alleged defamatory statements published on social media and elsewhere between 2015 and 2018 regarding claims of sexual assault.",
-    "link": "https://www.cbc.ca/news/canada/british-columbia/steven-galloway-defamation-lawsuit-decision-reserved-9.7440019?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1.7081359,1728596209000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C5000%2C2812%29%3B",
-    "data": "2026-11-28T02:18:49.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -617,7 +662,7 @@
     "titulo": "CRTC orders Bell, Rogers, Telus to stop charging prohibited wireless fees by Dec. 27",
     "resumo": "",
     "link": "https://www.cbc.ca/news/business/bell-rogers-telus-fees-9.7438448?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1.5484128,1622163030000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+    "imagem": "https://i.cbc.ca/ais/d8a90d28-74c4-4fca-aaf5-604be38533bf,1795828322744/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-11-27T22:53:46.000Z"
   },
   {
@@ -675,15 +720,6 @@
     "data": "2026-11-27T21:55:53.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Lululemon founder makes 'egregious' remarks about women at Calgary leadership forum",
-    "resumo": "CBC News has confirmed with two attendees that Chip Wilson's comments included that women aren't having as many children as men want, that birth control is crucial to women's professional development and that the top female brands are run by men because men know what looks good on women's bodies.",
-    "link": "https://www.cbc.ca/news/canada/lululemon-chip-wilson-comments-9.7438843?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/edaedf79-a0ab-470e-ac03-985af68c139e,1795797677527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C338%2C6500%2C3656%29%3B",
-    "data": "2026-11-27T21:52:46.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Inauguração da Árvore de Natal da Lagoa terá queima de fogos e drones",
@@ -700,24 +736,6 @@
     "link": "https://www.dw.com/pt-br/sabotagem-russa-pode-causar-mortes-em-massa-na-europa-diz-relatório/a-80082606?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-11-27T21:34:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Ato marca um ano do duplo feminicídio de servidoras no Cefet-RJ",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ato-marca-um-ano-do-duplo-feminicidio-de-servidoras-no-cefet-rj\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ato-marca-um-ano-do-duplo-feminicidio-de-servidoras-no-cefet-rj",
-    "imagem": null,
-    "data": "2026-11-27T21:20:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Vendas do Tesouro Direto registram melhor outubro da história",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia",
-    "imagem": null,
-    "data": "2026-11-27T21:01:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -774,15 +792,6 @@
     "data": "2026-11-27T19:15:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "'Breast bowl' from Marie-Antoinette's pleasure dairy sets new record at auction",
-    "resumo": "A rare porcelain \"breast bowl\" — an unconventionally shaped drinking vessel that Louis XVI commissioned for Marie-Antoinette — has sold for a record-setting price at auction in Paris.",
-    "link": "https://www.cbc.ca/news/entertainment/auction-breast-bowl-jatte-teton-marie-antoinette-9.7438830?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/fe11cf39-6853-4b27-8141-efb0ecad93db,1795795819338/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
-    "data": "2026-11-27T18:55:55.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
@@ -799,15 +808,6 @@
     "link": "https://www.dw.com/pt-br/quem-é-luiz-carlos-trabuco-o-novo-ministro-da-fazenda-de-lula/a-80080281?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-11-27T17:39:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Kenyan doomsday cult leader convicted over further 123 deaths",
-    "resumo": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd53/live/e165d810-ea74-11f1-a828-d384c0290f6b.jpg",
-    "data": "2026-11-27T17:19:31.000Z"
   },
   {
     "categoria": "Internacional",
@@ -878,7 +878,7 @@
     "titulo": "Canada's top court upholds Quebec law banning some workers from wearing religious symbols",
     "resumo": "",
     "link": "https://www.cbc.ca/news/canada/montreal/livestory/quebec-bill-21-supreme-court-of-canada-ruling-9.7434446?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1bd01f4f-7a86-4ddb-a62c-592ebb8abbbb,1795809885183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "imagem": "https://i.cbc.ca/ais/4e4dd6eb-b864-4b5b-a1ab-7149bf4c0c89,1795831337167/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-11-27T10:48:20.000Z"
   },
   {
@@ -943,15 +943,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
     "imagem": null,
     "data": "2026-11-27T09:52:24.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Millions of wives in South Asia unprotected from marital rape - study",
-    "resumo": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-    "link": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b15/live/1e1b2100-8200-11ef-a56e-130bd491f2ab.jpg",
-    "data": "2026-11-27T08:13:43.000Z"
   },
   {
     "categoria": "Ciência",
