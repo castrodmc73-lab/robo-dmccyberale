@@ -1,18 +1,63 @@
 [
   {
     "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+    "resumo": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4484x2990+0+0/resize/4484x2990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2F7d%2F4358bf5945d28454ddfd136ee7c3%2Fap26332593571635.jpg",
+    "data": "2026-11-29T02:03:19.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Australia’s Labor suffers landslide defeat in Victoria state election",
+    "resumo": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold.",
+    "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-29T01:53:50.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Police officer set on fire during Albania protests",
+    "resumo": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-29T01:47:57.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Electric scooter interrupts Polish football match",
+    "resumo": "A pitch invader, riding an electric scooter, interrupted a third tier football match in Stalowa Wola, Poland.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-29T01:32:06.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Men in Vienna rally against violence towards women",
+    "resumo": "Organisers say 2,500 people joined the rally, Austria&#039;s second male-led protest against gender-based violence this year.",
+    "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-29T01:08:17.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
     "resumo": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.",
     "link": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/28/world/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index-mediumSquareAt3X-v31.jpeg",
+    "imagem": "https://static01.nyt.com/images/2026/11/28/world/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index-mediumSquareAt3X-v35.jpeg",
     "data": "2026-11-29T00:58:45.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "Chuva de 110 mm causa alagamentos em Poços de Caldas, MG",
-    "resumo": "Uma chuva de aproximadamente 110 milímetros causou alagamentos em diversos pontos de Poços de Caldas (MG) na noite deste sábado (28). 📲 Siga a página do g1 Sul de Minas no Instagram Segundo a Prefeitura de Poços de Caldas, equipes municipais foram mobilizadas para atender as ocorrências provocadas pelo grande volume de chuva registrado n",
+    "resumo": "Chuva de 110 mm causa alagamentos em Poços de Caldas Uma chuva de aproximadamente 110 milímetros causou alagamentos em diversos pontos de Poços de Caldas (MG) na noite deste sábado (28). 📲 Siga a página do g1 Sul de Minas no Instagram Segundo a Prefeitura de Poços de Caldas, equipes municipais foram mobilizadas para atender as ocorrência",
     "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/28/chuva-de-110-mm-causa-alagamentos-em-pocos-de-caldas-mg.ghtml",
     "imagem": "https://s2-g1.glbimg.com/XB8N_tSVBEKSxcOYx9i-cRhFSck=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/W/n6JlgJRZ6jy5D1JuwQbQ/motnagem.jpg",
     "data": "2026-11-29T00:55:17.000Z"
@@ -54,6 +99,15 @@
     "data": "2026-11-29T00:28:07.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Adrian Morejon agrees to 5-year, $115M US deal with Blue Jays, record for reliever: reports",
+    "resumo": "Adrian Morejon agreed to a $115 million US, five-year contract with the Toronto Blue Jays, a person familiar with the negotiations told The Associated Press on Saturday, a record contract for a relief pitcher.",
+    "link": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/bdea3c1c-d9cb-4c2d-a301-219db14e7926,1795911895881/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C120%2C4517%2C2540%29%3B",
+    "data": "2026-11-29T00:26:38.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "Espanha vai às urnas em eleição antecipada após crise da moradia e onda de protestos",
@@ -75,7 +129,7 @@
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "Mancha verde de 30 km deixa comunidades indígenas e ribeirinhas sem acesso à água potável no Pará",
-    "resumo": "Comunidades indígenas e ribeirinhas de Anapu e Senador José Porfírio, no Pará, enfrentam dificuldades para conseguir água potável depois que uma mancha verde de aproximadamente 30 quilômetros de extensão tomou conta de parte do Rio Bacajá. Há cerca de um mês, os moradores convivem com a água espessa, de cheiro forte e imprópria para o con",
+    "resumo": "Mancha verde no Rio Bacajá deixa comunidades sem água no Pará Comunidades indígenas e ribeirinhas de Anapu e Senador José Porfírio, no Pará, enfrentam dificuldades para conseguir água potável depois que uma mancha verde de aproximadamente 30 quilômetros de extensão tomou conta de parte do Rio Bacajá. Há cerca de um mês, os moradores convi",
     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/mancha-verde-de-30-km-deixa-comunidades-indigenas-e-ribeirinhas-sem-acesso-a-agua-potavel-no-para.ghtml",
     "imagem": "https://s2-g1.glbimg.com/sQQTEdGpSMK-C1cLhZMG2TA77S8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/3/qBBS1PSvKxw250tGx78g/captura-de-tela-2026-11-28-212325.png",
     "data": "2026-11-29T00:25:12.000Z"
@@ -280,24 +334,6 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-    "resumo": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T22:00:22.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-    "resumo": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-    "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T21:34:07.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Disputa acirrada na Espanha pode enfraquecer principal voz da centro-esquerda na União Europeia",
     "resumo": "Eventual derrota do primeiro-ministro espanhol pode alterar posições sobre imigração, defesa e Oriente Médio, além de reduzir a influência da centro-esquerda entre os maiores países da União Europeia.",
@@ -325,30 +361,12 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Will Spain vote in the right wing for the first time in 50 years?",
-    "resumo": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T20:47:34.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Departamento de pensões do Reino Unido sofre ciberataque",
     "resumo": "Incidente levou diversos serviços do departamento a serem desativados como medida de precaução. Ciberataque ocorre na esteira de outras ações semelhantes no Reino Unido e na Europa.",
     "link": "https://www.dw.com/pt-br/departamento-de-pensões-do-reino-unido-sofre-ciberataque/a-80088438?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-11-28T20:43:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Afghan school rocked by deadly blast",
-    "resumo": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T20:41:24.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -927,15 +945,6 @@
     "data": "2026-11-27T11:49:50.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-    "resumo": "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy&apos;s Thanksgiving Day Parade.",
-    "link": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4496x3000+0+0/resize/4496x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe6%2F842c0c584574bebf383c85a84897%2Fap26330589214672.jpg",
-    "data": "2026-11-27T10:59:36.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Quebec premier slams Kinew's description of secularism law as 'legislative racism'",
@@ -1204,14 +1213,5 @@
     "link": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
     "imagem": "https://static01.nyt.com/images/2026/11/20/multimedia/00nat-mahjong-promo-qhpv/00nat-mahjong-promo-qhpv-mediumSquareAt3X.jpg",
     "data": "2026-11-23T21:46:34.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Investors grow wary of Trump's attempts to move markets",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/business/armstrong-trump-markets-nvidia-9.7439269?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/47330839-53c8-488a-bc89-c49c0009c486,1795877609064/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C292%2C5616%2C3159%29%3B",
-    "data": "2026-11-09T13:48:50.000Z"
   }
 ]
