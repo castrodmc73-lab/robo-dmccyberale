@@ -1,11 +1,128 @@
 [
   {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Thousands Remain Without Power After Thanksgiving Day Storm",
+    "resumo": "More than 50,000 customers on the East Coast were without electricity on Saturday night, days after the powerful storm toppled trees and power lines.",
+    "link": "https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html",
+    "imagem": "https://static01.nyt.com/images/2026/11/28/multimedia/28xp-power-wqvb/28xp-power-wqvb-mediumSquareAt3X.jpg",
+    "data": "2026-11-29T00:04:40.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Criança desaparece após ser arrastada por enxurrada para galeria pluvial no interior de SP",
+    "titulo": "Após temporal que devastou Tupanciretã, voluntários ajudam na reconstrução de casas e hospital no RS",
+    "resumo": "Pouco mais de uma semana depois do temporal que devastou Tupanciretã, no Rio Grande do Sul, a cidade conta com uma onda de solidariedade para ajudar os moradores a recuperar o que foi destruído. Voluntários de diferentes organizações participam da distribuição de doações, da recuperação de estruturas danificadas e da avaliação das casas a",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/apos-temporal-que-devastou-tupancireta-voluntarios-ajudam-na-reconstrucao-de-casas-e-hospital-no-rs.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Dc0v3qovJLCoN_WBBqPykd212cY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/s/al1cpNT36nsM04xFLyDw/captura-de-tela-2026-11-28-210016.png",
+    "data": "2026-11-29T00:02:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+    "resumo": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-29T00:00:47.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+    "resumo": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+    "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-28T23:57:47.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Amazonas aciona STF e cobra medidas do Pará contra queimadas que espalham fumaça pelo estado",
+    "resumo": "O governo do Amazonas acionou o Supremo Tribunal Federal (STF) para cobrar do Pará medidas de fiscalização e combate às queimadas. A decisão foi tomada após o agravamento da qualidade do ar em municípios amazonenses, que enfrentam uma intensa nuvem de fumaça provocada por incêndios florestais. Neste sábado (28), Manaus voltou a amanhecer ",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/amazonas-aciona-stf-e-cobra-medidas-do-para-contra-queimadas-que-espalham-fumaca-pelo-estado.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Rp4dSY3vpXRvZORNmjwPty0mfHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/U/A9TYJ3TXaE7gZhyyPU7w/captura-de-tela-2026-11-28-205019.png",
+    "data": "2026-11-28T23:54:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Miraculous rescue of boy from borehole in Indonesia",
+    "resumo": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-28T23:53:41.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fumaça de queimadas provoca 169 casos de intoxicação em Santarém, no Pará; criança foi internada em estado grave na UTI",
+    "resumo": "A Prefeitura de Santarém, no oeste do Pará, decretou situação de emergência em saúde pública por causa da fumaça das queimadas que atingem a região. Somente em novembro, foram registrados 169 casos de intoxicação por fumaça no município. Uma criança está internada em estado grave na Unidade de Terapia Intensiva (UTI) pediátrica do Hospita",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/fumaca-de-queimadas-provoca-169-casos-de-intoxicacao-em-santarem-no-para-crianca-foi-internada-em-estado-grave-na-uti.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/SzIi6peVJzLxxi4MHXU12VwhV48=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/v/Wl1rYBRIGYT4KV8XDfoQ/captura-de-tela-2026-11-28-204659.png",
+    "data": "2026-11-28T23:48:53.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Corrida de rua interdita trânsito e muda itinerário de ônibus na orla de Santos; veja rotas alternativas",
+    "resumo": "Corrida de rua interdita trânsito da orla de Santos (SP). Divulgação/Prefeitura de Santos Uma corrida de rua Santander Track&Field Run vai provocar interdições no trânsito da orla de Santos, no litoral de São Paulo, neste domingo (29). As alterações começam durante a madrugada e também afetarão o itinerário de linhas de ônibus municipais.",
+    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/28/corrida-de-rua-interdita-transito-e-muda-itinerario-de-onibus-na-orla-de-santos-veja-rotas-alternativas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/P7zQxQMAScYuUWPme_P5IAzWIDs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/r/5jmy4OSVqyoKpeyOJr2g/foto-tradicional-1-.png",
+    "data": "2026-11-28T23:46:33.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Neo-Nazi organisation marches through Sweden’s capital",
+    "resumo": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-28T23:37:11.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sábado, 28 de novembro de 2026",
+    "resumo": "Reveja as notícias do telejornal.",
+    "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sabado-28-de-novembro-de-2026.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/XAqDM9R19skAG3WD428z-bkzqZs=/s01.video.glbimg.com/deo/vi/57/10/15291057",
+    "data": "2026-11-28T23:33:12.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Criança de 4 anos vítima de tortura em Grajaú é transferida para hospital em São Luís",
+    "resumo": "Polícia resgata menina de 4 anos com sinais de tortura no MA; mãe é presa A criança de 4 anos, resgatada com sinais de tortura em Grajaú, a 580 km de São Luís, foi transferida para a capital maranhense no fim da tarde deste sábado (28). A criança estava internada no Hospital Regional de Grajaú e seguiu de ambulância para o Hospital da Ilh",
+    "link": "https://g1.globo.com/ma/maranhao/noticia/2026/11/28/crianca-de-4-anos-vitima-de-tortura-em-grajau-e-transferida-para-hospital-em-sao-luis.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/AXq-pMl1SRbLIbwkzQ1xfnDuJEc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/x/uiMkjETg2geRb9mMBGDw/design-sem-nome-84-.png",
+    "data": "2026-11-28T23:30:05.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Filhotinho de capivara é resgatado após entrar em residência em Arraial do Cabo",
+    "resumo": "Filhote de capivara é resgatado dentro de casa em Arraial do Cabo Um filhote de capivara foi resgatado após entrar em uma residência no distrito de Monte Alto, em Arraial do Cabo, na Região dos Lagos do Rio. Segundo a prefeitura, a equipe da Secretaria Municipal do Ambiente e Saneamento foi acionada pelo morador na quinta-feira (26). Ao l",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/11/28/filhotinho-de-capivara-e-resgatado-apos-entrar-em-residencia-em-arraial-do-cabo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/n0CwCPsEvpApU7v70xQwfYIDxKw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/t/57zLBPSOSz7hlTV9A1lA/capivara-arraial.png",
+    "data": "2026-11-28T23:27:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: EPTV 2 Sul de Minas de sábado, 28 de novembro de 2026",
+    "resumo": "",
+    "link": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/11/28/videos-eptv-2-sul-de-minas-de-sabado-28-de-novembro-de-2026.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/jv_2gXx8xANEiiHIn6GoyVomsrw=/s01.video.glbimg.com/deo/vi/34/10/15291034",
+    "data": "2026-11-28T23:24:50.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Criança de 5 anos desaparece após ser arrastada por enxurrada para galeria pluvial no interior de SP",
     "resumo": "Criança de 5 anos desaparece após ser levada por enxurrada durante temporal em Guararapes Uma criança de 5 anos desapareceu na tarde deste sábado (28) após ser arrastada pela força de uma enxurrada para o interior de uma galeria de águas pluviais, em Guararapes (SP). Outras duas crianças também foram levadas pela correnteza, mas foram loc",
     "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/11/28/crianca-desaparece-apos-ser-arrastada-por-enxurrada-para-galeria-pluvial-no-interior-de-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/NSsSIqgRqfyMD7lKzevpZ9zjqzQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/s/W0rBQHS82xnG0jmwB6LA/foto-e-montagem-vertical-80-.jpg",
+    "imagem": "https://s2-g1.glbimg.com/gLQ96VU0wglUFeOebIWb51J6ioM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/6/JdBTs9QfilA3U1pQwBbw/g1-29-.jpg",
     "data": "2026-11-28T23:20:35.000Z"
   },
   {
@@ -37,57 +154,12 @@
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ataque a tiros na Restinga deixa um morto e cinco feridos em Porto Alegre",
-    "resumo": "Um ataque a tiros deixou uma pessoa morta e outras cinco feridas neste sábado (28) na Restinga, na Zona Sul de Porto Alegre, segundo a Brigada Militar — a Polícia Militar do RS. Os disparos teriam sido efetuados por um motoqueiro que passava pela região. 📲 Acesse o canal do g1 RS no WhatsApp O caso aconteceu atrás da quadra da Restinga. ",
-    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/28/ataque-tiros-restinga-morto-feridos-porto-alegre.ghtml",
+    "fonte": "Agência Brasil",
+    "titulo": "Palmeiras conquista pela quarta vez a Libertadores da América",
+    "resumo": "<p>Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026).<img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1710707&o=rss\" style=\"width:1px; height:1px; display:inline;\" /><img src=\"https:",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
     "imagem": null,
-    "data": "2026-11-28T23:16:21.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Siga o EPTV 2 Ribeirão e Franca",
-    "resumo": "Siga o EPTV 2 Ribeirão e Franca Transmissão encerrada.",
-    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/4nJ1rXm8Nk5tISd6_Cqg47RgRtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/V/h/hFmDSxS6m7LBBPA0SAlg/still0418-00010.jpg",
-    "data": "2026-11-28T23:14:14.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Assista ao Boa Noite Espírito Santo",
-    "resumo": "Assista ao Boa Noite Espírito Santo As principais notícias do dia no Espírito Santo.",
-    "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/t6wDTJhkEZH4oGMdnsLLCTXWPgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/J/E/FWHo3WQAWAXmBOAgYPgA/boa-noite-es.png",
-    "data": "2026-11-28T23:14:08.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Criminoso atira no próprio comparsa durante tentativa de homicídio no Ceará; vídeo",
-    "resumo": "Criminoso atira no próprio comparsa durante tentativa de homicídio no Ceará. Uma tentativa de homicídio foi registrada, na noite desta sexta-feira (27), em Tauá, no interior do Ceará. Dois suspeitos chegaram armados em uma rua e começaram a atirar contra, pelo menos, três alvos. Durante a ação criminosa, um dos suspeitos foi atingido por ",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/11/28/criminoso-atira-no-proprio-comparsa-durante-tentativa-de-homicidio-no-ceara-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/6yqLKklHZIOXcimr7GZn3xcGUz8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/j/BQ3vNxSLWABici6euxRw/crime-taua-foto.jpg",
-    "data": "2026-11-28T23:13:08.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: RJ2 de sábado, 28 de novembro de 2026",
-    "resumo": "Assista aos vídeos com as notícias do Rio de Janeiro.",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj2/playlist/videos-rj2-de-sabado-28-de-novembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/MymvjujLxFQm7rWT-It87dDI_hA=/s01.video.glbimg.com/deo/vi/97/08/15290897",
-    "data": "2026-11-28T23:11:54.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Suspeito de envolvimento na morte de três crediaristas em Santa Inês é preso no MA",
-    "resumo": "Suspeito de envolvimento na morte de três crediaristas em Santa Inês é preso no MA Reprodução/ TV Mirante A Polícia Civil do Maranhão (PC-MA) prendeu Valdir Pires Teixeira Júnior, de 24 anos, suspeito de envolvimento na morte de três crediaristas, ocorrida em abril deste ano, em Santa Inês, no Maranhão. O mandado de prisão temporária foi ",
-    "link": "https://g1.globo.com/ma/maranhao/noticia/2026/11/28/suspeito-de-envolvimento-na-morte-de-tres-crediaristas-em-santa-ines-e-preso-no-ma.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/qEr1PI78PmNxjxHJvkiq330ld-k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/D/Tco9GBRwAElEeFEc8kBQ/montagens-1920-x-1080-px-2026-11-28t193450.221.png",
-    "data": "2026-11-28T23:11:42.000Z"
+    "data": "2026-11-28T23:09:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -99,22 +171,13 @@
     "data": "2026-11-28T23:05:35.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Campinas faz primeiro transplante de rim por cirurgia robótica do interior de SP",
-    "resumo": "Campinas faz primeiro transplante de rim por cirurgia robótica do interior de SP O Hospital Centro Médico de Campinas (SP) realizou o primeiro transplante de rim por cirurgia robótica do interior de São Paulo. O procedimento foi feito em um paciente de 45 anos e permitiu uma abordagem menos invasiva, com recuperação mais rápida. O publici",
-    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/28/campinas-faz-primeiro-transplante-de-rim-por-cirurgia-robotica-do-interior-de-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/H8hYxOVsTcIgEIyozCtAEGrdNjM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/Z/AJRnHnRfm7UaxUBJP7bg/eptv-cp-bdc-2409-flagra-faixa-exclusiva-11-.png",
-    "data": "2026-11-28T23:05:19.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Árvore de Natal da Lagoa é inaugurada neste sábado; Botafogo também terá estrutura de 80 metros",
-    "resumo": "Árvore de Natal da Lagoa é inaugurada neste sábado A tradicional Árvore de Natal da Lagoa Rodrigo de Freitas, na Zona Sul do Rio, será acesa na noite deste sábado. Neste ano, o símbolo do Natal carioca completa 30 anos, com 60 metros de altura. A inauguração terá queima de fogos e música. A árvore ficará iluminada até 6 de janeiro, Dia de",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/28/arvore-de-natal-da-lagoa-inauguracao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/2bQHCZtH4BhjI1t1wQ191BdlIbk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/U/8fHeX7SYGUMlC8es7COA/rj2-arvore-lagoa-frame-19672.jpeg",
-    "data": "2026-11-28T23:04:27.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Montréal Carabins beat Western with last-second field goal to repeat as Vanier Cup champions",
+    "resumo": "Étienne Jacques kicked a 36-yard field goal with 1.6 seconds left on the clock for the Montréal Carabins in a 19-16 win over the Western Mustangs in Saturday's Vanier Cup.",
+    "link": "https://www.cbc.ca/sports/football/2026-vanier-cup-recap-carabins-mustangs-9.7440675?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/de445107-6a16-40f2-8c41-0c10fc5e5631,1795907201010/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C149%2C4500%2C2531%29%3B",
+    "data": "2026-11-28T23:00:18.000Z"
   },
   {
     "categoria": "Internacional",
@@ -194,7 +257,7 @@
     "titulo": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
     "resumo": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.",
     "link": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/28/world/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index-mediumSquareAt3X-v23.jpeg",
+    "imagem": "https://static01.nyt.com/images/2026/11/28/world/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index-mediumSquareAt3X-v26.jpeg",
     "data": "2026-11-28T21:38:23.000Z"
   },
   {
@@ -259,15 +322,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
     "imagem": null,
     "data": "2026-11-28T20:41:24.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Thousands Remain Without Power After Thanksgiving Day Storm",
-    "resumo": "More than 85,000 customers on the East Coast were without electricity on Saturday, days after the powerful storm toppled trees and power lines.",
-    "link": "https://www.nytimes.com/2026/11/28/us/thanksgiving-storm-power-outages-east-coast.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/28/multimedia/28xp-power-wqvb/28xp-power-wqvb-mediumSquareAt3X.jpg",
-    "data": "2026-11-28T20:24:34.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -351,15 +405,6 @@
     "data": "2026-11-28T18:48:52.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "US civil rights group challenges ICE subpoenas as attack on speech",
-    "resumo": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
-    "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T18:27:22.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
@@ -376,15 +421,6 @@
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
     "imagem": null,
     "data": "2026-11-28T18:14:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-    "resumo": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-    "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T18:06:10.000Z"
   },
   {
     "categoria": "Internacional",
@@ -433,15 +469,6 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Dozens reported killed in series of Myanmar air attacks",
-    "resumo": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-    "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T17:29:28.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Novo ativismo digital de esquerda agita a política alemã",
     "resumo": "Grupo The Goodforces quer promover uma guinada à esquerda nas eleições alemãs de 2029, inspirado nos democratas americanos Zohran Mamdani e Bernie Sanders. Mas, será mesmo possível transformar o cenário político do país?",
@@ -460,15 +487,6 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-    "resumo": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-    "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-28T17:07:44.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Dozens killed in Myanmar military strikes on wedding venue and school",
     "resumo": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
@@ -479,7 +497,7 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Danielle Smith warns of party fracture in speech to UCP received by cheers and boos",
+    "titulo": "Clean sweep for 'unity' candidates at UCP annual general meeting",
     "resumo": "",
     "link": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/a9aa2a34-6039-4421-ab20-aecc29ba0bba,1795898914105/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C298%2C4608%2C2592%29%3B",
@@ -529,15 +547,6 @@
     "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK043_VRG_Illo_N_Barclay_5_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-11-28T16:04:47.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Montréal Carabins repeat as Vanier Cup champions with thrilling walk-off win over Western Mustangs",
-    "resumo": "",
-    "link": "https://www.cbc.ca/sports/football/livestory/vanier-cup-2026-western-mustangs-montreal-carabins-9.7435705?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/320c3fe1-5d9a-471b-9a12-75956b16f717,1795901317161/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C351%2C4500%2C2531%29%3B",
-    "data": "2026-11-28T16:01:14.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -619,15 +628,6 @@
     "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
     "data": "2026-11-28T14:10:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><strong>A ",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
-    "imagem": null,
-    "data": "2026-11-28T14:05:00.000Z"
   },
   {
     "categoria": "Ciência",
