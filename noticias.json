@@ -1,5 +1,113 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Kim Jong Un to visit China, says state media",
+    "resumo": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+    "data": "2026-11-30T06:37:43.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Bangladesh must not let political violence take over",
+    "resumo": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.",
+    "link": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T06:21:23.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Aftershocks expected to continue following California&apos;s earthquakes, authorities say",
+    "resumo": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region&apos;s largest earthquake in more than a decade.",
+    "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F64%2Fe218778749b1993a63cd219a4c65%2Fap26318556861396.jpg",
+    "data": "2026-11-30T06:11:20.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Spain's far right eyeing role in power for first time in 51 years",
+    "resumo": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+    "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-11-30T06:03:19.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "resumo": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
+    "data": "2026-11-30T06:02:15.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz",
+    "resumo": "EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz Forças dos Estados Unidos destruíram um drone marítimo iraniano que tentava instalar minas no Estreito de Ormuz no domingo (29), segundo o Comando Central dos Estados Unidos (Centcom). De acordo com o comunicado, militares americanos observaram a Guarda Revolucionár",
+    "link": "https://g1.globo.com/mundo/noticia/2026/11/30/eua-destroem-drone-do-ira-que-tentava-instalar-minas-no-estreito-de-ormuz.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/-30eRc7nIWjSEJlwgfVTQ7VL97A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/vy56ZLTZ66fL4r70mdzA/gravaodetela2026-11-30030137-ezgif.com-optimize.gif",
+    "data": "2026-11-30T06:01:08.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Paraná volta a ter alerta de tempestade do Inmet no início da semana; veja detalhes e municípios afetados",
+    "resumo": "Defesa Civil orienta como se proteger da chuva forte no Paraná O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta amarelo para 358 cidades do Paraná, que estão no Norte, Noroeste, Oeste, Sudoeste, Sul, central e Campos Gerais. A possibilidade de tempestades colocou os municípios destacados em \"perigo potencial\" das 9h às 23h59 ",
+    "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/30/previsao-tempo-cidades-parana.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/ioMOhV44xDWqrvgoSmToLIPjzns=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/n/9CA0AxS2aOhstSGTm42g/chuva-parana-3-1-.png",
+    "data": "2026-11-30T06:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Pela primeira vez em Uberaba, indígena inclui nome pataxó no registro e quer construir aldeia",
+    "resumo": "Japõterú Santana Ferreira Pataxó foi o primeiro em Uberaba a conseguir na Justiça o reconhecimento da identidade indígena Gisele Barcelos Depois de anos carregando o nome de Euler na certidão de nascimento e documentos, Japõterú Santana Ferreira Pataxó foi o primeiro em Uberaba a conseguir na Justiça o reconhecimento oficial da identidade",
+    "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/11/30/pela-primeira-vez-em-uberaba-indigena-inclui-nome-pataxo-no-registro-e-quer-construir-aldeia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/_YGsZlRwvdZ2la67SLBMSJvhzIM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/x/KdcfQCQUyzqAExlGrM7w/whatsapp-image-2026-11-26-at-17.39.05.jpeg",
+    "data": "2026-11-30T06:00:01.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Spain election exposes deep divisions over Sanchez’s legacy",
+    "resumo": "Al Jazeera’s Virginia Pietromarchi reports from Madrid, where Spaniards reacted to the election results.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T05:47:11.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
+    "resumo": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T05:42:53.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Yemen president to continue military operations ‘until Houthis defeated’",
+    "resumo": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T05:41:56.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+    "resumo": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+    "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b4/live/98a1a5f0-ec77-11f1-99b6-a35a62fa4264.jpg",
+    "data": "2026-11-30T05:19:34.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "'Espécies estão sendo dizimadas', diz especialista sobre incêndios que atingem a Amazônia",
@@ -81,15 +189,6 @@
     "data": "2026-11-30T05:00:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ônibus escolar leva turma inteira para festa de aniversário de menina com síndrome de Down em SC; VÍDEO viraliza",
-    "resumo": "Ônibus escolar leva turma inteira para festa de aniversário de menina com síndrome de Down Uma cena de carinho entre colegas de escola emocionou internautas e viralizou nas redes sociais. Martina Vitória Defreyn, de seis anos, que tem síndrome de Down, recebeu os amigos da escola em uma comemoração de aniversário na própria casa, em Petro",
-    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/30/onibus-escolar-leva-turma-inteira-festa-aniversario-menina-sindrome-down-sc-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/f7DLSqazpVPm2sLw7fBHet8VhKs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/C/HHpxaSRdA8ydZrwsG0Tg/escola-leva-alunos-pra-aniversario-.png",
-    "data": "2026-11-30T05:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "PNG leader says he closed Taiwan office to win China’s UN backing",
@@ -101,29 +200,11 @@
   {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
-    "titulo": "Spain swings right as Vox comes within reach of power",
+    "titulo": "Spain swings to the right, handing Vox kingmaker role",
     "resumo": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
     "link": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
     "imagem": null,
     "data": "2026-11-30T04:34:32.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "resumo": "Previsão do tempo hoje em Rio de Janeiro g1 A previsão do tempo para esta segunda-feira (30) para o Rio de Janeiro (RJ) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 29ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde,",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/11/30/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite-1.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/PSbOKZoQUI4yW3aeRPR_qb8GSBE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/H/o3uoqfS1GyHABzRQhEwg/previsao-tempo-rio-de-janeiro-20261130-011528.jpeg",
-    "data": "2026-11-30T04:15:39.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Brasília (DF): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "resumo": "Previsão do tempo hoje em Brasília g1 A previsão do tempo para esta segunda-feira (30) para Brasília (DF) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 32ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol, pancadas",
-    "link": "https://g1.globo.com/df/distrito-federal/previsao-do-tempo/noticia/2026/11/30/previsao-do-tempo-hoje-para-brasilia-df-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/5KrvLY--YCsN2oShwwb-t_KykSE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/c/1RSFlgSBWvAGOpGpsbWw/previsao-tempo-bras-lia-20261130-011510.jpeg",
-    "data": "2026-11-30T04:15:22.000Z"
   },
   {
     "categoria": "Internacional",
@@ -151,24 +232,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
     "imagem": null,
     "data": "2026-11-30T03:42:48.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Kim Jong Un to visit China, says state media",
-    "resumo": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
-    "data": "2026-11-30T03:37:32.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
-    "resumo": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-    "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02ff/live/5516aa30-ec7a-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-11-30T02:40:09.000Z"
   },
   {
     "categoria": "Internacional",
@@ -225,24 +288,6 @@
     "data": "2026-11-30T01:02:24.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-    "resumo": "Demonstrators led by Buddhist monks accuse the ICJ&#039;s ruling on Rohingya genocide of being anti-Buddhist.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T00:47:55.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Why Argentina’s Congress passed gambling restrictions after years of delay",
-    "resumo": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T00:29:00.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "2nd borough mayor announces decision to leave Ensemble Montréal over tax hike",
@@ -250,24 +295,6 @@
     "link": "https://www.cbc.ca/news/canada/montreal/mayor-outremont-ensemble-montreal-tax-hike-9.7441280?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/43dcf5d4-705e-40b1-900d-5a5a9760c097,1777066547593/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
     "data": "2026-11-30T00:15:31.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-    "resumo": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T00:14:34.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "How Gambian women turn plastic waste into livelihoods",
-    "resumo": "From discarded bags to handmade goods, women are finding value in what others throw away.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T00:11:05.000Z"
   },
   {
     "categoria": "Economia",
@@ -558,6 +585,15 @@
     "data": "2026-11-29T17:30:20.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Parents of soldier killed in CFB Wainwright fire need more answers to have closure",
+    "resumo": "The parents of Pte. Shaun Farrell, 23, who died last month in a fire at a central Alberta military base, recently tried getting away from home to escape the painful reality of their son's absence. It didn't help. They say they need more answers to find peace, as three investigations into the fatal incident are underway.",
+    "link": "https://www.cbc.ca/news/canada/edmonton/cfb-wainwright-investigations-fatal-fire-closure-9.7441031?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/a9cc00b8-21d1-4151-84c2-c624103f590e,1792701931388/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C224%2C1709%2C961%29%3B",
+    "data": "2026-11-29T17:27:26.000Z"
+  },
+  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
@@ -713,9 +749,9 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
-    "titulo": "Israel&apos;s Netanyahu and Eisenkot met to discuss forming &apos;national unity government&apos;",
-    "resumo": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+    "titulo": "Israel&apos;s Netanyahu and Eisenkot end unity government talks without agreement",
+    "resumo": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg",
     "data": "2026-11-29T11:46:08.000Z"
   },
@@ -821,19 +857,19 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Millions of Canadians didn't turn their clocks back. How is that going?",
-    "resumo": "Alberta, Manitoba and the Northwest Territories, as well as most of British Columbia and parts of Ontario, moved to permanent daylight saving time this month. While some residents say the change has made it harder to start their days and raised road safety concerns, others say they love having an extra hour of daylight in the evening.",
-    "link": "https://www.cbc.ca/news/canada/daylight-saving-time-reactions-9.7435334?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1c2039b5-de9f-433c-8ad5-ed7aa63fa869,1795617518851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C4049%2C2277%29%3B",
+    "titulo": "'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary",
+    "resumo": "Royal documentaries are nothing new, but an upcoming film that presents a personal look at what a cancer diagnosis and recovery have meant for Catherine, Princess of Wales, is being seen as a production with few precedents.",
+    "link": "https://www.cbc.ca/news/world/princess-of-wales-documentary-cancer-india-visit-security-breach-9.7439254?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/5b873261-c763-4847-8868-b41cde0e18ed,1795807805905/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C238%2C534%2C300%29%3B",
     "data": "2026-11-29T09:00:00.000Z"
   },
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary",
-    "resumo": "Royal documentaries are nothing new, but an upcoming film that presents a personal look at what a cancer diagnosis and recovery have meant for Catherine, Princess of Wales, is being seen as a production with few precedents.",
-    "link": "https://www.cbc.ca/news/world/princess-of-wales-documentary-cancer-india-visit-security-breach-9.7439254?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/5b873261-c763-4847-8868-b41cde0e18ed,1795807805905/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C238%2C534%2C300%29%3B",
+    "titulo": "Millions of Canadians didn't turn their clocks back. How is that going?",
+    "resumo": "Alberta, Manitoba and the Northwest Territories, as well as most of British Columbia and parts of Ontario, moved to permanent daylight saving time this month. While some residents say the change has made it harder to start their days and raised road safety concerns, others say they love having an extra hour of daylight in the evening.",
+    "link": "https://www.cbc.ca/news/canada/daylight-saving-time-reactions-9.7435334?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/1c2039b5-de9f-433c-8ad5-ed7aa63fa869,1795617518851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C4049%2C2277%29%3B",
     "data": "2026-11-29T09:00:00.000Z"
   },
   {
@@ -844,24 +880,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg",
     "data": "2026-11-29T08:54:20.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Beach Boys co-founder Mike Love dies",
-    "resumo": "Love sang lead vocals on songs like \"Surfin&apos; U.S.A.\" and \"California Girls\" for the Beach Boys. He was 85.",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2303+0+0/resize/3000x2303!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F85%2Fa7%2F284fc05245b7852b413f2df59328%2Fap6610300193.jpg",
-    "data": "2026-11-29T06:29:30.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-    "resumo": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-    "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg",
-    "data": "2026-11-29T05:44:25.000Z"
   },
   {
     "categoria": "Ciência",
@@ -1071,15 +1089,6 @@
     "data": "2026-11-27T10:48:20.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "This suspected North Korean operative said he had an IT company in Toronto. It wasn't real",
-    "resumo": "For the last year, the fifth estate has investigated multiple suspected North Korean operatives posing online as Canadian residents. They have been able to secure remote jobs in Canadian companies and government, their paycheques propping up the heavily sanctioned regime.",
-    "link": "https://www.cbc.ca/news/canada/suspected-north-korean-operative-software-company-9.7437137?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/e85568b3-7d5d-4ec9-956c-88d3553ddcc5,1795717498840/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C52%2C932%2C524%29%3B",
-    "data": "2026-11-27T09:00:00.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
@@ -1123,15 +1132,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a44e/live/be7b3450-e9af-11f1-859a-37130cd3a1d7.jpg",
     "data": "2026-11-26T19:55:58.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Millions of people to see average monthly mortgage payments rise by £100",
-    "resumo": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-    "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0133/live/865c5960-e9a9-11f1-99b6-a35a62fa4264.jpg",
-    "data": "2026-11-26T14:00:20.000Z"
   },
   {
     "categoria": "Economia",
@@ -1195,15 +1195,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2edb/live/5d054030-ddcf-11f1-b441-2b33b063138f.jpg",
     "data": "2026-11-25T00:34:05.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Faisal Islam: Fears over the AI boom haven't gone away",
-    "resumo": "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it",
-    "link": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ec8/live/8b0c59c0-e831-11f1-917e-35f1674fb52c.jpg",
-    "data": "2026-11-24T18:21:43.000Z"
   },
   {
     "categoria": "Estados Unidos",
