@@ -1,5 +1,68 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Kim Jong Un to visit China, says state media",
+    "resumo": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+    "data": "2026-11-30T02:41:45.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cuidados paliativos para pets: como dar conforto a animais idosos ou doentes",
+    "resumo": "Já ouviu falar em cuidados paliativos para os animais? Entenda Os cuidados paliativos para pets buscam aliviar a dor e o sofrimento de animais com doenças que ameaçam a continuidade da vida. A abordagem, criada para amparar pacientes humanos, também apoia as famílias e prioriza a qualidade de vida e a dignidade até o último dia. A indicaç",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/cuidados-paliativos-para-pets.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/_aE40mEj2p7aTPk8ExEAK4u2Jx0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/6/hwyOd1RSyrNkUqo3E0Gg/captura-de-tela-2026-11-29-231135.png",
+    "data": "2026-11-30T02:25:07.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Israel to seek death penalty for Palestinian in first case under new law",
+    "resumo": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T02:04:11.000Z"
+  },
+  {
+    "categoria": "Ciência",
+    "fonte": "ScienceDaily",
+    "titulo": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+    "resumo": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "imagem": null,
+    "data": "2026-11-30T02:03:01.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+    "resumo": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+    "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-11-30T02:00:50.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Temo pela vida dela', diz mãe de jogadora brasileira presa na Rússia",
+    "resumo": "O drama da atleta brasileira presa na Rússia A mãe da jogadora brasileira de futebol de areia Letícia Villar, de 33 anos, presa na Rússia, diz temer pela vida da filha. Em cartas e textos escritos na prisão, a atleta relata fome, frio e trabalho de até 16 horas por dia. Ela também afirma sofrer ameaças e preconceito por ser brasileira e l",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/mae-jogadora-brasileira-presa-russia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/9fApY_d4rrmzXlQElZrLg2DZE4o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/s/at58kzSviRfxitcfZ8Yg/captura-de-tela-2026-11-29-224943.png",
+    "data": "2026-11-30T02:00:48.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "ICE agent drags man out of shop, sprays people trying to intervene",
+    "resumo": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T01:55:24.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "Empresa oferece 37 vagas de emprego em São Luís e Barreirinhas; veja como se candidatar",
@@ -61,6 +124,15 @@
     "link": "https://g1.globo.com/fantastico/noticia/2026/11/29/endometriose-colicas-jovens-tratamento.ghtml",
     "imagem": "https://s2-g1.glbimg.com/g39hBIWGYAnKOy0nZ6jDssGYB4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/1/Ul23kQTPWlEJ924EAW4g/endometrio.png",
     "data": "2026-11-30T01:08:31.000Z"
+  },
+  {
+    "categoria": "Ciência",
+    "fonte": "ScienceDaily",
+    "titulo": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+    "resumo": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+    "imagem": null,
+    "data": "2026-11-30T01:02:24.000Z"
   },
   {
     "categoria": "Brasil",
@@ -126,15 +198,6 @@
     "data": "2026-11-30T00:15:31.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Policial militar se emociona ao receber agradecimento de homem em situação de rua que ajudou a se reencontrar com família: 'Reconhecimento'",
-    "resumo": "Militar se emociona com agradecimento de homem em situação de rua que ajudou O sargento da Polícia Militar Lúcio Flávio se emocionou nas redes sociais ao receber uma homenagem de um homem que vivia em situação de rua, em Goiânia, e que ele ajudou a reencontrar a família. Lúcio contou que recebeu uma mensagem dele contando como estava atua",
-    "link": "https://g1.globo.com/go/goias/noticia/2026/11/29/policial-militar-se-emociona-ao-receber-agradecimento-de-homem-em-situacao-de-rua-que-ajudou-a-se-reencontrar-com-familia-reconhecimento.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/DVeN2ew05nKRlvhcuAd7E3tIx2w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/C/0FZyNVTnu960v1BnjMSw/copia-de-copia-de-padrao-foto-g1-goias-2026-11-29t210456.035.jpg",
-    "data": "2026-11-30T00:14:49.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Spain’s far-right Vox leader celebrates Sanchez defeat",
@@ -142,15 +205,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
     "imagem": null,
     "data": "2026-11-30T00:14:34.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Vassouras suspende aulas da rede municipal de ensino",
-    "resumo": "Vassouras (RJ) suspendeu as aulas da rede municipal de ensino devido as fortes chuvas que atingem a cidade. A medida é válida para esta segunda-feira (30). Segundo a prefeitura, a medida foi tomada em razão do temporal e das condições de acesso às unidades de ensino. Ainda de acordo com a prefeitura, a decisão é preventiva e prioriza a se",
-    "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/29/vassouras-suspende-aulas-da-rede-municipal-de-ensino.ghtml",
-    "imagem": null,
-    "data": "2026-11-30T00:13:44.000Z"
   },
   {
     "categoria": "Internacional",
@@ -234,15 +288,6 @@
     "data": "2026-11-29T23:08:20.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-    "resumo": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-29T22:59:53.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Direita espanhola vence eleições e pode governar com extrema-direita",
@@ -295,15 +340,6 @@
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/matias-barbosa-mg-decreta-situacao-de-emergencia-e-suspende-aulas",
     "imagem": null,
     "data": "2026-11-29T22:20:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Bukele threatens Haitian gang members if they do not surrender",
-    "resumo": "The Salvadoran president warns gangs to disarm and return missing technicians, or &#039;what comes next won&#039;t be pretty&#039;.",
-    "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-29T22:18:21.000Z"
   },
   {
     "categoria": "Brasil",
@@ -839,15 +875,6 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-    "resumo": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-    "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-11-29T02:17:31.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
     "titulo": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
     "resumo": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
     "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
@@ -925,15 +952,6 @@
     "link": "https://www.dw.com/pt-br/bruxelas-ganha-novo-museu-em-antigo-complexo-industrial-da-citroën/a-80087177?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-11-28T17:43:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "resumo": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
-    "data": "2026-11-28T16:53:20.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -1026,15 +1044,6 @@
     "data": "2026-11-28T01:30:50.000Z"
   },
   {
-    "categoria": "Ciência",
-    "fonte": "ScienceDaily",
-    "titulo": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-    "resumo": "Astronomers have discovered an extraordinarily primitive galaxy from 13 billion years ago that may carry the chemical fingerprints of the universe’s first stars. The discovery could solve a decades-old mystery surrounding ancient galaxies near the Milky Way and reveal how the building blocks of life first spread across the cosmos.",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-    "imagem": null,
-    "data": "2026-11-28T01:30:16.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
@@ -1060,15 +1069,6 @@
     "link": "https://www.cbc.ca/news/politics/bill-21-ruling-secularism-law-separatists-duhaime-st-pierre-plamondon-9.7441096?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/1ff83b84-e3b3-407e-a512-c63b6b8645a4,1795979598390/full/max/0/default.jpg?im=Crop%2Crect%3D%28695%2C0%2C4200%2C2362%29%3B",
     "data": "2026-11-27T10:48:20.000Z"
-  },
-  {
-    "categoria": "Ciência",
-    "fonte": "ScienceDaily",
-    "titulo": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-    "resumo": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
-    "link": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-    "imagem": null,
-    "data": "2026-11-27T10:01:39.000Z"
   },
   {
     "categoria": "Canadá",
