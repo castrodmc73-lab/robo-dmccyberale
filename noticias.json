@@ -1,57 +1,138 @@
 [
   {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+    "resumo": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-11-30T18:40:42.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
+    "resumo": "After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.",
+    "link": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
+    "imagem": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg",
+    "data": "2026-11-30T18:39:15.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Brasil 3 mil empregos no mês de outubro",
-    "resumo": "O Brasil criou 3271 empregos no mês de outubro segundo dados do Caged divulgados nesta segunda-feira (30).",
-    "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
+    "titulo": "Inteligência artificial será tema de curso gratuito em Teresópolis",
+    "resumo": "Curso gratuito mostra como usar inteligência artificial no trabalho e nos estudos Divulgação Curso gratuito de Inteligência Artificial será realizado entre os dias 1º e 4 de dezembro, em Teresópolis, na Região Serrana do Rio. A formação acontece na Universidade Estácio de Sá e é destinada a pessoas que desejam aprender a utilizar ferramen",
+    "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/11/30/inteligencia-artificial-sera-tema-de-curso-gratuito-em-teresopolis.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/GYn55Pp5LXx2Vp6BACVcJJwJJNU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/S/ueOYMkRnWlWKYMyPHBng/curso-regiao-serrana.jpg",
+    "data": "2026-11-30T18:38:10.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Novo empreendimento com localização estratégica e estrutura de clube em Bauru",
+    "resumo": "Reserva Hípica fica na Avenida José Henrique Ferraz, em frente à Sociedade Hípica, no Jardim Terra Branca Vitta Residencial/Divulgação A escolha de um imóvel envolve diferentes fatores, como localização, infraestrutura, opções de lazer e condições de pagamento. Em Bauru, o Reserva Hípica, lançamento da Vitta Residencial, reúne essas carac",
+    "link": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/vitta/noticia/2026/11/30/novo-empreendimento-com-localizacao-estrategica-e-estrutura-de-clube-em-bauru.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/cP_8Q5NhHW2H6Tn-BjNgc6upHYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/n/GgBrpoR16M6WyAUEFSAw/img16-fachada-hr.jpg",
+    "data": "2026-11-30T18:37:16.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Três pessoas são detidas por furto de energia em operação contra 'gatos' em Santarém",
+    "resumo": "Operação flagrou ligações clandestinas em três pontos da cidade. Divulgação Três pessoas foram levadas para a delegacia de Polícia Civil durante uma operação de combate ao furto de energia em Santarém, no oeste do Pará. A fiscalização, realizada nos dias 25 e 26 de novembro, flagrou quatro ligações clandestinas nos bairros Nova República ",
+    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/11/30/tres-pessoas-sao-detidas-por-furto-de-energia-em-operacao-contra-gatos-em-santarem.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/OczhmaKLScE6qUcQUtqELdz1U8g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/O/dbANbYQHyiXUeYrd9NgA/whatsapp-image-2026-11-30-at-15.27.09.jpeg",
+    "data": "2026-11-30T18:35:24.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Carro capota em ribanceira após motorista passar mal na Carvalho Pinto, em Caçapava",
+    "resumo": "Um acidente deixou quatro pessoas feridas na Rodovia Carvalho Pinto (SP-070), na altura do km 123, em Caçapava, nesta segunda-feira (30). Segundo a Ecovias Leste Paulista, o motorista sofreu um mal súbito, perdeu o controle da direção e bateu contra a mureta de proteção. Com o impacto, o veículo capotou e caiu em uma ribanceira. O conduto",
+    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/30/carro-capota-em-ribanceira-apos-motorista-passar-mal-na-carvalho-pinto-em-cacapava.ghtml",
     "imagem": null,
-    "data": "2026-11-30T17:43:23.000Z"
+    "data": "2026-11-30T18:35:10.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Suspeito de dopar mulheres, filmar estupros e divulgar vídeos é preso em SC após investigação internacional",
-    "resumo": "Suspeito de dopar mulheres, filmar estupros e compartilhar vídeos em grupos internacionais é preso em SC Polícia Federal/Divulgação Um homem investigado por crimes sexuais contra mulheres foi preso preventivamente em Florianópolis nesta segunda-feira (30). Segundo a Polícia Federal, ele usava sedativos para dopar e deixar as vítimas incon",
-    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/30/suspeito-dopar-mulheres-filmar-estupros-divulgar-videos-preso-sc-investigacao-internacional.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/R7lv7RdppfPNJxLTgaBKsdfUYLI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/N/wN9jY6R7AsicBu32M6Qg/whatsapp-image-2026-11-30-at-13.04.00.jpeg",
-    "data": "2026-11-30T17:43:21.000Z"
+    "titulo": "Novo Mercadão reúne gastronomia, música e conforto no happy hour em Ribeirão",
+    "resumo": "Novo Mercadão reúne gastronomia, música e conforto no happy hour em Ribeirão Crédito: Divulgação. Desacelerar após um dia intenso de trabalho e reunir os amigos, os colegas de profissão ou a própria família para brindar e colocar a conversa em dia faz parte do DNA de Ribeirão Preto. Celebrando 18 anos de história na Zona Sul do município ",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/especial-publicitario/mafra-gestao-integrada-novo-mercadao-18-anos-de-historia-rumo-ao-futuro/noticia/2026/11/30/novo-mercadao-reune-gastronomia-musica-e-conforto-no-happy-hour-em-ribeirao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/1w8accOpN9eGI-ITgSy0ye4I99o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/k/yUrzGGTbi0mUOnYspNIA/novomercadao-outubro-banner-1600x900px-27-01.jpg",
+    "data": "2026-11-30T18:32:15.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "The best Cyber Monday deals we’ve found so far",
+    "resumo": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still [&#8230;]",
+    "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-11-30T18:32:14.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Polícia investiga abuso sexual contra adolescentes mineiras no Complexo do Alemão",
-    "resumo": "Polícia investiga abuso sexual contra adolescentes mineiras no Complexo do Alemão Reprodução Duas adolescentes de 16 anos, uma delas grávida, foram acolhidas por guardas municipais na noite de sábado (28), em Copacabana, na Zona Sul do Rio. As jovens pediram ajuda aos agentes e relataram ter sido vítimas de violência sexual no Complexo do",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/30/policia-investiga-abuso-sexual-contra-adolescentes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/-AL42ekN0Ub5NhuJXQ86Jqy5Gi0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/F/Ib6bHuTrSsicJrK8Ed6A/imagem-cortada-78-fotor-20261130144143.png",
-    "data": "2026-11-30T17:43:20.000Z"
+    "titulo": "'Star Wars: Starfighter' ganha primeiro trailer com Ryan Gosling em destaque; ASSISTA",
+    "resumo": "Ryan Gosling em cena de 'Star Wars: Starfighter' Reprodução/YouTube A Disney divulgou nesta segunda-feira (30) o primeiro trailer do filme \"Star Wars: Starfighter\", que tem Ryan Gosling como personagem principal da trama. O filme focará em novos personagens do universo fictício, e a história se passará aproximadamente cinco anos após os e",
+    "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/11/30/star-wars-starfighter-ganha-primeiro-trailer-com-ryan-gosling-em-destaque-assista.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/bMm2gggr3uXNla7MfCI41Ga9g0k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/8/R7bBeyTHuW9zswysgtbw/fotos-g1-1920-x-1080-px-2-.png",
+    "data": "2026-11-30T18:31:32.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Alessandro Vieira critica atuação do presidente do Senado no caso Master: 'Com Alcolumbre, não teremos apuração de nada'",
-    "resumo": "O senador Alessandro Vieira (MDB-SE) criticou nesta segunda-feira (30) a atuação do presidente do Senado, Davi Alcolumbre (União-AP), diante das denúncias envolvendo o Banco Master. As declarações foram dadas em entrevista ao Estúdio i, da GloboNews. \"A gente sabe que com Davi Alcolumbre a gente não vai ter apuração de absolutamente nada\"",
-    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/alessandro-vieira-entrevista-estudio-i.ghtml",
+    "titulo": "Desembargador Elton Leme vence eleição e será o novo presidente do Tribunal de Justiça do RJ",
+    "resumo": "Desembargador Elton Martinez Carvalho Leme será presidente do TJRJ em 2027. Rafael Oliveira/TJRJ O desembargador Elton Martinez Carvalho Leme foi eleito nesta segunda-feira (30) presidente do Tribunal de Justiça do Rio de Janeiro (TJRJ) para o biênio 2027/2028. Ele recebeu 132 votos dos integrantes do Tribunal Pleno e vai substituir o atu",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/30/desembargador-elton-leme-vence-eleicao-tjrj.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gAxkfkp16mtCQ85rakS63fNdG_8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/B/1t0v9ORAGbcBTELoBR1w/55681373802-1283714191-k.jpg",
+    "data": "2026-11-30T18:31:21.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Motorista embriagado bate em carro estacionado, atropela casal de moto e foge no ES; veja VÍDEO",
+    "resumo": "Motorista embriagado bate em carro, atropela casal de moto e foge em São Mateus Um motorista de 59 anos, que estava embriagado, foi preso depois de bater em um carro estacionado e atingir um casal que estava em uma moto, em São Mateus, no Norte do Espírito Santo, no sábado (28). Segundo a Polícia Militar, depois do acidente, ele fugiu sem",
+    "link": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/11/30/motorista-embriagado-bate-em-carro-estacionado-atropela-casal-de-moto-e-foge-no-es-veja-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/aPHRz_w4CoKV_CdoDAg7efZNx_A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/L/uzk6A5SHuCOzwC4kiktg/thumb-fotos-2026-11-30t125609.735.jpg",
+    "data": "2026-11-30T18:30:42.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Bolivia deploys army nationwide amid strike over diesel price hike",
+    "resumo": "Bolivia&#039;s ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
     "imagem": null,
-    "data": "2026-11-30T17:42:20.000Z"
+    "data": "2026-11-30T18:30:37.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Taubaté abre nesta terça-feira (1º) inscrições para 2.081 vagas em cursos gratuitos; veja como participar",
-    "resumo": "Cidade de Taubaté. Divulgação/Prefeitura de Taubaté As Escolas do Trabalho de Taubaté abrem, a partir desta terça-feira (1º), inscrições para 2.081 vagas em cursos profissionalizantes gratuitos para 2027. As oportunidades estão distribuídas em oito unidades do município e abrangem diferentes áreas de formação. Há opções de cursos de belez",
-    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/11/30/taubate-abre-nesta-terca-feira-1o-inscricoes-para-2081-vagas-em-cursos-gratuitos-veja-como-participar.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/n6caeRSMr-6NEI6BZSsrGerDXOQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/p/ZZhltuRUAkWs0l60NQwQ/publi-anistia-1-.jpeg",
-    "data": "2026-11-30T17:39:34.000Z"
+    "titulo": "Homem é preso por suspeita de ligação com o tráfico de drogas em Angra dos Reis",
+    "resumo": "Homem é preso suspeito de envolvimento com tráfico de drogas em Angra dos Reis Divulgação/Disque Denúncia Um homem foi preso por suspeita de envolvimento com o tráfico de drogas neste fim de semana, no Morro da Fortaleza, em Angra dos Reis (RJ). A ação foi realizada por policiais militares do Serviço Reservado após uma denúncia encaminhad",
+    "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/11/30/homem-e-preso-por-suspeita-de-ligacao-com-o-trafico-de-drogas-em-angra-dos-reis.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/J5lfm13I7sw0E_4bZpl1kdY2i_4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/I/mFDf90QBGsPdAbqPByBA/30-11-2026-1-whatsapp-image-2026-11-29-at-23.05.53-1-.jpeg",
+    "data": "2026-11-30T18:30:28.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Resumão diário #2250: Helicóptero do Samu cai no Paraná e deixa três pessoas feridas; STF determina reforço no combate a queimadas no Pará e no Maranhão e mais",
-    "resumo": "Helicóptero do Samu cai no Paraná e deixa três pessoas feridas. STF determina reforço no combate a queimadas no Pará e no Maranhão. Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos. Vox, de extrema direita, se fortalece e cobrará preço alto para levar o PP ao poder na Espanha. Esquerda x direita na Europa",
-    "link": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/11/30/resumao-diario-2250-helicoptero-do-samu-cai-no-parana-e-deixa-tres-pessoas-feridas-stf-determina-reforco-no-combate-a-queimadas-no-para-e-no-maranhao-e-mais.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/sVt3xHePw5bmaiT75Cjz2EVAJy8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/Z/P/3DBiGATciJvvQc3jv7iw/podcasts-3000x1688-sem-logo-14.png",
-    "data": "2026-11-30T17:38:48.000Z"
+    "titulo": "Moto aquática bate em canoa havaiana e deixa homem ferido em praia de Maceió",
+    "resumo": "Moto aquática atingiu canoa havaiana em acidente em Maceió Um homem ficou ferido após uma moto aquática bater em uma canoa havaiana no mar da Ponta Verde, em Maceió, no sábado (28). O acidente aconteceu nas proximidades do Marco dos Corais. 📱Participe do canal do g1 Alagoas Segundo relatos de pessoas que estavam na canoa, o grupo fazia u",
+    "link": "https://g1.globo.com/al/alagoas/noticia/2026/11/30/moto-aquatica-bate-em-canoa-havaiana-e-deixa-homem-ferido-em-praia-de-maceio.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/z2amDs3DeB2aGKFmhHO_1XV6ix0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/N/4ILh9LQ2GgiN2MXB2C1A/captura-de-tela-2026-11-30-145022.png",
+    "data": "2026-11-30T18:30:17.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Can Eisenkot break Israel’s political deadlock?",
+    "resumo": "The prime minister-designate faces a December 6 deadline to form a coalition.",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T18:30:09.000Z"
   },
   {
     "categoria": "Economia",
@@ -60,34 +141,187 @@
     "resumo": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
     "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg",
-    "data": "2026-11-30T17:33:44.000Z"
+    "data": "2026-11-30T18:28:22.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Novo Mercadão anuncia mais de R$ 700 mil em melhorias a partir de 2027",
-    "resumo": "Novo Mercadão anuncia mais de R$ 700 mil em melhorias a partir de 2027 Crédito: Divulgação. Depois de comemorar 18 anos de história, o Novo Mercadão da Cidade se prepara para uma nova fase. A partir de 2027, o complexo da Zona Sul de Ribeirão Preto começa a executar o seu Plano de Ação, com investimento superior a R$ 700 mil distribuído e",
-    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/especial-publicitario/mafra-gestao-integrada-novo-mercadao-18-anos-de-historia-rumo-ao-futuro/noticia/2026/11/30/novo-mercadao-anuncia-mais-de-r-700-mil-em-melhorias-a-partir-de-2027.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/mlplfqwJnrN2l7yavba3FEcg56E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/5/03tfZvQRuko2eLTd8lkQ/1.jpg",
-    "data": "2026-11-30T17:33:27.000Z"
+    "titulo": "Helicóptero do Samu que caiu no Paraná havia transportado recém-nascido em deslocamento anterior",
+    "resumo": "Helicóptero do Samu cai no Paraná Antes de cair em Rolândia, no norte do Paraná, o helicóptero do Serviço de Atendimento Móvel de Urgência (Samu) havia realizado o transporte de um recém-nascido. A informação foi confirmada por Etore Moscardi, diretor técnico do Samu de Maringá. Na manhã desta segunda-feira (30), a equipe deixou a criança",
+    "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/11/30/helicoptero-do-samu-queda-recem-nascido-deslocamento-anterior.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/MStnE2pqEj4iD0hUG8dC47BBXIQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/m/xDrQMJRuOXRkezw0hcAg/whatsapp-image-2026-11-30-at-13.00.34.jpeg",
+    "data": "2026-11-30T18:26:56.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Leão Simba morre aos 26 anos após 21 anos no Zoo de Varginha, MG",
-    "resumo": "Leão Simba morre aos 26 anos após 21 anos no Zoo de Varginha, MG O leão Simba morreu no fim da tarde de sábado (28), aos 26 anos. O animal viveu 21 desses anos no Parque Zoobotânico de Varginha, para onde foi transferido em 2005 após ser resgatado em Uberaba, no Triângulo Mineiro. 📲 Siga a página do g1 Sul de Minas no Instagram Segundo o",
-    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/11/30/leao-simba-morre-aos-26-anos-apos-21-anos-no-zoo-de-varginha-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ydqYf-Mz-0-RAQG3QA4cv0Pa8P0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/4/QskQq2QAqYJVCPkDwVAA/montagemsimba.jpg",
-    "data": "2026-11-30T17:33:11.000Z"
+    "titulo": "Chuvas provocam estragos em nove bairros de Teresópolis; dois idosos ficam desalojados",
+    "resumo": "Fortes chuvas causam danos em nove bairros e deixam idosos desalojados em Teresópolis As fortes chuvas registradas durante o fim de semana provocaram estragos em pelo menos nove bairros de Teresópolis, na Região Serrana do Rio. Entre as ocorrências estão deslizamentos de terra, queda de muros e árvores, problemas estruturais em imóveis e ",
+    "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/11/30/chuvas-provocam-estragos-em-nove-bairros-de-teresopolis-dois-idosos-ficam-desalojados.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/ydLjLql2Lgrol0fgn5c_2Q-9RBo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/V/QwTFM7Qa2fiRfNBwOdkg/teresopolis-2.jpg",
+    "data": "2026-11-30T18:23:58.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "DWP cyber attack likely carried out using AI, says Burnham",
+    "resumo": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
+    "data": "2026-11-30T18:23:03.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Anthropic delays AI model release to focus on safer technology",
+    "resumo": "Anthropic advocates for regulations allowing the US government to halt development of overly powerful AI models.",
+    "link": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T18:21:19.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+    "resumo": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T18:19:46.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Kosovo, Albania and Morocco sign onto Board of Peace Gaza force",
+    "resumo": "US-backed body&#039;s envoy Nickolay Mladenov says Israel has approved the move to stand up Gaza \"Stabilization Force\".",
+    "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T18:13:33.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "‘Trash Geyser’ Is Latest Trouble at a Closed California Landfill",
+    "resumo": "A powerful eruption of gas and waste at the Chiquita Canyon Landfill on Nov. 16 prompted many residents to temporarily relocate. Complaints about the site have persisted for years.",
+    "link": "https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html",
+    "imagem": "https://static01.nyt.com/images/2026/11/24/multimedia/00xp-trash-geyser/00xp-trash-geyser-mediumSquareAt3X.jpg",
+    "data": "2026-11-30T18:13:08.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Pakistan and India tussle over Netflix programming",
+    "resumo": "The latest move in a back-and-forth brawl between the access to each other&#039;s media content.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/pakistan-and-india-tussle-over-netflix-programming?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T18:10:34.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+    "resumo": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
+    "link": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+    "imagem": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg",
+    "data": "2026-11-30T18:08:55.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Pregnant New Mexico Inmate Arrested Days After Escape From Whataburger Parking Lot",
+    "resumo": "Rebecca Taylor, 26, fled in a New Mexico Corrections Department transport vehicle on Wednesday on her way back to prison from a prenatal appointment.",
+    "link": "https://www.nytimes.com/2026/11/30/us/pregnant-inmate-captured-new-mexico.html",
+    "imagem": null,
+    "data": "2026-11-30T18:06:34.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Tribunal em Paris nega recurso a Sarkozy e mantém pena de cinco anos de prisão",
+    "resumo": "Ex-presidente foi acusado de receber dinheiro da Líbia para financiar campanha ao governo. Ele anunciou que vai recorrer à mais alta instância francesa.",
+    "link": "https://www.dw.com/pt-br/tribunal-em-paris-nega-recurso-a-sarkozy-e-mantém-pena-de-cinco-anos-de-prisão/a-80101009?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-11-30T18:04:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Quebec Court of Appeal rules MNAs can begin session without swearing oath to King",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/canada/montreal/livestory/oath-to-king-quebec-appeal-court-national-assembly-mnas-9.7439998?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/0af52f58-97f3-414c-8f23-8b15859ffad2,1795828212248/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C94%2C4000%2C2250%29%3B",
+    "data": "2026-11-30T18:00:49.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Ukraine says it is ready to compromise, but Russia’s Putin is not",
+    "resumo": "Ukraine&#039;s President Volodymyr Zelenskyy says he&#039;s ready for compromise, but Russia&#039;s Vladimir Putin is not.",
+    "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/30/ukraine-says-it-is-ready-to-compromise-but-russias-putin-is-not?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T17:58:57.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "War-scarred Sudan grapples with silent crisis of suicide and trauma",
+    "resumo": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors.",
+    "link": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T17:50:11.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Cunhada registrou em live execução de irmãos e desespero de crianças durante ataque com 30 tiros em MS",
-    "resumo": "Live registra tiros e gritos de desespero durante ataque com mortes de irmãos em MS Uma transmissão ao vivo pela internet registrou momentos de desespero durante o ataque a tiros que deixou três mortos e dois feridos neste domingo (29), no Jardim Nhanhá, em Campo Grande. A mulher que fazia a live é cunhada de dois dos mortos: Elizângela d",
-    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/11/30/cunhada-registrou-em-live-execucao-de-irmaos-e-desespero-de-criancas-durante-ataque-com-30-tiros-em-ms.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/SxOKVU3k2N9qC8aGpyaGv-65nX0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/R/kSOF84SaGuhLT56XCPpA/design-sem-nome-2026-11-30t133923.102.jpg",
-    "data": "2026-11-30T17:32:49.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Inflação vai apurar preço de vacina, acessório de celular e energético",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> ",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico",
+    "imagem": null,
+    "data": "2026-11-30T17:50:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Liberais flexibilizam \"cordão sanitário\" contra ultradireita e reacendem debate na Alemanha",
+    "resumo": "Mudança em diretriz do Partido Liberal Democrático (FDP) reabre discussão sobre o \"cordão sanitário\", mecanismo usado por forças tradicionais para evitar cooperação com a ultradireita alemã.",
+    "link": "https://www.dw.com/pt-br/liberais-flexibilizam-cordão-sanitário-contra-ultradireita-e-reacendem-debate-na-alemanha/a-80100025?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-11-30T17:49:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Harry Styles concertgoer caught on camera falling from arena balcony",
+    "resumo": "An overzealous concertgoer took a nasty tumble at this weekend's Harry Styles concert in Melbourne, toppling over a balcony railing while apparently posing for a friend's camera.",
+    "link": "https://www.cbc.ca/news/entertainment/harry-styles-concert-fan-fall-9.7441696?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/3ba5b1bc-7ffc-4d5c-873d-afd292e69243,1796052042717/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C435%2C244%29%3B",
+    "data": "2026-11-30T17:48:11.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Manitoba's Wab Kinew stands by remark on secularism law after Quebec premier's pushback",
+    "resumo": "Manitoba Premier Wab Kinew is not backing down on critical comments he made about a Quebec law after getting pushback from the French-speaking province.",
+    "link": "https://www.cbc.ca/news/canada/manitoba/kinew-quebec-comments-9.7441980?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/6e6bf9b8-274b-47b7-9380-e50684c77cb6,1796060450969/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C104%2C4032%2C2268%29%3B",
+    "data": "2026-11-30T17:46:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+    "resumo": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov&#039;t with Israeli PM Netanyahu.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T17:44:09.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Nvidia touts new export control as Huang readies for US Congress hearings",
+    "resumo": "Lawmakers set to probe reinstated tech giant CEO&#039;s affair with alleged Chinese spy later this week.",
+    "link": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-11-30T17:36:41.000Z"
   },
   {
     "categoria": "Internacional",
@@ -97,33 +331,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
     "imagem": null,
     "data": "2026-11-30T17:32:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Rio Paraíba do Sul transborda em bairro de Aperibé",
-    "resumo": "Rio Paraíba do Sul transborda em bairro de Aperibé O Rio Paraíba do Sul atingiu a cota de transbordo na manhã desta segunda-feira (30) no bairro Porto das Barcas, em Aperibé, no Noroeste Fluminense. Apesar da elevação do nível da água, nenhuma residência foi atingida até o momento. Conforme a secretária de Defesa Civil de Aperibé, Daniela",
-    "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/30/rio-paraiba-do-sul-transborda-em-bairro-de-aperibe.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/M3S1adcGNKRlZr1Tmru32_nKCts=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/F/K2FqzCTkeyMPpdsGbjgA/rio-paraiba-aperibe.png",
-    "data": "2026-11-30T17:28:39.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Festival Guarnicê de Cinema está com inscrições abertas para a 50ª edição",
-    "resumo": "Festival Guarnicê de Cinema está com inscrições abertas para a 50ª edição Reprodução/ Divulgação Estão abertas as inscrições para a 50ª edição do Festival Guarnicê de Cinema, que será realizada de 4 a 10 de junho de 2027, em formato híbrido. As inscrições são gratuitas e podem ser feitas até 31 de dezembro de 2026, por meio de formulário ",
-    "link": "https://g1.globo.com/ma/maranhao/cultura/noticia/2026/11/30/festival-guarnice-de-cinema-esta-com-inscricoes-abertas-para-a-50a-edicao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/NZUrPcnY8JJ3iuGjYnkbtPVraJM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/Z/niT5LxQkek6TFuC774og/montagens-1920-x-1080-px-48-.png",
-    "data": "2026-11-30T17:27:52.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Iluminação de Natal será acesa nesta terça (1º) em Teresina; veja programação",
-    "resumo": "Decoração de Natal de Teresina em 2025 Reprodução/Lucas Dias (Semcom) A iluminação natalina de Teresina ganha vida na terça-feira (1º), às 18h, no Parque da Cidadania. A abertura da programação conta com apresentações musicais, de dança e da Orquestra Sanfônica de Teresina. Segundo a Prefeitura de Teresina, o evento marcará a ativação dos",
-    "link": "https://g1.globo.com/pi/piaui/noticia/2026/11/30/iluminacao-natalina-teresina.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ycxjffRiPTYg8r8IAqObOWxR5OM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/q/R/6NWgdlRbymzEhW6HZQxQ/padrao-imagem-g1-19-.png",
-    "data": "2026-11-30T17:26:26.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -144,15 +351,6 @@
     "data": "2026-11-30T17:21:14.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "DWP cyber attack likely carried out using AI, says Burnham",
-    "resumo": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a47/live/eb2a8410-ecd4-11f1-9bde-a990e3a760d4.jpg",
-    "data": "2026-11-30T17:20:40.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Estonia prepares to close Russian border crossings, deepening rift",
@@ -160,15 +358,6 @@
     "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
     "imagem": null,
     "data": "2026-11-30T17:19:48.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "What is Ireland’s ‘triple lock’ on military neutrality?",
-    "resumo": "Ireland’s government says reforms will support peacekeeping, but critics fear they could undermine military neutrality.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T17:19:22.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -180,31 +369,22 @@
     "data": "2026-11-30T17:19:12.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Flights resume at Edinburgh Airport after EasyJet plane incident",
-    "resumo": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-11-30T17:16:09.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Did Netanyahu avoid clearing the International Stabilization Force?",
-    "resumo": "Al Jazeera spoke to Israeli analyst Yariv Oppenheimer who questioned the timing of Israel&#039;s approval of the ISF.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "MPE pede desaprovação de contas de campanha de Michelle Bolsonaro",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/mpe-pede-desaprovacao-de-contas-de-campanha-de-michelle-bolsonaro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/mpe-pede-desaprovacao-de-contas-de-campanha-de-michelle-bolsonaro",
     "imagem": null,
-    "data": "2026-11-30T17:14:24.000Z"
+    "data": "2026-11-30T17:12:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
-    "resumo": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
-    "link": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg",
-    "data": "2026-11-30T17:06:27.000Z"
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Mais de 9 milhões de estudantes negros estão em escolas sem saneamento",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento",
+    "imagem": null,
+    "data": "2026-11-30T17:10:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -225,15 +405,6 @@
     "data": "2026-11-30T17:00:38.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
-    "resumo": "After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.",
-    "link": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg",
-    "data": "2026-11-30T17:00:01.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Alison dos Santos é eleito Atleta do Ano pela federação de atletismo",
@@ -246,7 +417,7 @@
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Corte de apelação de Paris mantém condenação de Sarkozy",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p> ",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>U",
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
     "imagem": null,
     "data": "2026-11-30T16:52:00.000Z"
@@ -259,15 +430,6 @@
     "link": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-a-jogadora-brasileira-presa-na-rússia/a-80098709?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-11-30T16:52:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-    "resumo": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T16:49:35.000Z"
   },
   {
     "categoria": "Brasil",
@@ -297,24 +459,6 @@
     "data": "2026-11-30T16:42:41.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "The best Cyber Monday deals we’ve found so far",
-    "resumo": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals expired over the course of the last few days, though in most cases, it’s simply a case of one retailer no longer offering a deal while others still [&#8230;]",
-    "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-11-30T16:40:24.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
-    "resumo": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T16:37:54.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Men who broke into country home of Prince William, Princess Catherine plead guilty, apologize in court",
@@ -331,33 +475,6 @@
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-da-cinco-dias-para-governo-reforcar-combate-queimadas-no-para",
     "imagem": null,
     "data": "2026-11-30T16:27:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-    "resumo": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
-    "link": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T16:23:48.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Modi government advances bid to expand parliament, set quota for women",
-    "resumo": "The government of India&#039;s Prime Minister Narendra Modi pushes for a 50 percent increase and reserved seats for women.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T16:11:39.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
-    "resumo": "Israel approves a US-backed Gaza force to disarm Hamas as attacks on Gaza continue.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T16:11:21.000Z"
   },
   {
     "categoria": "Economia",
@@ -432,15 +549,6 @@
     "data": "2026-11-30T15:42:06.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-    "resumo": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T15:35:47.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Ontario food bank visits pass 9 million, report shows",
@@ -466,24 +574,6 @@
     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/lula-parabeniza-alberto-nunez-jeijoo-apos-vitoria-da-direita-espanhola",
     "imagem": null,
     "data": "2026-11-30T15:26:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-    "resumo": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T15:22:27.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
-    "resumo": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don&#039;t see peace on the horizon.",
-    "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-11-30T15:20:40.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -520,33 +610,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-11-30T15:10:04.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Dia do Evangélico: entenda a data e saiba onde é feriado",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/dia-do-evangelico-entenda-data-e-saiba-onde-e-feriado\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><strong>Em ",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/dia-do-evangelico-entenda-data-e-saiba-onde-e-feriado",
-    "imagem": null,
-    "data": "2026-11-30T15:02:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-lamenta-morte-de-eunicio-oliveira-dialogo-sempre-respeitoso\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-lamenta-morte-de-eunicio-oliveira-dialogo-sempre-respeitoso",
-    "imagem": null,
-    "data": "2026-11-30T14:46:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Anvisa aprova primeira caneta de semaglutida sintética para emagrecer",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/anvisa-aprova-primeira-caneta-de-semaglutida-sintetica-para-emagrecer",
-    "imagem": null,
-    "data": "2026-11-30T14:44:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -684,15 +747,6 @@
     "data": "2026-11-30T11:52:42.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Corrections officers 'losing the battle' against drones, contraband in Quebec prisons",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/canada/montreal/corrections-officers-losing-the-battle-against-drones-contraband-in-quebec-prisons-9.7437689?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/73cd2861-f25c-432e-9806-5720c290a270,1795818206904/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
-    "data": "2026-11-30T11:31:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Quem é Alberto Feijóo, líder conservador que poderá governar a Espanha",
@@ -757,12 +811,12 @@
   },
   {
     "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "‘Trash Geyser’ Is Latest Trouble at a Closed California Landfill",
-    "resumo": "A powerful eruption of gas and waste at the Chiquita Canyon Landfill on Nov. 16 prompted many residents to temporarily relocate. Complaints about the site have persisted for years.",
-    "link": "https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/24/multimedia/00xp-trash-geyser/00xp-trash-geyser-mediumSquareAt3X.jpg",
-    "data": "2026-11-30T10:04:14.000Z"
+    "fonte": "NPR",
+    "titulo": "Who will clean up when AI data centers become obsolete?",
+    "resumo": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x2268+0+0/resize/4032x2268!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2F76%2Fd714afcd4881b6170ebe18edc74e%2Fgettyimages-2292054951.jpg",
+    "data": "2026-11-30T10:00:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -776,10 +830,10 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
-    "titulo": "Who will clean up when AI data centers become obsolete?",
-    "resumo": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x2268+0+0/resize/4032x2268!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9c%2F76%2Fd714afcd4881b6170ebe18edc74e%2Fgettyimages-2292054951.jpg",
+    "titulo": "Can Duterte&apos;s &apos;drug war&apos; trial restore faith in international justice?",
+    "resumo": "Former Philippine President Rodrigo Duterte&apos;s trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fc0%2Fd4e79e494d13937f4d3866f92c9c%2Fduterte-trial.jpeg",
     "data": "2026-11-30T10:00:00.000Z"
   },
   {
@@ -789,24 +843,6 @@
     "resumo": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
     "link": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F60%2Fa4ac3b9d444486574f1ee15f19b3%2Fgettyimages-2164573683.jpg",
-    "data": "2026-11-30T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Can Duterte&apos;s &apos;drug war&apos; trial restore faith in international justice?",
-    "resumo": "Former Philippine President Rodrigo Duterte&apos;s trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fc0%2Fd4e79e494d13937f4d3866f92c9c%2Fduterte-trial.jpeg",
-    "data": "2026-11-30T10:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Rivalry, revenge between India-based gangs appear to be behind Winnipeg killing: experts",
-    "resumo": "An ongoing rivalry between two gangs fighting for turf in Canada — and seeking revenge for past killings — appears to have been behind a 2023 Winnipeg killing that a former top lieutenant of an international Indian organized crime group is wanted for, experts say.",
-    "link": "https://www.cbc.ca/news/canada/manitoba/gill-murder-winnipeg-goldy-brar-gang-feud-9.7439585?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1.6975940,1714791866000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
     "data": "2026-11-30T10:00:00.000Z"
   },
   {
@@ -852,15 +888,6 @@
     "resumo": "Growing up, Sonia Saikaley was often called upon to translate for her Arabic-speaking mother. Now 93, her mother's dementia is leading her to lose language altogether. But, as Saikaley writes, she's found new ways to translate to help provide comfort for her mom.",
     "link": "https://www.cbc.ca/news/canada/ottawa/first-person-ottawa-language-dementia-mother-daughter-9.7303411?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/320de98e-b02c-46c5-a28b-7b325c42f836,1795103362756/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C114%2C480%2C270%29%3B",
-    "data": "2026-11-30T09:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Is Russia putting a nuclear weapon in space? That would be a direct violation of international law",
-    "resumo": "Last week, German intelligence concluded that Russia has plans to launch a nuclear weapon into orbit around the Earth by the end of the year. But doing so would be a direct violation of the United Nations Outer Space Treaty. Can anything be done?",
-    "link": "https://www.cbc.ca/news/science/russia-nuclear-weapon-9.7439192?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/abe7d609-a421-45e4-8869-a1192c495d75,1795807786835/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C466%2C262%29%3B",
     "data": "2026-11-30T09:00:00.000Z"
   },
   {
@@ -1008,15 +1035,6 @@
     "data": "2026-11-29T12:55:28.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Sigla populista de esquerda alemã desafia bloqueio à AfD e aprofunda divisão interna",
-    "resumo": "BSW decide não compor alianças formais com a ultradireita, mas aceita cooperar em \"questões específicas\", decisão que levou à renúncia de dezenas de dirigentes. Líder da legenda se diz contra a \"demonização\" da AfD.",
-    "link": "https://www.dw.com/pt-br/sigla-populista-de-esquerda-alemã-desafia-bloqueio-à-afd-e-aprofunda-divisão-interna/a-80089959?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-11-29T11:44:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be",
@@ -1024,24 +1042,6 @@
     "link": "https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html",
     "imagem": null,
     "data": "2026-11-29T10:01:04.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Mover’s Remorse: Conservatives Rethink Leaving California for Texas",
-    "resumo": "The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.",
-    "link": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/29/multimedia/29nat-TX-CA-paul-bqkz/29nat-TX-CA-paul-bqkz-mediumSquareAt3X-v3.jpg",
-    "data": "2026-11-29T10:00:40.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
-    "resumo": "Médicos homens são proibidos de atender mulheres em várias regiões do país. Medida reforça \"apartheid de gênero\" imposto pelo regime fundamentalista.",
-    "link": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-11-29T09:35:00.000Z"
   },
   {
     "categoria": "Ciência",
