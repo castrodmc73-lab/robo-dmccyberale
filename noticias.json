@@ -1,5 +1,347 @@
 [
   {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+    "resumo": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.<br><br>",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4200x2472+0+0/resize/4200x2472!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F28%2F1f6a8b4644538917845b9c4a475b%2Fgettyimages-2298257785.jpg",
+    "data": "2026-12-04T19:43:17.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+    "resumo": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity to challenge his conviction and death sentence in the federal courts.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/00dc-scotus-hasan-tbmz/00dc-scotus-hasan-tbmz-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T19:40:41.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "PGR faz a primeira denúncia da Operação Sem Desconto, que mirou fraudes no INSS",
+    "resumo": "CPMI que investiga descontos ilegais de aposentados ouve Alessandro Stefanutto, ex-presidente do INSS Jornal Nacional/ Reprodução A Procuradoria-Geral da República (PGR) denunciou 20 pessoas por suspeita de envolvimento no esquema de descontos de mensalidades associativas de aposentados e pensionistas, sem autorização de beneficiários. En",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/04/pgr-faz-a-primeira-denuncia-da-operacao-sem-desconto-que-mirou-fraudes-no-inss.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/kXx94ocd-eW_QqPezBAp5-YbKrk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/2/PrKRpGTT2RXPBBfTQEug/globo-canal-4-20251013-2000-frame-137157.jpeg",
+    "data": "2026-12-04T19:40:34.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "CNL abre 15 vagas de emprego na Baixada Santista; veja como se inscrever",
+    "resumo": "CNL abre vagas de emprego. Jorge Júnior/Rede Amazônica A Concessionária Novo Litoral (CNL) está com 15 vagas de emprego abertas na Baixada Santista. As oportunidades estão distribuídas entre os municípios de Santos, Bertioga e Itanhaém, com opções para profissionais de diferentes áreas. Os interessados podem consultar os requisitos de cad",
+    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/cnl-abre-15-vagas-de-emprego-na-baixada-santista-veja-como-se-inscrever.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/dCZ7s03W54f8VeBnyMUqfyFcuEQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/x/AJxLxMTbGKUBriI28OqQ/carteira-2.jpg",
+    "data": "2026-12-04T19:40:27.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fórum Santos 500+ debate o futuro da Cidade com foco nas pessoas",
+    "resumo": "Agenda Santos 500 + Divulgação O futuro de Santos foi tema do sétimo e último encontro do ano do Fórum Santos 500+, realizado em 26 de novembro, no auditório do Grupo Tribuna. Com o tema “Caminhos para o Futuro”, o evento reuniu representantes do poder público, pesquisadores, empresários e especialistas para discutir como a Cidade pode se",
+    "link": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/grupo-tribuna-agenda-santos-500/noticia/2026/12/04/forum-santos-500-debate-o-futuro-da-cidade-com-foco-nas-pessoas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/1M95CjIRSi7HHj-iNj27WLaUT-8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/B/YsIEG0QGWefea25fFd3w/261126santos500mais33.jpg",
+    "data": "2026-12-04T19:38:40.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Idoso confessa ter matado cadela a pauladas e é conduzido à delegacia no Piauí",
+    "resumo": "Idoso confessa ter matado cadela a pauladas e é conduzido à delegacia no Piuaí SSP-PI Um idoso de 73 anos foi conduzido à delegacia nesta sexta-feira (4), suspeito de matar uma cadela a pauladas zona rural de Pio IX, no Sul do Piauí. Segundo a Polícia Militar, o animal estava amarrado quando sofreu diversos golpes na cabeça. A cadela aind",
+    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/idoso-cadela-pauladas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/7dUWCNHolJ_8AVp72Pz0u0Jj2Ds=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/i/AerSqoTbCXsrg7Mz93rQ/edicao-imagens-g1-53-.jpg",
+    "data": "2026-12-04T19:37:06.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Covid-19: casos saltam de 8 para 253 em um mês em Juiz de Fora",
+    "resumo": "Teste de covid-19 Alexsander Ferraz/A Tribuna Jornal Quase 70% dos casos de Covid-19 registrados em Juiz de Fora em 2026 ocorreram no mês de novembro. Segundo a Secretaria de Saúde, entre janeiro e novembro foram confirmados 362 casos da doença no município. Desse total, 253 tiveram início dos sintomas no último mês. O aumento também cham",
+    "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/covid-19-casos-saltam-de-8-para-253-em-um-mes-em-juiz-de-fora.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/z2lgC4ayEpyEKPXJR5zrXu4Zk64=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/z/inre3NQgKUIyARVu08AQ/covid-1-.jpg",
+    "data": "2026-12-04T19:36:41.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Secretário de Saúde de MG diz que tem vontade de continuar no cargo, mas aguarda decisão de Cleitinho",
+    "resumo": "Autoridades de saúde acompanham doenças no Sul de Minas O secretário de Estado de Saúde de Minas Gerais, Fábio Baccheretti, ainda não sabe se continuará no cargo durante o governo de Cleitinho Azevedo (Republicanos). Em entrevista ao EPTV 1 nesta sexta-feira (4), durante visita a São Sebastião do Paraíso (MG), ele afirmou que terá uma nov",
+    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/04/secretario-de-saude-de-mg-fala-sobre-possivel-permanencia-no-cargo-no-governo-de-cleitinho.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/9IeVRhaOKi7jyQGZDk-gMtTCZuI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/2/3SkHGDTAuTdtFW1YHC8w/baccheretti.png",
+    "data": "2026-12-04T19:35:33.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+    "resumo": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T19:34:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
+    "resumo": "Imagem de Hasan divulgada pelas autoridades em 2012 Bell County Sheriff's Office/Reuters A Suprema Corte dos Estados Unidos se recusou, nesta sexta-feira (4), a suspender a execução por fuzilamento do ex-major do Exército Nidal Hasan, condenado por matar 13 pessoas na base militar Fort Hood, no Texas, em 2009. A execução está marcada para",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/04/suprema-corte-dos-eua-nao-suspende-execucao-por-fuzilamento-de-autor-de-massacre-em-base-miliar.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/J2ktclpF_zxoqE54YSrvskewi94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/V/ZpbSHNSAA4K1B46X2eCg/2431ba60-c171-11f1-a64c-550be9e3c66b.jpg-1-.jpg",
+    "data": "2026-12-04T19:33:59.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+    "resumo": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg",
+    "data": "2026-12-04T19:33:51.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Restaurantes do polo gastronômico do Canal de Camburi devem abrir até março de 2027",
+    "resumo": "Restaurantes do polo gastronômico do Canal de Camburi, em Vitória, que devem abrir em 2027 Divulgação Os primeiros restaurantes do polo gastronômico do Canal de Camburi, em Vitória, devem começar a funcionar até o fim de março de 2027. A previsão é que três dos cinco estabelecimentos previstos no projeto sejam abertos inicialmente. O praz",
+    "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/restaurantes-do-polo-gastronomico-do-canal-de-camburi-devem-abrir-ate-marco-de-2027.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Vlzbu284Xe76Zfd_pc1Y7-5Zsc8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/m/myWYL3RBOwwG6zxyFYPw/thumb-fotos-6-.jpg",
+    "data": "2026-12-04T19:32:14.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "World Health Organization warns of probable cancer risk from smoking cannabis",
+    "resumo": "Smoking cannabis is probably carcinogenic to humans, the World Health ‌Organization's cancer research agency said on Friday in its first formal assessment of the cancer hazard of the substance.",
+    "link": "https://www.cbc.ca/news/health/who-cannabis-smoking-cancer-risk-9.7448602?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/9af61229-40c0-43bf-8992-a9187d165bbe,1796410627463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3368%2C1894%29%3B",
+    "data": "2026-12-04T19:31:15.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "A Alemanha está se preparando para uma guerra espacial?",
+    "resumo": "Berlim pretende aprovar ainda este ano pacote bilionário para proteger e atacar satélites em meio à crescente militarização do espaço; Rússia, China, EUA, Irã e Coreia do Norte ampliam capacidades na área.",
+    "link": "https://www.dw.com/pt-br/a-alemanha-está-se-preparando-para-uma-guerra-espacial/a-80146596?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-04T19:31:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+    "resumo": "The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-Democrats-wmcj/04dc-Democrats-wmcj-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T19:30:52.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "State pension and child maintenance sites back online after cyber-attack",
+    "resumo": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+    "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-04T19:29:18.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Elon Musk and Other Tech Leaders Defend Jensen Huang After Senate Hearing",
+    "resumo": "Tech leaders who called the Nvidia chief irreplaceable last month said little about what he admitted under oath and instead took aim at lawmakers.",
+    "link": "https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04jensen-huang-nvidia-live-silicon-valley-reax-kwzc/04jensen-huang-nvidia-live-silicon-valley-reax-kwzc-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T19:29:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cunhãs do Caprichoso e do Garantido, Marciele Albuquerque e Livia Christina vão desfilar na Sapucaí em 2027",
+    "resumo": "Cunhãs do Caprichoso e do Garantido, Marciele e Lívia vão dividir alegoria na Sapucaí em 2027. Reprodução/Redes Sociais A rivalidade entre Caprichoso e Garantido vai dar lugar a um encontro na Marquês de Sapucaí em 2027. As cunhãs-porangas Marciele Albuquerque, do Boi Caprichoso, e Livia Christina, do Boi Garantido, vão desfilar juntas pe",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/04/cunhas-do-caprichoso-e-do-garantido-marciele-albuquerque-e-livia-christina-vao-dividir-alegoria-na-sapucai-em-2027.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Da5tCes3vcH6wtR_KegqkxAZIeI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/t/ayIWyARwu9FgFvt1AuFg/marciele-livia.jpg",
+    "data": "2026-12-04T19:28:09.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+    "resumo": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T19:28:06.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Após morte de golfinhos no litoral de SE, Fundação Mamíferos Aquáticos faz alerta à população",
+    "resumo": "Após morte de golfinhos no litoral de SE, FMA faz alerta à população Após a morte de três golfinhos da espécie Sotalia guianensis, também conhecidos como botos-cinzas, em apenas dois dias no litoral de Sergipe, a Fundação Mamíferos Aquáticos (FMA) está alertando e orientando a população sobre o que fazer ao encontrar esses e outros animai",
+    "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/04/apos-morte-de-golfinhos-no-litoral-de-se-fundacao-mamiferos-aquaticos-faz-alerta-a-populacao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/1CcgcA8upbI1aLXoJ_XLOOzfcKg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/c/zITv76QBGmIsJ60D1hQg/crop-foto-12-.png",
+    "data": "2026-12-04T19:28:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Vídeo: motorista se ajoelha no asfalto, reza e comemora após escapar ileso de batida em rodovia no interior de SP",
+    "resumo": "Motorista se ajoelha no asfalto, reza e comemora após escapar ileso de batida em rodovia Um vídeo que circula nas redes sociais mostra o momento em que o motorista de uma caminhonete se ajoelhou no asfalto, fez o sinal da cruz, rezou e comemorou ao escapar ileso de uma batida envolvendo o veículo dele e dois caminhões na tarde desta sexta",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/04/motorista-se-ajoelha-no-asfalto-reza-e-comemora-apos-escapar-ileso-de-batida-em-rodovia-no-interior-de-sp.ghtml",
+    "imagem": null,
+    "data": "2026-12-04T19:27:54.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Homem preso após ser filmado por câmeras ateando fogo em terreno em Santarém confessa crime à polícia",
+    "resumo": "Polícia identifica homem que ateou fogo em terreno no bairro Maracanã, em Santarém A Polícia Civil identificou e ouviu o homem filmado por câmeras de segurança nas proximidades de um terreno em chamas no bairro Maracanã, em Santarém, no oeste do Pará. Segundo a polícia, ele confessou ter ateado fogo no local. O caso ocorreu no dia 26 de n",
+    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/homem-preso-apos-ser-filmado-por-cameras-ateando-fogo-em-terreno-em-santarem-confessa-crime-a-policia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/BRLIPnoir43MPYZ71RoQuUk4S7Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/c/AObldOTCqxYFK4LUtCJQ/whatsapp-image-2026-12-04-at-16.15.01.jpeg",
+    "data": "2026-12-04T19:27:20.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "The Verge’s 2026 holiday gift guide",
+    "resumo": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T19:27:07.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+    "resumo": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-bolton-mjhp/dc-bolton-mjhp-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T19:27:01.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Canada Post stamp price increasing to $2 on March 22",
+    "resumo": "Canada Post announced Friday that a planned stamp price increase will take effect on March 22 of next year.",
+    "link": "https://www.cbc.ca/news/politics/canada-post-stamps-price-increase-9.7448589?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/746adc5c-e0b3-4009-b46b-7f5285696fcc,1796411630404/full/max/0/default.jpg?im=Crop%2Crect%3D%281%2C0%2C4238%2C2383%29%3B",
+    "data": "2026-12-04T19:16:08.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Canadian streamer Jacob Hillhouse detained by ICE after L.A. floodwater stunt",
+    "resumo": "Canadian streamer Jacob, who goes by SolJakey online, posted on Instagram Thursday that he had been arrested by U.S. Immigration and Customs Enforcement.",
+    "link": "https://www.cbc.ca/news/canada/jacob-hillhouse-influencer-raft-arrested-ice-9.7447912?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/4d123d18-69fe-4dd7-b7d6-4fd0d3ad03f4,1796410267815/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C327%2C476%2C267%29%3B",
+    "data": "2026-12-04T19:14:38.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
+    "resumo": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the negotiating table, experts say.",
+    "link": "https://www.cbc.ca/news/world/fake-conversation-burnham-macron-russia-9.7448108?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/7940b6f6-f70e-40c0-94ee-3222366a617e,1796406893355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C284%2C5446%2C3063%29%3B",
+    "data": "2026-12-04T19:14:23.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "resumo": "Trump's former national security adviser is sentenced to six months in prison.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+    "data": "2026-12-04T19:07:37.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Porter pilots vote in favour of striking if contract talks fail, union says",
+    "resumo": "The strike vote comes as Porter pilots try to negotiate their first-ever contract with the airline.",
+    "link": "https://www.cbc.ca/news/business/porter-pilots-strike-vote-9.7448333?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/9d3d60a6-0a62-4a52-ade6-58ae03d61f93,1796403933193/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C268%2C5148%2C2895%29%3B",
+    "data": "2026-12-04T19:07:10.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China",
+    "resumo": "The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-HUANG-ASSESS-pgzf/04dc-HUANG-ASSESS-pgzf-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T19:05:50.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "São Paulo registra 1.871 casos de covid-19 desde o início do ano",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-registra-1871-casos-de-covid-19-desde-o-inicio-do-ano",
+    "imagem": null,
+    "data": "2026-12-04T19:05:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US judge says Kennedy Center can close in bump for Trump",
+    "resumo": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T18:53:21.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Heat storms are fuelling apocalyptic fires — and Canada is at their epicentre",
+    "resumo": "As massive heat waves bake whole forests into kindling, wildfires around the world are building into what scientists call a pyrocumulonimbus: a towering column of smoke that rises far into the atmosphere and can spark lightning, whip up tornadoes, and hurl fireballs 30 kilometres. And, as a Reuters investigation reveals, Canada suffers th",
+    "link": "https://www.cbc.ca/news/science/heat-storms-fires-9.7447991?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/0f59ca80-80cd-4289-831c-3adf2a1728af,1796402369344/full/max/0/default.jpg?im=Crop%2Crect%3D%28322%2C247%2C1484%2C834%29%3B",
+    "data": "2026-12-04T18:50:10.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Fim da escala 6x1: governo publica regras para jornadas especiais",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+    "imagem": null,
+    "data": "2026-12-04T18:50:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+    "resumo": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T18:47:22.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Democrats secure 260 seats in US House – the most in more than 30 years",
+    "resumo": "The win in a rural district in Minnesota will help set up a contentious final two years of Trump’s presidency.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T18:46:21.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
+    "resumo": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir.",
+    "link": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/cc8e20eb-911b-49f2-aa9e-193c5243f5c1,1796397424743/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6254%2C3517%29%3B",
+    "data": "2026-12-04T18:45:10.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "resumo": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Rep",
+    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T18:45:03.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -18,22 +360,13 @@
     "data": "2026-12-04T18:33:59.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ex-assessor de Trump, John Bolton é condenado a 6 meses de prisão",
-    "resumo": "Foto de 9 de maio de 2018 mostra o então conselheiro de Segurança Nacional John Bolton durante reunião de gabinete com o presidente dos Estados Unidos, Donald Trump Saul Loeb / AFP O ex-assessor de Segurança Nacional do governo Trump John Bolton foi condenado nesta sexta-feira (4) a 6 meses de prisão. Bolton foi acusado de ter enviado ile",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/04/ex-assessor-de-trump-john-bolton-e-condenado-a-6-meses-de-prisao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/-Ry-JMIgL1A9Z4fhOuD4CwUn8q0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/t/6/q0NQ9LSnu5dhGWM9XrUw/boltontrump.jpg",
-    "data": "2026-12-04T18:31:05.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
-    "resumo": "A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro de 2026. O resultado é 33% maior que o saldo de US$ 5,76 bilhões registrado no mesmo mês do ano passado. As exportações somaram US$ 35,04 bilhões, com crescimento de 24,4% na comparação anual. Já as importações chegaram a US$ 27,37 bilhões, alta de 22,2%. A",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/eNoSmb1JNqGDoc-8Y2bDwNU81ps=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/I/dQfgCUR02GXdqCigc8uQ/foto-abastecimento-porto.jpg",
-    "data": "2026-12-04T18:26:09.000Z"
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+    "resumo": "Top Trump critic, who served in president&#039;s first term, pleaded guilty to mishandling classified info in June.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T18:31:20.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -54,42 +387,6 @@
     "data": "2026-12-04T18:24:10.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Polícia Militar reforça policiamento nos 139 municípios do TO durante festas de fim de ano",
-    "resumo": "Policiais militares durante policiamento PM TO/ Divulgação A Polícia Militar do Tocantins (PMTO) realiza, durante o mês de dezembro, a Operação Boas Festas 2026. A ação segue até 4 de janeiro e reforça o policiamento nos 139 municípios do estado para aumentar a segurança durante as festas de fim de ano. Segundo a PMTO, o policiamento será",
-    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/04/policia-militar-reforca-policiamento-nos-139-municipios-do-to-durante-festas-de-fim-de-ano.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/M7QBjobbiuv0OudIzfbagn40Dsk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/5/pwBb2GS52AeE78WePggA/83659ce7-9013-4cd1-812c-df73a3353479jpg.jpg",
-    "data": "2026-12-04T18:23:40.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
-    "resumo": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-erictrump-fund-qlvz/dc-erictrump-fund-qlvz-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T18:22:18.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Santos FC lamenta morte de torcedor e quer colocar 'ponto final' na violência entre torcidas",
-    "resumo": "Briga entre torcedores do Santos e Botafogo termina com morte na Rodovia dos Imigrantes O Santos Futebol Clube lamentou a morte do torcedor Nathan Silva Brito, de 23 anos, durante um confronto com integrantes da torcida do Botafogo na Rodovia dos Imigrantes, em São Paulo. Em nota, o clube afirmou que acompanha as investigações e quer colo",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/santos-fc-lamenta-morte-de-torcedor-e-quer-colocar-ponto-final-na-violencia-entre-torcidas.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/KmQNG-TkEl-5YSP5wRvmsrkwxi0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/s/6FQonbRjuBrHBXYNwLWQ/design-sem-nome-74-.png",
-    "data": "2026-12-04T18:22:04.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Here’s the latest.",
-    "resumo": "",
-    "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/heres-the-latest",
-    "imagem": null,
-    "data": "2026-12-04T18:20:22.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Five killed in explosion at Russian nuclear centre, officials say",
@@ -97,60 +394,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
     "data": "2026-12-04T18:19:52.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Santarém tem previsão de chuva para domingo e segunda, mas fumaça ainda pode afetar qualidade do ar, diz meteorologista",
-    "resumo": "Fumaça encobre a Rodovia Fernando Guilhon, em Santarém Ana Thalia A população de Santarém, no oeste do Pará, pode ter um alívio da fumaça que encobre a região com a chegada de chuva prevista para o próximo domingo (6) e na transição para segunda-feira (7). A previsão é de que a precipitação tenha maior intensidade e abrangência, podendo p",
-    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/santarem-tem-previsao-de-chuva-para-domingo-e-segunda-mas-fumaca-ainda-pode-afetar-qualidade-do-ar-diz-meteorologista.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/hUqLbi5uU6VmaY1dQMJotESMRcU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/k/gDo28xRRag9BQw6hWjJw/whatsapp-image-2026-10-19-at-09.37.09.jpeg",
-    "data": "2026-12-04T18:19:23.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "É #FAKE mensagem de WhatsApp que imita aparência do Assaí, sugere link e promete cartão de Natal no valor de R$ 1 mil; trata-se de golpe",
-    "resumo": "É #FAKE mensagem de WhatsApp que imita aparência do Assaí, sugere link e promete cartão de R$ 1 mil; trata-se de golpe Reprodução Circula no WhatsApp uma mensagem que imita a identidade visual do Assaí Atacadista, sugere um link para clicar e promete cartão-presente de Natal no valor de R$ 1 mil. É #FAKE. Selo Fake (Horizontal) g1 📲 Como",
-    "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/04/e-fake-mensagem-de-whatsapp-que-imita-aparencia-do-assai-sugere-link-e-promete-cartao-de-natal-no-valor-de-r-1-mil-trata-se-de-golpe.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zv8fyLJX0pN640VRG7Mf8YzQYAU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/A/jYsB3BRY6mQtQhSTwKfQ/selo-assai-fake.jpg",
-    "data": "2026-12-04T18:19:02.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: Jornal Anhanguera 1ª Edição-TO de sexta-feira, 4 de dezembro de 2026",
-    "resumo": "Fique por dentro das principais notícias do telejornal.",
-    "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-1-edicao-to-de-sexta-feira-4-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/1D67xUW9NUUC25O6dLj3P501ehc=/s01.video.glbimg.com/deo/vi/05/88/15308805",
-    "data": "2026-12-04T18:18:50.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Cadu Xavier anuncia equipe de Segurança Pública do RN; veja nomes",
-    "resumo": "Equipe que comandará Segurança do RN no governo Cadu Divulgação O governador eleito do Rio Grande do Norte, Cadu Xavier (PT), anunciou os nomes que vão comandar a área da Segurança Pública do estado a partir de janeiro de 2027. Além de confirmar a permanência do coronel Francisco Araújo à frente da Secretaria de Estado da Segurança Públic",
-    "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/04/cadu-xavier-anuncia-equipe-de-seguranca-publica-do-rn-veja-nomes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/R2UX1X4ZKeVgStXk3AUOrqNXc8Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/d/AGR9eASUmpgGYA0EPgKw/mixcollage-04-dec-2026-03-13-pm-1773.jpg",
-    "data": "2026-12-04T18:18:04.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Prefeitura de Campo Grande suspende emissão de guias do IPTU 2027; confira previsão de retorno",
-    "resumo": "Central de atendimento do IPTU. PMCG A Prefeitura de Campo Grande suspendeu temporariamente a emissão das guias para pagamento do Imposto Predial e Territorial Urbano (IPTU) de 2027. O anúncio foi feito nesta sexta-feira (4), após a identificação de uma instabilidade no sistema de emissão. Em nota, a administração municipal informou que a",
-    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/04/prefeitura-de-campo-grande-suspende-emissao-de-guias-do-iptu-2027-confira-previsao-de-retorno.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/BqFXdLsea5-KGxmW415fkje7bvA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/C/HFBUUnTSApHJBl8Kmq0w/whatsapp-image-2026-12-04-at-14.12.35.jpeg",
-    "data": "2026-12-04T18:17:27.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Santa Casa de Barra do Piraí alerta para golpe contra familiares de pacientes",
-    "resumo": "Santa Casa de Barra do Piraí Divulgação/PMBP A Santa Casa de Barra do Piraí (RJ) emitiu um alerta nesta sexta-feira (4) para um golpe contra familiares de pacientes internados no hospital. Segundo a prefeitura, os suspeitos entram em contato por telefone, se passam por médicos ou outros profissionais da unidade para solicitar pagamentos e",
-    "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/04/santa-casa-de-barra-do-pirai-alerta-para-golpe-contra-familiares-de-pacientes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/rNQdt1FYXbfq6ARLz1-75IkmB_o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/D/pNa5w6RdaULVYi4QuSzA/image-44-.jpg",
-    "data": "2026-12-04T18:17:24.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -163,21 +406,30 @@
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Condenado a 47 anos de prisão por abusar da filha e da sobrinha é preso em Montes Claros",
-    "resumo": "Delegacia da Mulher em Montes Claros Polícia Civil Um homem condenado a 47 anos e três meses de prisão por abusar sexualmente da filha e da sobrinha foi preso pela Polícia Civil de Minas Gerais (PCMG) em Montes Claros. Nesta sexta-feira (4), a delegada titular da Delegacia Especializada de Atendimento à Mulher (Deam), Karine Maia, informo",
-    "link": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/04/condenado-a-47-anos-de-prisao-por-abusar-da-filha-e-da-sobrinha-e-preso-em-montes-claros.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/7n1HGZgizKT6jqTinSPRFcz2owk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/o/C/DB8vOER2aaUIcRQDcOAw/whatsapp-image-2025-04-15-at-16.08.28-1-.jpeg",
-    "data": "2026-12-04T18:15:27.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+    "imagem": null,
+    "data": "2026-12-04T18:16:00.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Caminhão do Departamento de Água e Esgoto é 'engolido' por buraco durante obras em avenida de Bauru",
-    "resumo": "Asfalto cede e caminhão do DAE cai em buraco durante reparo de adutora em Bauru Um caminhão do Departamento de Água e Esgoto (DAE) de Bauru (SP) ficou preso em um buraco após o asfalto ceder na Avenida Affonso José Aiello, na tarde de quinta-feira (3). O fato ocorreu justamente enquanto funcionários da própria autarquia realizavam o repar",
-    "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/04/caminhao-do-departamento-de-agua-e-esgoto-e-engolido-por-buraco-durante-obras-em-avenida-de-bauru.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/VQti7AFjGi24S8lKI3wlCnkHEA4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/Y/Pnr1AVTUu5TPRBFiTOxA/novo-projeto.png",
-    "data": "2026-12-04T18:15:19.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Abin vê disputa por IA e terras raras como desafio para o Brasil",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/abin-ve-disputa-por-ia-e-terras-raras-como-desafio-para-o-brasil\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/abin-ve-disputa-por-ia-e-terras-raras-como-desafio-para-o-brasil",
+    "imagem": null,
+    "data": "2026-12-04T18:15:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Jerusalem Daily: Newborn dies of cold in Gaza",
+    "resumo": "A newborn dies from the cold in a Gaza tent as the international stabilisation force prepares to deploy.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T18:12:02.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -236,7 +488,7 @@
   {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
-    "titulo": "Israeli army kills at least four people near southern Syria buffer zone",
+    "titulo": "Israeli army kills six people near southern Syria buffer zone",
     "resumo": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
     "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
     "imagem": null,
@@ -264,7 +516,7 @@
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Jet drops leaflets over Havana that call for free elections in Cuba",
-    "resumo": "President Miguel Diaz-Canal decried the incident as &#039;escalating aggression against Cuba&#039;.",
+    "resumo": "President Miguel Diaz-Canal decried the incident as &#039;escalating aggression against Cuba&#039; as US denies involvement.",
     "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-04T17:14:47.000Z"
@@ -342,15 +594,6 @@
     "data": "2026-12-04T16:40:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "India's Modi to visit Canada Dec. 11-12 as countries look to ink free trade deal",
-    "resumo": "Indian Prime Minister Narendra Modi will visit Canada later this month as he and Prime Minister Mark Carney look to land a comprehensive trade deal with the goal of increasing two-way trade by $70 billion by 2030.",
-    "link": "https://www.cbc.ca/news/politics/india-s-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-free-trade-deal-9.7448191?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/d9e95dab-a16e-45a9-a3a5-5c972e8f5532,1796400507491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5675%2C3192%29%3B",
-    "data": "2026-12-04T16:33:28.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
@@ -369,31 +612,22 @@
     "data": "2026-12-04T16:21:45.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
-    "resumo": "Haunted by October 7, the Gaza war and domestic division, Israel&#039;s longest-serving leader faces his toughest reckoning.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T16:16:53.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Ice castle in Montreal to use over 30 million litres of city drinking water",
+    "resumo": "The ice structure is set to open in mid-January and will use up to 38 million litres of city drinking water for a clean and cristalline appearance. The amount of water used is equivalent to the daily consumption of about 124,000 Montrealers.",
+    "link": "https://www.cbc.ca/news/canada/montreal/ice-castle-parc-jean-drapeau-montreal-9.7447746?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/282832ce-c6d0-40a5-a9cc-d908c856bad5,1796398971784/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
+    "data": "2026-12-04T16:09:39.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
-    "resumo": "Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T16:15:28.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
-    "resumo": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T16:13:27.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Pain, laughs, joy and pride: Marie-Philip Poulin's Walter Cup journey",
+    "resumo": "On May 20, the Montreal Victoire became the first Canadian team to win the PWHL’s Walter. Ahead of the Victoire's banner-raising moment and opening game against the expansion Hamilton Havoc on Saturday night (CBC, CBC Gem, 7 p.m. ET), Poulin shares her Walter Cup journey as told to CBC Sports reporter Karissa Donkin.",
+    "link": "https://www.cbc.ca/sports/hockey/pwhl/poulin-walter-cup-journey-first-person-9.7447363?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/5768c3f8-7f7d-4b38-8583-93565584a310,1796338531088/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C438%2C8418%2C4735%29%3B",
+    "data": "2026-12-04T16:04:33.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -414,24 +648,6 @@
     "data": "2026-12-04T16:00:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-    "resumo": "Yashar leader Gadi Eisenkot hints he&#039;s close to forming a gov&#039;t without Netanyahu, says he&#039;ll have &#039;good news&#039; in days.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T15:55:12.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Trump defends Jensen Huang after Senate grilling",
-    "resumo": "US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the \"Babe Ruth\" of the chip industry.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T15:44:36.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
@@ -450,15 +666,6 @@
     "data": "2026-12-04T15:33:28.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "‘Human zoos’: How France took 134 years to return Indigenous people",
-    "resumo": "Victims of Paris&#039;s &#039;human zoos&#039; were displayed as &#039;savages&#039;, their remains later stored in museum vaults.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/human-zoos-how-france-took-134-years-to-return-indigenous-people?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T15:30:58.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
@@ -468,15 +675,6 @@
     "data": "2026-12-04T15:30:39.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-    "resumo": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
-    "link": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T15:30:01.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Nvidia ignored warning signs of smuggling to China.",
@@ -484,15 +682,6 @@
     "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/nvidia-ignored-warning-signs-of-smuggling-to-china",
     "imagem": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X-v2.jpg",
     "data": "2026-12-04T15:21:36.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Issues with four of Rankin Inlet’s generators to blame for energy emergency",
-    "resumo": "The community has toggled between rolling outages, restored power and community-wide blackouts since Saturday while temperatures have hovered between -15 C and -20 C.",
-    "link": "https://www.cbc.ca/news/canada/north/issues-with-four-of-rankin-inlets-generators-to-blame-for-energy-emergency-9.7447808?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/39ce5a08-bbcb-45b7-a590-817fdd93a661,1796318562149/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C863%2C5712%2C3213%29%3B",
-    "data": "2026-12-04T15:09:38.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -550,30 +739,12 @@
   },
   {
     "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
-    "resumo": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-midterm-money-twgp/03pol-midterm-money-twgp-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T14:37:50.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "East Potomac&apos;s future is unclear. Golfers keep showing up, with tees and trash bags",
     "resumo": "East Potomac Park in D.C. is open under a judge&apos;s order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
     "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5834x3889+0+0/resize/5834x3889!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2F7a%2F896f9686459d9efc335c68c08ed8%2F20261110-cvh-30203.jpg",
     "data": "2026-12-04T14:25:02.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Innu child services report makes 56 recommendations — calls on N.L., Canadian governments to apologize",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/e12137c3-7026-415a-aaaa-084fabaacaec,1796397634928/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-04T14:21:59.000Z"
   },
   {
     "categoria": "Internacional",
@@ -639,15 +810,6 @@
     "data": "2026-12-04T13:47:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Remains of another 21 infants found at former mother-and-baby home",
-    "resumo": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6df/live/b7e4dd00-efe3-11f1-aa70-5520e578d71a.jpg",
-    "data": "2026-12-04T13:37:02.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Wall Street to launch all-night share trading",
@@ -684,15 +846,6 @@
     "data": "2026-12-04T13:05:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Em dez anos, população do país se tornou mais feminina, urbana e idosa",
-    "resumo": "<p><strong>Nos últimos dez anos, de 2015 a 2025, a sociedade brasileira e tornou mais feminina, mais urbana, mais identificada com a raça preta e mais envelhecida. </strong><img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1711161&o=rss\" style=\"width:1px; height:1px; display:inline;\" /><img src=\"https://agenciabrasil.ebc.com.br/ebc.gi",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/em-dez-anos-brasil-se-tornou-mais-feminino-urbano-e-envelhecido",
-    "imagem": null,
-    "data": "2026-12-04T13:01:00.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "Valve’s canceled indie showcase has left some developers scrambling",
@@ -709,15 +862,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
     "data": "2026-12-04T12:41:08.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "SP: MP faz operações contra lavagem de dinheiro e empresas de fachada",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-mp-faz-operacoes-contra-lavagem-de-dinheiro-e-empresas-de-fachada\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a>",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-mp-faz-operacoes-contra-lavagem-de-dinheiro-e-empresas-de-fachada",
-    "imagem": null,
-    "data": "2026-12-04T12:41:00.000Z"
   },
   {
     "categoria": "Economia",
@@ -738,15 +882,6 @@
     "data": "2026-12-04T12:17:21.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>O M",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus",
-    "imagem": null,
-    "data": "2026-12-04T12:16:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
@@ -763,24 +898,6 @@
     "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
     "imagem": null,
     "data": "2026-12-04T12:00:00.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "resumo": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
-    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-04T12:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-favorece-chuvas-intensas-no-centro-oeste-e-sudeste-do-pais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-favorece-chuvas-intensas-no-centro-oeste-e-sudeste-do-pais",
-    "imagem": null,
-    "data": "2026-12-04T11:53:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -811,57 +928,12 @@
   },
   {
     "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Googlebooks now let you remap Caps Lock",
-    "resumo": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the [&#8230;]",
-    "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-04T11:02:49.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "A mom brought a shovel to confront the man who molested her daughter. He confessed",
-    "resumo": "The recording the victim's mother made of her conversation with Clayton Sutherland was played at his trial. Now, the Saskatchewan Court of Appeal has upheld his conviction for sexual assault.",
-    "link": "https://www.cbc.ca/news/canada/saskatoon/appeal-sexual-assault-confession-threats-mom-shovel-sask-9.7446878?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/2c150222-79d8-4945-b53f-976d8fd86873,1796324751156/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C669%2C5712%2C3213%29%3B",
-    "data": "2026-12-04T11:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Frozen bits of bats could harbor hints about the next spillover virus",
-    "resumo": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/5472x3648!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F86%2Ff362c3bb43e5b517ea63fa4ceb75%2F5-rhinolophus-denti.jpg",
-    "data": "2026-12-04T10:58:32.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Fortuna de bilionários brasileiros cresceu mais que a média mundial",
-    "resumo": "Número de bilionários ultrapassa pela primeira vez a marca de 3 mil, aponta banco suíço. Brasil possui 61 super-ricos, que viram suas fortunas crescer 55% neste ano.",
-    "link": "https://www.dw.com/pt-br/fortuna-de-bilionários-brasileiros-cresceu-mais-que-a-média-mundial/a-80139882?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-04T10:44:00.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
     "fonte": "BBC Technology",
     "titulo": "Game companies told to do more to protect children from loot boxes",
     "resumo": "The government says agreements with game companies are not working, but stops short of legislation.",
     "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
     "data": "2026-12-04T10:31:29.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia",
-    "resumo": "Five staff at a Russian nuclear weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire, Russian officials said on Friday. International organizations said there were no signs of a radiation leak from the facility.",
-    "link": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/929e5a63-96d2-4523-9d61-2ceffdc7e792,1796379946495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4348%2C2445%29%3B",
-    "data": "2026-12-04T10:10:00.000Z"
   },
   {
     "categoria": "Economia",
@@ -873,33 +945,6 @@
     "data": "2026-12-04T10:09:32.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband",
-    "resumo": "A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.",
-    "link": "https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/25/multimedia/25nat-omar-husband-1-mblv/25nat-omar-husband-1-mblv-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T10:02:30.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "The Tragic Last Stop in a Bus Driver’s Joyful Life",
-    "resumo": "Bruce Rodriguez, a bus driver in Los Angeles County, was the cornerstone of his family.",
-    "link": "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-bus-driver-gvjw/04nat-bus-driver-gvjw-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T10:02:13.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "What has an AI company done now?! The quiz has the answer",
-    "resumo": "Plus: deaths, airports, baseball and more!",
-    "link": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2Fbe%2F00f048e14614ad76a62d6fc6be53%2Ftaylor-pedro-micheal.jpg",
-    "data": "2026-12-04T10:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Young Africans increasingly keen to study and work in China, report shows",
@@ -909,24 +954,6 @@
     "data": "2026-12-04T09:59:28.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "How Major League Baseball players think the game can be improved without a salary cap",
-    "resumo": "Pitcher Jameson Taillon was playing during the last Major League Baseball lockout in 2021. He and his fellow players see ways of improving the game they love without turning to a salary cap — and they aren't swayed by owner arguments that payroll limits and minimums will bring competitive balance.",
-    "link": "https://www.cbc.ca/sports/baseball/mlb/baseball-players-mlb-lockout-9.7445809?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/d57978ff-9602-46c3-9649-860bba962d99,1796256008647/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C5648%2C3177%29%3B",
-    "data": "2026-12-04T09:08:52.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "AI detection tools like Pangram are blowing up the publishing world. Can they be trusted?",
-    "resumo": "There's been a spate of recent scandals involving writers accused of using generative AI, including CBC literary prize winners, after their works were run through an AI-detection tool such as Pangram. But there are also concerns that these tools aren't perfect and may produce false positives.",
-    "link": "https://www.cbc.ca/news/canada/ai-scandals-pangram-publishing-9.7441826?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/835974c4-94bc-4aa7-bd38-a2e4575046c6,1796239949208/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C417%2C4000%2C2250%29%3B",
-    "data": "2026-12-04T09:00:00.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
@@ -934,15 +961,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
     "imagem": null,
     "data": "2026-12-04T07:36:17.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Who are the winners and losers from the Scottish Budget?",
-    "resumo": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
-    "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg",
-    "data": "2026-12-04T06:26:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -1033,15 +1051,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
     "imagem": null,
     "data": "2026-12-03T14:58:39.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "'A special player': Vancouver Goldeneyes rookie Caroline Harvey ready for pro debut",
-    "resumo": "",
-    "link": "https://www.cbc.ca/sports/hockey/pwhl/caroline-harvey-rookie-debut-2026-9.7445038?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/e4e07761-c32f-4e81-9c3f-fb43e755806b,1782187216239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-03T14:57:33.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -1159,14 +1168,5 @@
     "link": "https://www.cbc.ca/news/canada/calgary/trump-venezuela-united-states-jackie-forrest-arc-energy-9.7447209?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/fdcc4a44-c1bc-4cab-b869-4fee6dc70dea,1796399983435/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C499%2C5759%2C3239%29%3B",
     "data": "2026-11-10T14:15:29.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Hundreds of reservists could lose jobs as Canada ramps up defence spending: sources",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/politics/army-reserves-defence-budget-cuts-9.7447317?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/8e03156a-5bac-4392-a139-87eaf3aff555,1796346055855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C489%2C6000%2C3375%29%3B",
-    "data": "2021-03-09T23:21:34.000Z"
   }
 ]
