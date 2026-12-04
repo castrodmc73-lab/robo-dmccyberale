@@ -1,57 +1,165 @@
 [
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
-    "resumo": "There has been a backlash against extending the TV licence to cover streaming services.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
-    "data": "2026-12-04T12:00:42.000Z"
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Incêndio atinge madeireira e casas e mobiliza três quartéis em Santana, no AP; VÍDEO",
+    "resumo": "Incêndio destrói madeireira e atinge casas em Santana, no AP Um incêndio de grandes proporções atingiu uma madeireira e casas vizinhas na região conhecida como Ambrósio, em Santana, a 17 quilômetros de Macapá, na madrugada desta sexta-feira (4). Segundo o Corpo de Bombeiros Militar do Amapá (CBMAP), as equipes foram acionadas por volta da",
+    "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/04/incendio-atinge-madeireira-e-casas-e-mobiliza-tres-quarteis-em-santana-no-ap-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/XG11ri_QXtRgbbNNpENumIfqMmg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/e/dDdVvzRWmmgws0svrzFg/aleixo-g1-3-.jpg",
+    "data": "2026-12-04T13:17:33.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "Tech giants agree to 10 rules for AI development after meeting with the King",
+    "resumo": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/913d/live/3e403c40-efcc-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-04T13:17:20.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "O que se sabe sobre a morte de terapeuta ocupacional na Bahia",
+    "resumo": "Polícia identifica cinco suspeitos pela morte da terapeuta Janaína O corpo da terapeuta ocupacional Janaína de Argolo de Jesus foi encontrado na zona rural de Taperoá, no baixo sul da Bahia, na terça-feira (1º). Ela estava desaparecida desde 27 de novembro, quando foi vista pela última vez na cidade de Vaelnça, vizinha de Taperoá. Na últi",
+    "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/04/o-que-se-sabe-sobre-a-morte-de-terapeuta-ocupacional-na-bahia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/wopdyxn7e6AucEo3fItjtxpXKS8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/I/igzBjvSaiRZWIwqptOWQ/whatsapp-image-2026-12-02-at-07.25.14.jpg",
+    "data": "2026-12-04T13:17:12.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Feirante quebra bandejas de ovos de colega e morde peito de vendedora durante confusão em mercado público; VÍDEO",
+    "resumo": "Comerciante morde vendedora e quebra bandejas de ovo em mercado de Jaboatão dos Guararapes Uma comerciante quebrou diversas bandejas de ovos e mordeu o peito de uma vendedora durante uma confusão no Mercado das Mangueiras, em Jaboatão dos Guararapes, no Grande Recife (veja vídeo acima). O caso aconteceu na tarde de quinta-feira (3), após ",
+    "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/04/confusao-feirantes-ovos-mercado-grande-recife-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/GvzrRswf43Kopih3SSbvsrky7k8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/Z/tPJ2BARAmkUpTrUI0LSQ/briga-mercado.jpg",
+    "data": "2026-12-04T13:16:29.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Sargento da PM é preso suspeito de perseguir e ameaçar delegado no interior do MA",
+    "resumo": "Viatura da Polícia Militar do Maranhão (PM-MA) Divulgação/Polícia Militar do Maranhão Um 3º sargento da Polícia Militar, de 37 anos, foi preso preventivamente na manhã desta quinta-feira (3), suspeito de ameaçar, perseguir e coagir um delegado da Polícia Civil em São Domingos do Maranhão, no interior do estado. 📲 Clique aqui e se inscrev",
+    "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/04/sargento-da-pm-e-preso-suspeito-de-perseguir-e-ameacar-delegado-no-interior-do-ma.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/cqYWEmq21VoQBQa-93rE2DxOsrU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/1/k/BRG8RkTBq4oJmS5pLfxw/pmma.jpg",
+    "data": "2026-12-04T13:15:26.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Sebrae certifica 160 Salas do Empreendedor com Selo de Referência em Atendimento",
+    "resumo": "Representantes das Salas do Empreendedor premiadas em 2026 Sebrae/CE O Sebrae Ceará realizou, na última terça-feira (1º), a solenidade de entrega do Selo Sebrae de Referência em Atendimento – Ciclo 2026, reconhecendo 160 Salas do Empreendedor cearenses pela qualidade dos serviços prestados à população. Do total de unidades premiadas, 148 ",
+    "link": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/04/sebrae-certifica-160-salas-do-empreendedor-com-selo-de-referencia-em-atendimento.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/K56s7lbDK0qBA6UGXycNi5mVvH8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/o/u8XyxkR7u4OaDPVpk6jw/celebrar-1.jpg",
+    "data": "2026-12-04T13:14:44.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
+    "resumo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial Mercosul vive uma encruzilhada, com Argentina e Uruguai pleiteando mais liberdade para fechar acordos por conta própria. Brasil acredita que negociações paralelas prejudicam o bloco. Lula participa nesta sexta (4) em Montevidéu, no Uruguai, da cúpul",
+    "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+    "imagem": null,
+    "data": "2026-12-04T13:12:15.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Policial de folga é baleado no Ceará e suspeitos são presos durante fuga em rodovia",
+    "resumo": "Homens são presos suspeitos de envolvimento em tentativa de homicídio contra policial Dois homens de 27 anos foram presos suspeitos de envolvimento em uma tentativa de homicídio contra um policial no Ceará. A captura ocorreu em Canindé, interior do estado, durante fuga dos envolvidos, na noite dessa quinta-feira (3). O crime ocorreu em Pa",
+    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/policial-de-folga-e-baleado-no-ceara-e-suspeitos-sao-presos-durante-fuga-em-rodovia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/d7qUd8MX6FynTXQryAqJAaZwhbs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/n/FJUbb3RAKYRUuZ11tvAw/homens-sao-presos-suspeitos-de-envolvimento-em-tentativa-de-homicidio-contra-policial.jpg",
+    "data": "2026-12-04T13:11:45.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "FGC afasta presidente após divulgação de conversas com Daniel Vorcaro",
+    "resumo": "Daniel Lima Edu Viana/FGC O Fundo Garantidor de Créditos (FGC) anunciou nesta sexta-feira (4) o afastamento de seu diretor-presidente, Daniel Lima, após a divulgação de mensagens que teriam sido trocadas entre o executivo e Daniel Vorcaro, fundador do Banco Master. (leia a nota na íntegra) Em nota, a entidade informou que seu Conselho de ",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/04/fgc-afasta-presidente.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/afRflZ4cYMaTon9WPq8hqLHNQgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/V/AbrwkqRpG8FBGDUwx9zw/vjwijqhrejbhvhbfvh4khvzjs4.avif",
+    "data": "2026-12-04T13:11:13.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Polícia investiga incêndio em área de mata às margens de rodovia no AP; VÍDEO mostra homem colocando fogo na vegetação",
+    "resumo": "Motorista flagra homem ateando fogo em área de mata às margens de rodovia no Amapá A Delegacia Especializada em Crimes Contra o Meio Ambiente (Dema) investiga um incêndio em uma área de mata às margens da rodovia estadual AP-70, no Amapá, após um motorista registrar em vídeo um homem colocando fogo na vegetação nesta quarta-feira (2). O h",
+    "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/04/policia-investiga-incendio-em-area-de-mata-as-margens-de-rodovia-no-ap-video-mostra-homem-colocando-fogo-na-vegetacao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gRcTMDdcpQOWAGOGPjH5HpLXVJo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/I/feCipgR4WBcwVBq5e3fQ/whatsapp-image-2026-12-02-at-16.50.28.jpeg",
+    "data": "2026-12-04T13:09:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mulher acusada de atear fogo e matar atendente de caixa em mercearia vai a júri popular em MG",
+    "resumo": "Acusada de matar funcionária de mercearia queimada vai a júri popular em Cássia, MG Começou na manhã desta sexta-feira (4), em Cássia (MG), o julgamento de Marcela Alcântara dos Santos, acusada de matar Íris Gabriely Cândido Paulino, de 24 anos, após atear fogo no corpo dela dentro de uma mercearia em Delfinópolis (MG). 📲 Siga a página d",
+    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/04/juri-acusada-de-atear-fogo-e-matar-jovem-em-mercearia-de-delfinopolis-mg.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/uGnxC-CzrG8AnvnX1cmuK8VDHCQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/j/llIrddSyGcYE4aBwY2dg/forum-cassia2.jpeg",
+    "data": "2026-12-04T13:08:09.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Palmas, Gurupi, Araguaína e Porto Nacional terão Dia D de vacinação neste sábado (5); veja onde se vacinar",
+    "resumo": "Mobilização terá vacinação para diferentes faixas etárias Marcos Sandes Filho/Secom Araguaína Moradores de Palmas, Gurupi, Araguaína e Porto Nacional poderão atualizar a caderneta de vacinação neste sábado (5), durante o Dia D de imunização. A mobilização será realizada pelas secretarias municipais de Saúde, com atendimento em unidades bá",
+    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/04/palmas-gurupi-araguaina-e-porto-nacional-terao-dia-d-de-vacinacao-neste-sabado-5-veja-onde-se-vacinar.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Yx7Hq3MJ5QNYNZCNkh-la1NqLYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/t/KJ5VFWTvSKABAAfYao8Q/marcos-sandes-filho-secom-araguaina.jpg",
+    "data": "2026-12-04T13:04:15.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Sidrolândia suspende aulas presenciais da rede municipal após avanço de casos de sarna",
+    "resumo": "Avanço da sarna faz cidade de MS suspender aulas da rede municipal PMCG As aulas presenciais da rede municipal de ensino de Sidrolândia, em Mato Grosso do Sul, foram suspensas a partir desta sexta-feira (4) por causa do avanço dos casos de escabiose, conhecida como sarna. A medida vale para todas as escolas e centros de educação infantil ",
+    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/04/sidrolandia-suspende-aulas-presenciais-da-rede-municipal-apos-avanco-de-casos-de-sarna.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/jhCe_BXRqNaG7PMfQqZqQoXGcHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/G/yCWUFKTVuCEBWBqSzvog/whatsapp-image-2026-12-04-at-08.56.04.jpeg",
+    "data": "2026-12-04T13:03:32.000Z"
   },
   {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
-    "titulo": "Reframing reality",
-    "resumo": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
-    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-04T12:00:00.000Z"
+    "titulo": "Valve’s canceled indie showcase has left some developers scrambling",
+    "resumo": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for [&#8230;]",
+    "link": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T13:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "resumo": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-12-04T12:41:08.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Hospital Materno-Infantil de Santarém passa a atender urgência pediátrica de portas abertas",
-    "resumo": "Hospital Materno-Infantil de Santarém Dominique Cavaleiro/g1 O Hospital Regional Materno-Infantil de Santarém (HRMIS), vinculado à Secretaria de Estado de Saúde Pública (Sespa), passa a oferecer, a partir desta sexta-feira (4), atendimento de urgência pediátrica por demanda espontânea, na modalidade de portas abertas, no oeste do Pará. Co",
-    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/hospital-materno-infantil-de-santarem-passa-a-atender-urgencia-pediatrica-de-portas-abertas.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/HAErmH6WgZaxClkoAidsDYqtE9U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/l/jrzBPBTUOFQHKlL6oG4w/whatsapp-image-2026-09-11-at-15.29.15.jpeg",
-    "data": "2026-12-04T11:55:15.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "SP: MP faz operações contra lavagem de dinheiro e empresas de fachada",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-mp-faz-operacoes-contra-lavagem-de-dinheiro-e-empresas-de-fachada\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a>",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-mp-faz-operacoes-contra-lavagem-de-dinheiro-e-empresas-de-fachada",
+    "imagem": null,
+    "data": "2026-12-04T12:41:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Acidente entre caminhão e carros deixa um morto e feridos na BR-381, na Grande BH",
-    "resumo": "Acidente na BR-381, em Sabará, na Grande BH, deixou uma pessoa morta e quatro feridas. TV Globo Um acidente envolvendo um caminhão e dois carros deixou uma pessoa morta e outras quatro feridas na BR-381, na altura do km 23, em Ravena, distrito de Sabará, na Região Metropolitana de Belo Horizonte, nesta sexta-feira (4). Segundo o Corpo de ",
-    "link": "https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/04/acidente-entre-caminhao-e-carros-deixa-um-morto-e-feridos-na-br-381-na-grande-bh.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/HivT2YS0YnqLBOIHqMcAsa4yQ7M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/W/tFdGewRnieelneHZHXvw/59-45-globocop-bdmg-04-dec-2026188.mxf.png",
-    "data": "2026-12-04T11:55:09.000Z"
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+    "resumo": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T12:38:40.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Suspeitos de estupro, violência doméstica e homicídio são presos em operação policial no Sul do ES",
-    "resumo": "Operação Muralha Sul prendeu suspeitos de crimes diversos em 19 cidades do Sul do ES Divulgação/Polícia Civil Uma operação policial prendeu suspeitos de tráfico de drogas, homicídios, crimes sexuais e violência doméstica no Sul do Espírito Santo nesta sexta-feira (4). Segundo a Polícia Civil, oito pessoas foram detidas em cumprimento de m",
-    "link": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/04/suspeitos-de-estupro-violencia-domestica-e-homicidio-sao-presos-em-operacao-policial-no-sul-do-es.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/vTYpGFHekgLCy9B-tpKNfLZLqVE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Z/V2PnMjSWewB0qVeOBCMw/thumb-videos-g1-2026-12-04t083852.294.jpg",
-    "data": "2026-12-04T11:50:51.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEO: Jovem de 19 anos é morta a tiros por cliente dentro de pizzaria no interior de SP; suspeito não foi preso",
-    "resumo": "Jovem de 19 anos é morta a tiros em pizzaria em Rio Claro; suspeito não foi preso Uma jovem de 19 anos foi morta a tiros dentro de uma pizzaria na noite de quarta-feira (3), no bairro Parque Mãe Preta, em Rio Claro (SP). A vítima foi identificada como Maryane de Souza Oliveira e trabalhava como balconista no estabelecimento. O caso foi re",
-    "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/04/video-jovem-de-19-anos-e-morta-a-tiros-por-cliente-dentro-de-pizzaria-no-interior-de-sp-suspeito-nao-foi-preso.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/4MoJ8M4K12-C5wJhub8yLHHlT6w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/R/R2RzbtRye4jmusDRnd3A/tamanho-post-materia-24-.jpg",
-    "data": "2026-12-04T11:50:20.000Z"
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+    "resumo": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T12:27:00.000Z"
   },
   {
     "categoria": "Economia",
@@ -60,25 +168,79 @@
     "resumo": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
     "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
-    "data": "2026-12-04T11:50:09.000Z"
+    "data": "2026-12-04T12:17:21.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
+    "resumo": "Manchester City were not given a handball in the Premier League match against Arsenal, leading to a VAR debate.",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T12:16:58.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Pedestre morre atropelado na Rodovia Raposo Tavares em Sorocaba",
-    "resumo": "O motorista do automóvel envolvido no acidente não sofreu ferimentos Divulgação/Artesp Um pedestre morreu após ser atropelado por um carro na noite de quinta-feira (3), no km 108,2 da Rodovia Raposo Tavares (SP-270), em Sorocaba (SP). O motorista do automóvel não se feriu. De acordo com a concessionária que administra a rodovia, as equipe",
-    "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/04/pedestre-morre-atropelado-na-rodovia-raposo-tavares-em-sorocaba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/5kMnzpUxOmO8skC8qBq57JwTv7c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/C/sUowsCTuGBiSsyAcAArQ/modelo-5-1-.png",
-    "data": "2026-12-04T11:48:36.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>O M",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus",
+    "imagem": null,
+    "data": "2026-12-04T12:16:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Dutch FA condemns 3 players for racist remarks on old social media posts",
+    "resumo": "Posts by Caitlin Dijkstra, ⁠Janou Levels ⁠and Marisa Olislagers in 2017 have led to criticism from their football body.",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T12:15:52.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+    "resumo": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T12:02:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+    "resumo": "There has been a backlash against extending the TV licence to cover streaming services.",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+    "data": "2026-12-04T12:00:42.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "How confidence hurts you (in sports betting)",
+    "resumo": "Sports gamblers already think they&apos;re making more money on average than they are. But a study shows this type of bet is particularly costly.",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+    "imagem": null,
+    "data": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "resumo": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T12:00:00.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Incêndio atinge galpão na Grande BH",
-    "resumo": "Incêndio em galpão de Contagem CBMMG Um incêndio atingiu um galpão na noite desta quinta-feira (3), no bairro Industrial, em Contagem, na Região Metropolitana de Belo Horizonte. Segundo o Corpo de Bombeiros, ninguém ficou ferido. A ocorrência foi registrada por volta de 21h45. Duas viaturas do 2º Batalhão foram enviadas ao local para comb",
-    "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/04/incendio-atinge-galpao-na-grande-bh.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/F3wpHh0mFN7D76AWlZkf_BRHZLY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/Z/P86eucRHOpaIsN3Z5lKg/chuva-distrito-paulo-camilo-1-1-.png",
-    "data": "2026-12-04T11:45:14.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Frente fria favorece chuvas intensas no Centro-Oeste e Sudeste do país",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-favorece-chuvas-intensas-no-centro-oeste-e-sudeste-do-pais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/frente-fria-favorece-chuvas-intensas-no-centro-oeste-e-sudeste-do-pais",
+    "imagem": null,
+    "data": "2026-12-04T11:53:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -90,24 +252,6 @@
     "data": "2026-12-04T11:43:05.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Fim da escala 6x1: Telemarketing terá jornada reduzida para 30 horas semanais a partir de 2028",
-    "resumo": "Telemarketing terá jornada reduzida para 30 horas semanais a partir de 2028 Divulgação Os trabalhadores de teleatendimento e telemarketing terão a jornada reduzida gradualmente até chegar a 30 horas semanais a partir de dezembro de 2028. A mudança está prevista na em uma portaria publicada pelo Ministério do Trabalho e Emprego (MTE) nesta",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/fim-da-escala-6x1-telemarketing-tera-jornada-reduzida.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/uGUxfPYu2VJGvvCYRNHM9SGOtmI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Y/G/Ph0znpQwAdABpWMAwrnw/vagas-telemarketing.jpg",
-    "data": "2026-12-04T11:43:02.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Esquema de compartilhamento de pornografia infantil é alvo de investigação em MT",
-    "resumo": "Durante as apurações, a Polícia Civil reuniu indícios de que uma vítima, que tinha 13 anos na época dos fatos, teria sido vítima de estupro de vulnerável Reprodução A Polícia Civil cumpriu nesta sexta-feira (4), quatro mandados de busca e apreensão contra suspeitos de integrar uma rede criminosa envolvida em estupro de vulnerável e produç",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/esquema-de-compartilhamento-de-pornografia-infantil-e-alvo-de-investigacao-em-mt.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/rF0HoVSlxIe0fs5GupdWz9AVYGA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/6/sCeBDXTUyOaEr4NNXUOw/enem-81-.jpg",
-    "data": "2026-12-04T11:42:11.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Senators subpoena Nvidia&apos;s board. And, the Gulf war could expand after recent strikes",
@@ -117,40 +261,13 @@
     "data": "2026-12-04T11:40:42.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Adolescente de 14 anos é investigado por 'stalking' e ameaças contra a ex-namorada em SC",
-    "resumo": "Carro da Delegacia de Proteção à Criança, ao Adolescente, à Mulher e ao Idoso (DPCami) da Polícia Civil de Santa Catarina Polícia Civil/Divulgação A Polícia Civil cumpriu um mandado de busca e apreensão contra um adolescente de 14 anos investigado por ato infracional análogo ao crime de perseguição (stalking). Segundo a investigação, ele ",
-    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/04/adolescente-14-anos-investigado-stalking-ameacas-ex-namorada.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/y758p8OajEZ8xIPILWpjce697Qw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/i/82VAuHTnGfwdm5yGtayw/dpcami-policia-civil.jpeg",
-    "data": "2026-12-04T11:38:49.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Operação mira esquema de falsos pedidos de compra usados para atrair entregadores a assaltos em Cuiabá",
-    "resumo": "Mercadoria apreendida pela polícia durante cumprimento da Operação Simulare, em Cuiabá Polícia Civil Um esquema de roubos contra entregadores de mercadorias foi alvo da Operação Simulare, nesta sexta-feira (4), em Cuiabá. Segundo a Polícia Civil, os entregadores eram atraídos por falsos pedidos de compra de peças automotivas para locais p",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/operacao-mira-esquema-de-falsos-pedidos-de-compra-usados-para-atrair-entregadores-a-assaltos-em-cuiaba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/lLE3UsCJDM2Q9Q2ZaOwj_yKJLok=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/J/cqxBCGTIOqio6CuHtk6w/foto-g1-11-.jpg",
-    "data": "2026-12-04T11:38:30.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
-    "resumo": "O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, radialistas, operadores de telemarketing e trabalhadores da mineração. A medida faz parte da regulamentação do fim da escala 6x1",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/cp_DtXsrSR1O50NDUahAvWrWKgY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/z/9dlXDfSIOIymlgCXcscA/captura-de-tela-2026-11-30-100226.png",
-    "data": "2026-12-04T11:38:13.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mega-Sena 3094 acumula em R$ 130 milhões e quadra premia 25 apostas do interior de PE",
-    "resumo": "Mega-Sena, concurso 3094: confira os números sorteados 25 apostas do interior de Pernambuco acertaram números no concurso 3094 da Mega-Sena. O sorteio foi realizado na noite da quinta-feira (3), em São Paulo. Nenhuma aposta do Brasil acertou as seis dezenas e o prêmio principal acumulou para R$ 130 milhões. Os números sorteados foram: 01 ",
-    "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/04/mega-sena-3094-acumula-em-r-130-milhoes-e-quadra-premia-25-apostas-do-interior-de-pe.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/jA_AJtV3bEK-ryBrvYVDHvRDJoU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/m/s/XbYYMASlOrWF4a5Rf9Yg/volantes-loterias-q98a7803-credito-marcelo-brandt-g1.jpg",
-    "data": "2026-12-04T11:37:57.000Z"
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Indian minister uses derogatory slur against Muslims in parliament",
+    "resumo": "India’s Home Minister Amit Shah has caused outrage after using an Islamophobic slur during a speech in parliament.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T11:38:36.000Z"
   },
   {
     "categoria": "Internacional",
@@ -288,15 +405,6 @@
     "data": "2026-12-04T10:24:28.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
-    "resumo": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T10:11:57.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Emergency at Russia's main nuclear research centre leaves 5 dead",
@@ -357,7 +465,7 @@
     "resumo": "The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.",
     "link": "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
     "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-texas-courts-1-lqwt/04nat-texas-courts-1-lqwt-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T10:01:51.000Z"
+    "data": "2026-12-04T10:01:52.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -415,15 +523,6 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
-    "resumo": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T09:39:19.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
     "resumo": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
@@ -433,57 +532,12 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
-    "resumo": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win.",
-    "link": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T09:32:36.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Report shaping future of Innu child services to be released in Sheshatshiu",
-    "resumo": "Innu leadership and provincial politicians are expected to be present this morning for the release of the final report from the public inquiry into child protection services in Innu communities.",
-    "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/8c8deb55-302b-4c49-a3c5-b31f72b90889,1796331204432/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
-    "data": "2026-12-04T09:30:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Philippine VP Sara Duterte testifies at impeachment trial",
-    "resumo": "Protesters gathered outside the Senate demanding Philippine Vice President&#039;s conviction.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T09:23:45.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Five dead in serious incident at Russian nuclear centre, officials say",
-    "resumo": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+    "titulo": "Five killed in explosives accident at Russian nuclear centre, officials say",
+    "resumo": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
     "data": "2026-12-04T09:21:24.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Man rescued from railway tracks seconds before train passes in Vietnam",
-    "resumo": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T09:09:47.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-    "resumo": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T09:09:16.000Z"
   },
   {
     "categoria": "Canadá",
@@ -515,10 +569,10 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "'A special player': Vancouver Goldeneyes rookie Caroline Harvey ready for pro debut",
-    "resumo": "The defender, who was taken first overall by the Vancouver Goldeneyes in the entry draft, comes in as the reigning Olympic MVP and top player in NCAA hockey. Her next challenge? Dominate the PWHL.",
-    "link": "https://www.cbc.ca/sports/hockey/pwhl/caroline-harvey-rookie-debut-2026-9.7445038?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/04a18fc5-e1be-4a0a-bb94-fce55876bb47,1796231792287/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C197%2C3766%2C2118%29%3B",
+    "titulo": "The Rings of Power has a big budget and beloved IP. So why are critics calling it 'dull' and 'a disaster'?",
+    "resumo": "The Rings of Power has one of the biggest budgets of any series ever and is set in the famed world of Middle Earth, created by author J.R.R Tolkien. But not everyone is convinced it's living up to expectations.",
+    "link": "https://www.cbc.ca/news/entertainment/rings-of-power-hype-cringe-lotr-prequel-9.7446647?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/21def51e-1878-4d55-957e-b3d00d9989f2,1796321275814/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C25%2C3000%2C1687%29%3B",
     "data": "2026-12-04T09:00:00.000Z"
   },
   {
@@ -540,15 +594,6 @@
     "data": "2026-12-04T09:00:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Norway invests more in mental health than Canada. Here's what that looks like",
-    "resumo": "Norway is often considered one of the top countries in the world when it comes to its investment in mental health services. Some Canadians say Canada can learn from Norway's approach to mental health and invest more money and in training mental health workers.",
-    "link": "https://www.cbc.ca/radio/whitecoat/norway-mental-health-care-9.7442365?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/2dc4ef6d-6cee-467e-b2f5-3161f5c2a1f2,1795788358815/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
-    "data": "2026-12-04T09:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Suíça tenta resolver mistério de corpo preso no gelo há 70 anos",
@@ -565,15 +610,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
     "imagem": null,
     "data": "2026-12-04T07:36:17.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "resumo": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-12-04T07:16:32.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -702,6 +738,15 @@
     "data": "2026-12-04T01:36:13.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "At Issue | Is Carney's win on major projects a loss for the climate?",
+    "resumo": "At Issue this week: Mark Carney scores a big win on his major projects bill as critics worry about its environmental impacts. Why another Conservative byelection loss could put a big target on Pierre Poilievre's back. And Quebec's Bill 21 triggers an interprovincial war of words.",
+    "link": "https://www.cbc.ca/player/play/9.7447577?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/66e5a827-fae1-4580-b307-50356f955197,1796346253618/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-04T01:08:17.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
@@ -709,15 +754,6 @@
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
     "imagem": null,
     "data": "2026-12-04T00:42:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><st",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
-    "imagem": null,
-    "data": "2026-12-04T00:25:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -747,15 +783,6 @@
     "data": "2026-12-04T00:09:49.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "PR: Cimi denuncia violência policial contra indígenas em reintegração",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 5",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao",
-    "imagem": null,
-    "data": "2026-12-04T00:07:00.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -763,15 +790,6 @@
     "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-12-04T00:06:25.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Governo cita desafios, mas vê conquistas para pessoas com deficiência",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 5",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia",
-    "imagem": null,
-    "data": "2026-12-03T23:59:00.000Z"
   },
   {
     "categoria": "Canadá",
@@ -882,15 +900,6 @@
     "data": "2026-12-03T20:28:00.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "resumo": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-03T20:22:46.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "STF julga Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
@@ -918,15 +927,6 @@
     "data": "2026-12-03T19:28:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "What we learned from Nvidia CEO Jensen Huang&apos;s Senate testimony",
-    "resumo": "Huang acknowledged for the first time that Nvidia&apos;s advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5421x3557+0+0/resize/5421x3557!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F30%2F3c811f324913a3d0b057e46efe22%2Fgettyimages-2308101698.jpg",
-    "data": "2026-12-03T19:17:02.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
@@ -934,6 +934,15 @@
     "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg",
     "data": "2026-12-03T19:10:57.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "This greenhouse is solar-powered",
+    "resumo": "In this issue of our environmental newsletter, we check out a community-run solar-powered greenhouse; get a glimpse of Toronto's new electric ferry; and find out how much closed-loop cooling can cut water use from data centres.",
+    "link": "https://www.cbc.ca/news/climate/what-on-earth-solar-greenhouse-9.7446095?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/167ae9b6-084d-4b0c-b097-31ffadbf6187,1796300015027/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C828%2C465%29%3B",
+    "data": "2026-12-03T19:00:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -981,15 +990,6 @@
     "data": "2026-12-03T16:56:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Canadian Museum for Human Rights CEO Isha Khan resigns over polarizing Nakba exhibit",
-    "resumo": "Isha Khan has resigned as CEO of the Canadian Museum for Human Rights due to pushback over an exhibit on the displacement of Palestinians, saying in a letter to staff the \"working environment with the board is no longer respectful or productive.\"",
-    "link": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/295060cf-457c-451b-919f-2351178c3485,1796325824125/full/max/0/default.jpg?im=Crop%2Crect%3D%28370%2C74%2C1287%2C723%29%3B",
-    "data": "2026-12-03T16:34:02.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Por que as estátuas da Antiguidade têm pênis tão pequenos",
@@ -1015,6 +1015,15 @@
     "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
     "imagem": null,
     "data": "2026-12-03T14:58:39.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "'A special player': Vancouver Goldeneyes rookie Caroline Harvey ready for pro debut",
+    "resumo": "",
+    "link": "https://www.cbc.ca/sports/hockey/pwhl/caroline-harvey-rookie-debut-2026-9.7445038?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/e4e07761-c32f-4e81-9c3f-fb43e755806b,1782187216239/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-03T14:57:33.000Z"
   },
   {
     "categoria": "Economia",
@@ -1078,15 +1087,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
     "data": "2026-12-03T00:08:05.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Canada warns some public websites may go offline after AI cyber threats",
-    "resumo": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
-    "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
-    "data": "2026-12-02T17:43:28.000Z"
   },
   {
     "categoria": "Ciência",
