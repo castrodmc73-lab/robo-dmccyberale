@@ -1,39 +1,57 @@
 [
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
-    "resumo": "O Bitcoin atingiu o menor valor em dois anos por causa da preocupações com o impacto potencial da inteligência artificial (IA) nos sistemas de segurança online. A maior criptomoeda do mundo caiu mais de 14% desde a manhã da quinta-feira (3/12), depois que algumas das maiores empresas de tecnologia do mundo pediram que organizações atualiz",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/04/bitcoin-atinge-minima-em-dois-anos-em-meio-a-temores-sobre-criptografia-por-ia.ghtml",
-    "imagem": null,
-    "data": "2026-12-04T10:54:40.000Z"
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+    "resumo": "There has been a backlash against extending the TV licence to cover streaming services.",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+    "data": "2026-12-04T12:00:42.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Reframing reality",
+    "resumo": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T12:00:00.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Polícia Federal cumpre mandados para investigar incêndios que devastaram território indígena em MG",
-    "resumo": "PF cumpre mandados para investigar incêndios que devastaram território indígena em MG Polícia Federal A Polícia Federal investiga as circunstâncias e a possível autoria dos incêndios que destruíram cerca de 65% da Terra Indígena Maxakali, no Vale do Mucuri, em Minas Gerais. Nesta sexta-feira (4), a corporação deflagrou a Operação Terra Fe",
-    "link": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/04/policia-federal-cumpre-mandados-para-investigar-incendios-que-devastaram-territorio-indigena-em-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/hyft6FQQMKqU0MBAQelxy_qB6oc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/X/DtEr7zThWDkCYvvY26rg/whatsapp-image-2026-12-04-at-07.03.39.jpeg",
-    "data": "2026-12-04T10:54:28.000Z"
+    "titulo": "Hospital Materno-Infantil de Santarém passa a atender urgência pediátrica de portas abertas",
+    "resumo": "Hospital Materno-Infantil de Santarém Dominique Cavaleiro/g1 O Hospital Regional Materno-Infantil de Santarém (HRMIS), vinculado à Secretaria de Estado de Saúde Pública (Sespa), passa a oferecer, a partir desta sexta-feira (4), atendimento de urgência pediátrica por demanda espontânea, na modalidade de portas abertas, no oeste do Pará. Co",
+    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/hospital-materno-infantil-de-santarem-passa-a-atender-urgencia-pediatrica-de-portas-abertas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/HAErmH6WgZaxClkoAidsDYqtE9U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/l/jrzBPBTUOFQHKlL6oG4w/whatsapp-image-2026-09-11-at-15.29.15.jpeg",
+    "data": "2026-12-04T11:55:15.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Ex-funcionário da Nasa rouba roda de robô lunar avaliada em mais de US$ 40 mil e tenta vender no Facebook",
-    "resumo": "Um ex-reservista da Força Aérea dos Estados Unidos anunciou no Facebook, por US$ 2 mil, uma roda de um robô da Nasa, a agência espacial norte-americana, avaliada em mais de US$ 40 mil. Nesta quinta-feira (3), ele confessou à Justiça americana ter roubado a peça. Christopher Garcia, de 28 anos, mora em Bossier City, na Louisiana, e já tinh",
-    "link": "https://g1.globo.com/ciencia/noticia/2026/12/04/ex-funcionario-da-nasa-rouba-roda-de-robo-lunar-avaliada-em-mais-de-us-40-mil-e-tenta-vender-no-facebook.ghtml",
-    "imagem": null,
-    "data": "2026-12-04T10:53:46.000Z"
+    "titulo": "Acidente entre caminhão e carros deixa um morto e feridos na BR-381, na Grande BH",
+    "resumo": "Acidente na BR-381, em Sabará, na Grande BH, deixou uma pessoa morta e quatro feridas. TV Globo Um acidente envolvendo um caminhão e dois carros deixou uma pessoa morta e outras quatro feridas na BR-381, na altura do km 23, em Ravena, distrito de Sabará, na Região Metropolitana de Belo Horizonte, nesta sexta-feira (4). Segundo o Corpo de ",
+    "link": "https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/04/acidente-entre-caminhao-e-carros-deixa-um-morto-e-feridos-na-br-381-na-grande-bh.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/HivT2YS0YnqLBOIHqMcAsa4yQ7M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/W/tFdGewRnieelneHZHXvw/59-45-globocop-bdmg-04-dec-2026188.mxf.png",
+    "data": "2026-12-04T11:55:09.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Ambulante denuncia agressão durante abordagem no DF; veja VÍDEO",
-    "resumo": "Ambulante sai ferido de abordagem da PM em Brazlândia Higor Ferreira, de 29 anos, está internado no Hospital Regional de Brazlândia, no Distrito Federal, após ser abordado pela Polícia Militar, na quarta-feira (2). Ele está com suspeita de fratura no maxilar e um dente quebrado. \"Está sentindo muita dor no rosto e o rosto muito machucado,",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/04/ambulante-denuncia-agressao-durante-abordagem-no-df-veja-video.ghtml",
-    "imagem": null,
-    "data": "2026-12-04T10:51:48.000Z"
+    "titulo": "Suspeitos de estupro, violência doméstica e homicídio são presos em operação policial no Sul do ES",
+    "resumo": "Operação Muralha Sul prendeu suspeitos de crimes diversos em 19 cidades do Sul do ES Divulgação/Polícia Civil Uma operação policial prendeu suspeitos de tráfico de drogas, homicídios, crimes sexuais e violência doméstica no Sul do Espírito Santo nesta sexta-feira (4). Segundo a Polícia Civil, oito pessoas foram detidas em cumprimento de m",
+    "link": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/04/suspeitos-de-estupro-violencia-domestica-e-homicidio-sao-presos-em-operacao-policial-no-sul-do-es.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/vTYpGFHekgLCy9B-tpKNfLZLqVE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Z/V2PnMjSWewB0qVeOBCMw/thumb-videos-g1-2026-12-04t083852.294.jpg",
+    "data": "2026-12-04T11:50:51.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEO: Jovem de 19 anos é morta a tiros por cliente dentro de pizzaria no interior de SP; suspeito não foi preso",
+    "resumo": "Jovem de 19 anos é morta a tiros em pizzaria em Rio Claro; suspeito não foi preso Uma jovem de 19 anos foi morta a tiros dentro de uma pizzaria na noite de quarta-feira (3), no bairro Parque Mãe Preta, em Rio Claro (SP). A vítima foi identificada como Maryane de Souza Oliveira e trabalhava como balconista no estabelecimento. O caso foi re",
+    "link": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/04/video-jovem-de-19-anos-e-morta-a-tiros-por-cliente-dentro-de-pizzaria-no-interior-de-sp-suspeito-nao-foi-preso.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/4MoJ8M4K12-C5wJhub8yLHHlT6w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/R/R2RzbtRye4jmusDRnd3A/tamanho-post-materia-24-.jpg",
+    "data": "2026-12-04T11:50:20.000Z"
   },
   {
     "categoria": "Economia",
@@ -42,52 +60,178 @@
     "resumo": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
     "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
-    "data": "2026-12-04T10:51:22.000Z"
+    "data": "2026-12-04T11:50:09.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Homem é condenado a 21 anos de prisão por matar ex-sogro a tiros em Carmo do Rio Claro, MG",
-    "resumo": "Acusado de matar ex-sogro a tiros vai a júri popular em Carmo do Rio Claro Ricardo Fernandes de Souza, de 42 anos, foi condenado a 21 anos de reclusão, em regime inicial fechado, pelo assassinato do ex-sogro, o oficial de Justiça aposentado Marcos Raimundo Baret de Barros. O julgamento aconteceu nesta quinta-feira (3), no Fórum de Carmo d",
-    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/04/homem-e-condenado-a-prisao-por-matar-ex-sogro-a-tiros-em-carmo-do-rio-claro-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zm8DTzkT4xBQ9f8O5i_EWJAq3SQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/S/x/qiMXXHQAqjmlgn8mTVkg/oficial-de-justica-aposentado-marcos-baret-e-baleado-pelo-ex-genro.-imagem-rede-social..jpg",
-    "data": "2026-12-04T10:51:01.000Z"
+    "titulo": "Pedestre morre atropelado na Rodovia Raposo Tavares em Sorocaba",
+    "resumo": "O motorista do automóvel envolvido no acidente não sofreu ferimentos Divulgação/Artesp Um pedestre morreu após ser atropelado por um carro na noite de quinta-feira (3), no km 108,2 da Rodovia Raposo Tavares (SP-270), em Sorocaba (SP). O motorista do automóvel não se feriu. De acordo com a concessionária que administra a rodovia, as equipe",
+    "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/04/pedestre-morre-atropelado-na-rodovia-raposo-tavares-em-sorocaba.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/5kMnzpUxOmO8skC8qBq57JwTv7c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/C/sUowsCTuGBiSsyAcAArQ/modelo-5-1-.png",
+    "data": "2026-12-04T11:48:36.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Teatro Gregório de Mattos é reinaugurado em Salvador após obras de restauro; musical sobre arrocha reabre agenda",
-    "resumo": "Teatro Gregório de Mattos é reaberto Após meses fechados para obras de restauro, o Teatro Gregório de Mattos, em Salvador, foi reaberto na quinta-feira (3). O equipamento, que é gerido pela Fundação Gregório de Mattos, terá programação de verão em 2027. Entre os eventos divulgados para o mês de dezembro, está a peça “Arrocha – Aceita Esse",
-    "link": "https://g1.globo.com/ba/bahia/o-que-fazer-em-salvador/noticia/2026/12/04/teatro-gregorio-de-mattos-e-reaberto-em-salvador.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/OhvPNJ64gqMTP7WILB4nZlk9aaU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/V/PYPnMMT6SurJ2RFc0MiQ/whatsapp-image-2026-12-04-at-07.45.28.jpeg",
-    "data": "2026-12-04T10:50:40.000Z"
+    "titulo": "Incêndio atinge galpão na Grande BH",
+    "resumo": "Incêndio em galpão de Contagem CBMMG Um incêndio atingiu um galpão na noite desta quinta-feira (3), no bairro Industrial, em Contagem, na Região Metropolitana de Belo Horizonte. Segundo o Corpo de Bombeiros, ninguém ficou ferido. A ocorrência foi registrada por volta de 21h45. Duas viaturas do 2º Batalhão foram enviadas ao local para comb",
+    "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/04/incendio-atinge-galpao-na-grande-bh.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/F3wpHh0mFN7D76AWlZkf_BRHZLY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/Z/P86eucRHOpaIsN3Z5lKg/chuva-distrito-paulo-camilo-1-1-.png",
+    "data": "2026-12-04T11:45:14.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+    "resumo": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
+    "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X-v2.jpg",
+    "data": "2026-12-04T11:43:05.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Assista ao Bom Dia Vanguarda ao vivo no g1",
-    "resumo": "Assista ao Bom Dia Vanguarda ao vivo no g1 Assista diariamente aos telejornais da emissora no g1. De segunda a sexta-feira, assista ao Bom Dia Vanguarda, Link Vanguarda e Jornal Vanguarda. Aos sábados, acompanhe o Link Vanguarda e o Jornal Vanguarda",
-    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-bom-dia-vanguarda-ao-vivo-no-g1.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/eNmYHfknzzliwQJLsNi8qyf2BDM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/p/r/qhMVONTJuDaQtelrYKjA/a64b4644-73da-40c5-b2f0-17b0321381f0.jpg",
-    "data": "2026-12-04T10:49:30.000Z"
+    "titulo": "Fim da escala 6x1: Telemarketing terá jornada reduzida para 30 horas semanais a partir de 2028",
+    "resumo": "Telemarketing terá jornada reduzida para 30 horas semanais a partir de 2028 Divulgação Os trabalhadores de teleatendimento e telemarketing terão a jornada reduzida gradualmente até chegar a 30 horas semanais a partir de dezembro de 2028. A mudança está prevista na em uma portaria publicada pelo Ministério do Trabalho e Emprego (MTE) nesta",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/fim-da-escala-6x1-telemarketing-tera-jornada-reduzida.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/uGUxfPYu2VJGvvCYRNHM9SGOtmI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/Y/G/Ph0znpQwAdABpWMAwrnw/vagas-telemarketing.jpg",
+    "data": "2026-12-04T11:43:02.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Oito apostas do Paraná acertam a quina da Mega-Sena, e prêmio principal acumula em R$ 130 milhões; veja valores e cidades",
-    "resumo": "Mega-Sena, concurso 3094: confira os números sorteados Oito apostas do Paraná foram premiadas no concurso 3094 da Mega-Sena, sorteado nesta quinta-feira (3). Sete delas acertaram cinco dos seis números sorteados e ganharam R$ 20.333,05 cada. Veja as cidades abaixo. A oitava aposta premiada foi um bolão de Curitiba, com 18 cotas, que també",
-    "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/04/apostas-mega-sena-quina-parana-acumula.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/CPCM_kH0cSqHuBSe5nkwkbW4JFc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/Q/msgbjlTTqiYsZtVYmjfg/whatsapp-image-2026-01-03-at-12.29.30-12-.jpeg",
-    "data": "2026-12-04T10:48:10.000Z"
+    "titulo": "Esquema de compartilhamento de pornografia infantil é alvo de investigação em MT",
+    "resumo": "Durante as apurações, a Polícia Civil reuniu indícios de que uma vítima, que tinha 13 anos na época dos fatos, teria sido vítima de estupro de vulnerável Reprodução A Polícia Civil cumpriu nesta sexta-feira (4), quatro mandados de busca e apreensão contra suspeitos de integrar uma rede criminosa envolvida em estupro de vulnerável e produç",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/esquema-de-compartilhamento-de-pornografia-infantil-e-alvo-de-investigacao-em-mt.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/rF0HoVSlxIe0fs5GupdWz9AVYGA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/6/sCeBDXTUyOaEr4NNXUOw/enem-81-.jpg",
+    "data": "2026-12-04T11:42:11.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Senators subpoena Nvidia&apos;s board. And, the Gulf war could expand after recent strikes",
+    "resumo": "Unsatisfied with Nvidia CEO Jensen Huang&apos;s testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+    "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+    "imagem": null,
+    "data": "2026-12-04T11:40:42.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Homens são presos suspeitos de atear fogo no entorno da Flona de Mulata, no Pará",
-    "resumo": "Fiscais do ICMBio e policiais militares prendem dois suspeitos de iniciar queimada em Monte Alegre. ICMBIO Dois homens foram presos em flagrante nesta quinta-feira (3), suspeitos de atear fogo em uma área de vegetação no entorno da Floresta Nacional de Mulata, em Monte Alegre, no oeste do Pará. A ação ocorreu na localidade PDS Serra Azul ",
-    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/homens-sao-presos-suspeitos-de-atear-fogo-no-entorno-da-flona-de-mulata-no-para.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/8hNcuCfjR050wByU95XtQHze9gY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/K/scJ0ojR1SrqifcjE491g/whatsapp-image-2026-12-04-at-07.23.09.jpeg",
-    "data": "2026-12-04T10:44:18.000Z"
+    "titulo": "Adolescente de 14 anos é investigado por 'stalking' e ameaças contra a ex-namorada em SC",
+    "resumo": "Carro da Delegacia de Proteção à Criança, ao Adolescente, à Mulher e ao Idoso (DPCami) da Polícia Civil de Santa Catarina Polícia Civil/Divulgação A Polícia Civil cumpriu um mandado de busca e apreensão contra um adolescente de 14 anos investigado por ato infracional análogo ao crime de perseguição (stalking). Segundo a investigação, ele ",
+    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/04/adolescente-14-anos-investigado-stalking-ameacas-ex-namorada.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/y758p8OajEZ8xIPILWpjce697Qw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/i/82VAuHTnGfwdm5yGtayw/dpcami-policia-civil.jpeg",
+    "data": "2026-12-04T11:38:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Operação mira esquema de falsos pedidos de compra usados para atrair entregadores a assaltos em Cuiabá",
+    "resumo": "Mercadoria apreendida pela polícia durante cumprimento da Operação Simulare, em Cuiabá Polícia Civil Um esquema de roubos contra entregadores de mercadorias foi alvo da Operação Simulare, nesta sexta-feira (4), em Cuiabá. Segundo a Polícia Civil, os entregadores eram atraídos por falsos pedidos de compra de peças automotivas para locais p",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/operacao-mira-esquema-de-falsos-pedidos-de-compra-usados-para-atrair-entregadores-a-assaltos-em-cuiaba.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/lLE3UsCJDM2Q9Q2ZaOwj_yKJLok=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/J/cqxBCGTIOqio6CuHtk6w/foto-g1-11-.jpg",
+    "data": "2026-12-04T11:38:30.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
+    "resumo": "O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, radialistas, operadores de telemarketing e trabalhadores da mineração. A medida faz parte da regulamentação do fim da escala 6x1",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/04/fim-da-escala-6x1-governo-define-regras-de-jornada-e-folgas-para-profissoes-com-regimes-especiais.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/cp_DtXsrSR1O50NDUahAvWrWKgY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/z/9dlXDfSIOIymlgCXcscA/captura-de-tela-2026-11-30-100226.png",
+    "data": "2026-12-04T11:38:13.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mega-Sena 3094 acumula em R$ 130 milhões e quadra premia 25 apostas do interior de PE",
+    "resumo": "Mega-Sena, concurso 3094: confira os números sorteados 25 apostas do interior de Pernambuco acertaram números no concurso 3094 da Mega-Sena. O sorteio foi realizado na noite da quinta-feira (3), em São Paulo. Nenhuma aposta do Brasil acertou as seis dezenas e o prêmio principal acumulou para R$ 130 milhões. Os números sorteados foram: 01 ",
+    "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/04/mega-sena-3094-acumula-em-r-130-milhoes-e-quadra-premia-25-apostas-do-interior-de-pe.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/jA_AJtV3bEK-ryBrvYVDHvRDJoU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/m/s/XbYYMASlOrWF4a5Rf9Yg/volantes-loterias-q98a7803-credito-marcelo-brandt-g1.jpg",
+    "data": "2026-12-04T11:37:57.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
+    "resumo": "Prosecutors argued Yoon abused authority to provoke North Korea as pretext for declaring martial law in December 2024.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T11:28:35.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "TV Brasil transmite Ferroviária x São Paulo pela Copinha F Petrobras",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> <",
+    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-ferroviaria-x-sao-paulo-pela-copinha-f-petrobras",
+    "imagem": null,
+    "data": "2026-12-04T11:23:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Escândalo na Nvidia expõe falhas no bloqueio tecnológico à China",
+    "resumo": "Audiência no Senado dos EUA colocou Jensen Huang sob pressão e reacendeu dúvidas sobre o destino de chips avançados e a eficácia dos controles americanos para impedir seu acesso pela China. Entenda o que está em jogo.",
+    "link": "https://www.dw.com/pt-br/escândalo-na-nvidia-expõe-falhas-no-bloqueio-tecnológico-à-china/a-80139858?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-04T11:22:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Italy’s right has made Islam itself the enemy",
+    "resumo": "From &#039;terrorism&#039; to ‘political Islam’ to Islam itself, the targets of Italy’s right have steadily shifted.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/4/italys-right-has-made-islam-itself-the-enemy?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T11:09:29.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Chelsea vs Liverpool: Premier League – teams, prediction, lineups, start",
+    "resumo": "Chelsea and Liverpool meet at Stamford Bridge after mixed starts to the season, with both needing late midweek goals.",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/chelsea-vs-liverpool-premier-league-teams-prediction-lineups-start?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T11:09:09.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Inside The Gambia’s election: Why votes are cast with marbles and bells",
+    "resumo": "Colour-coded drums are also used in the voting process in a tradition dating back to the 1960s.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T11:07:12.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Googlebooks now let you remap Caps Lock",
+    "resumo": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the [&#8230;]",
+    "link": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T11:02:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
+    "imagem": null,
+    "data": "2026-12-04T11:02:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Frozen bits of bats could harbor hints about the next spillover virus",
+    "resumo": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5472x3648+0+0/resize/5472x3648!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F86%2Ff362c3bb43e5b517ea63fa4ceb75%2F5-rhinolophus-denti.jpg",
+    "data": "2026-12-04T10:58:32.000Z"
   },
   {
     "categoria": "Internacional",
@@ -100,30 +244,12 @@
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Inscrições para o CFO 2027 da Polícia Militar da Paraíba começam nesta sexta-feira (4)",
-    "resumo": "Oficiais da Polícia Militar da Paraíba Divulgação/Polícia Militar As inscrições para o Curso de Formação de Oficiais (CFO) 2027 da Polícia Militar da Paraíba (PMPB) começam nesta sexta-feira (4). Ao todo, são oferecidas 30 vagas, que prepara os candidatos para o cargo de 2º tenente. ✅ Clique aqui para seguir o canal do g1 PB no WhatsApp O",
-    "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/04/inscricoes-para-o-cfo-2027-da-policia-militar-da-paraiba-comecam-nesta-sexta-feira-4.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/oUdPw3wynHnMF6CUWtWr27lDZmE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/s/KoCFROSledph5efErgrw/policiamilitar-pb.jpg",
-    "data": "2026-12-04T10:42:49.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Câmara de Teresópolis aprova orçamento da Prefeitura para 2027; saiba o valor previsto para cada área",
-    "resumo": "Câmara vota emendas ao orçamento e TCE aponta irregularidades A Câmara Municipal de Teresópolis, na Região Serrana do Rio, votou, nesta quinta-feira (3), as emendas à Lei Orçamentária Anual (LOA) de 2027. O orçamento estima despesas de aproximadamente R$ 1,079 bilhão para o próximo ano e estabelece como os recursos públicos poderão ser di",
-    "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/04/camara-de-teresopolis-aprova-orcamento-da-prefeitura-para-2027-saiba-o-valor-previsto-para-cada-area.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/58Ha9lJ_b79a2gQHzSuw1foODsQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/8/AfRSt3SZm2ErhKeIfISQ/whatsapp-image-2026-12-03-at-21.11.25-1-.jpeg",
-    "data": "2026-12-04T10:41:04.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: Bom Dia Goiás desta sexta-feira, 4 de dezembro de 2026",
-    "resumo": "Veja os vídeos do Bom Dia Goiás desta sexta-feira, 4 de dezembro de 2026.",
-    "link": "https://g1.globo.com/go/goias/edicao/2026/12/04/videos-bom-dia-goias-desta-sexta-feira-4-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/KxV17E7jLFtQfoIs5ti7vFKi62U=/s01.video.glbimg.com/deo/vi/93/68/15306893",
-    "data": "2026-12-04T10:39:06.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Enamed 2026: resultados individuais serão divulgados nesta sexta",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta",
+    "imagem": null,
+    "data": "2026-12-04T10:42:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -133,6 +259,15 @@
     "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe1d/live/7b10b630-efc3-11f1-a716-1bf9cf1a0445.jpg",
     "data": "2026-12-04T10:31:29.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Professores fazem ato em Brasília contra redução de disciplinas",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/professores-fazem-ato-em-brasilia-contra-reducao-de-disciplinas",
+    "imagem": null,
+    "data": "2026-12-04T10:28:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -165,8 +300,8 @@
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Emergency at Russia's main nuclear research centre leaves 5 dead",
-    "resumo": "An emergency that triggered a fire at Russia's main nuclear research centre in Sarov left five people dead, the country's Emergency Ministry said Friday.",
-    "link": "https://www.cbc.ca/news/world/workers-killed-nuclear-research-facility-russian-9.7447695?cmp=rss",
+    "resumo": "‌Five staff at a Russian nuclear weapons research centre were killed when a fire erupted during an unspecified serious accident, but radiation levels are normal and there is no threat to the public, Russian officials said on Friday.",
+    "link": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/929e5a63-96d2-4523-9d61-2ceffdc7e792,1796379946495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4348%2C2445%29%3B",
     "data": "2026-12-04T10:10:00.000Z"
   },
@@ -263,7 +398,7 @@
   {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
-    "titulo": "Cigarro apreendido pela Receita Federal vai virar fertilizante",
+    "titulo": "Cigarros apreendidos pela Receita Federal vão virar fertilizante",
     "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>A ",
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/cigarro-apreendido-pela-receita-federal-vai-virar-fertilizante",
     "imagem": null,
@@ -380,6 +515,15 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
+    "titulo": "'A special player': Vancouver Goldeneyes rookie Caroline Harvey ready for pro debut",
+    "resumo": "The defender, who was taken first overall by the Vancouver Goldeneyes in the entry draft, comes in as the reigning Olympic MVP and top player in NCAA hockey. Her next challenge? Dominate the PWHL.",
+    "link": "https://www.cbc.ca/sports/hockey/pwhl/caroline-harvey-rookie-debut-2026-9.7445038?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/04a18fc5-e1be-4a0a-bb94-fce55876bb47,1796231792287/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C197%2C3766%2C2118%29%3B",
+    "data": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
     "titulo": "Catherine O'Hara auction highlights fab fashion, quirky props from Schitt's Creek, Home Alone and Beetlejuice",
     "resumo": "An upcoming auction will dive into Catherine O'Hara's five-decade long career, showcasing a trove of fabulous fashions, original artwork, props, scripts and personal ephemera from the personal collection of the Canadian comedy icon, who died in January .",
     "link": "https://www.cbc.ca/news/entertainment/catherine-ohara-auction-9.7445521?cmp=rss",
@@ -406,48 +550,12 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-    "resumo": "Emergency services say radiation levels are within normal range after incident.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T08:54:56.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Suíça tenta resolver mistério de corpo preso no gelo há 70 anos",
     "resumo": "Corpo foi descoberto em agosto por alpinista. Moedas encontradas com corpo indicam que ele teria desaparecido entre 1925 e meados da década de 1950.",
     "link": "https://www.dw.com/pt-br/suíça-tenta-resolver-mistério-de-corpo-preso-no-gelo-há-70-anos/a-80138350?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-04T08:33:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "David Beckham backs Mauricio Pochettino to revive Manchester United",
-    "resumo": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club.",
-    "link": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T08:28:11.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
-    "resumo": "World&#039;s billionaires command nearly $20 trillion between them, according to annual wealth report by UBS.",
-    "link": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T08:22:12.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-    "resumo": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T08:20:17.000Z"
   },
   {
     "categoria": "Ciência",
@@ -475,15 +583,6 @@
     "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F2f%2Fcd7b878d4c21819d443b9e39c35c%2Fap26337405894437.jpg",
     "data": "2026-12-04T07:12:34.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-    "resumo": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
-    "data": "2026-12-04T07:12:22.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -560,15 +659,6 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
-    "titulo": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-    "resumo": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
-    "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T03:47:35.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
     "titulo": "Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks",
     "resumo": "A planning commission with numerous Trump allies voted to advance two of his Washington construction projects, a golf course and the site of a planned sculpture garden.",
     "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
@@ -612,15 +702,6 @@
     "data": "2026-12-04T01:36:13.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Charlottetown family happy after harassing youth apologize",
-    "resumo": "A couple in Charlottetown, P.E.I., who say their family was being targeted by several youths say no punishment is needed after some of the group were identified.",
-    "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-family-harassment-harassment-education-9.7447455?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/c21e96e8-44f7-4fda-89dd-f63897fd3ac7,1796339410614/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C321%2C5712%2C3213%29%3B",
-    "data": "2026-12-04T01:16:35.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
@@ -659,7 +740,7 @@
   {
     "categoria": "Economia",
     "fonte": "BBC Business",
-    "titulo": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+    "titulo": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
     "resumo": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
     "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
@@ -702,22 +783,13 @@
     "data": "2026-12-03T23:46:51.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor",
-    "resumo": "<p><strong>A Empresa Brasil de Comunicação (EBC) promove, de 9 a 12 de dezembro, em Brasília (DF), o II Encontro da Rede Nacional de Comunicação Pública (RNCP) deste ano. </strong><img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1711247&o=rss\" style=\"width:1px; height:1px; display:inline;\" /><img src=\"https://agenciabrasil.ebc.com.br",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor",
-    "imagem": null,
-    "data": "2026-12-03T23:23:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Incêndio de grandes proporções destrói supermercado em Belo Horizonte",
-    "resumo": "<p><strong>Um incêndio de grandes proporções tomou conta de um supermercado em Belo Horizonte na tarde desta quinta-feira (3).</strong> Segundo o Corpo de Bombeiros, o fogo começou por volta das 13h07 em uma academia que funcionava no mesmo prédio, localizado no bairro Santa Efigênia, e se espalhou pelo supermercado.<img src=\"https://agen",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte",
-    "imagem": null,
-    "data": "2026-12-03T23:21:00.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Is free park entry cutting into Parks Canada’s budget?",
+    "resumo": "Parks Canada’s plans to cut its workforce and re-introduce the Canada Strong Pass raises questions. How can the agency afford free park entry next summer while key front-line positions like park wardens are cut? Here are the facts.",
+    "link": "https://www.cbc.ca/player/play/9.7447330?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/446b8347-2fdd-4ccc-b2e0-c4a125fa766f,1796339035881/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+    "data": "2026-12-03T23:22:39.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -738,15 +810,6 @@
     "data": "2026-12-03T22:59:14.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>O merc",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
-    "imagem": null,
-    "data": "2026-12-03T22:56:00.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "The biggest revelations of Jensen Huang's week in Washington",
@@ -754,15 +817,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
     "data": "2026-12-03T22:51:27.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a>",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
-    "imagem": null,
-    "data": "2026-12-03T22:46:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -846,15 +900,6 @@
     "data": "2026-12-03T20:16:00.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-    "resumo": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;]",
-    "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-03T20:13:23.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
@@ -900,15 +945,6 @@
     "data": "2026-12-03T18:53:03.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-    "resumo": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#8230;]",
-    "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-03T18:42:42.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Suposta vítima do Titanic nunca embarcou no navio, aponta pesquisa",
@@ -925,24 +961,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
     "data": "2026-12-03T17:49:22.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Under scrutiny, Smithsonian announces new director of African American museum",
-    "resumo": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture&apos;s third director.",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/390x405+0+65/resize/390x405!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F9d%2Ffbd05e46430eb30962b14025bb0b%2Fshanita-brackett.png",
-    "data": "2026-12-03T17:48:17.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-    "resumo": "Bahrain&apos;s fort, known as Qal&apos;at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F07%2F69a9725345d6a4d4878bc6c43ae7%2Fayab.jpg",
-    "data": "2026-12-03T17:34:54.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -1006,15 +1024,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
     "data": "2026-12-03T14:55:41.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "O que Musk pretende alcançar com fusão da Tesla e SpaceX",
-    "resumo": "Plano de fusão entre a empresa espacial e a montadora de veículos elétricos de Elon Musk pode ser concluído até o fim do ano. Mas qualquer acordo enfrentará forte resistência de acionistas e obstáculos regulatórios.",
-    "link": "https://www.dw.com/pt-br/o-que-musk-pretende-alcançar-com-fusão-da-tesla-e-spacex/a-80129774?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-03T14:29:00.000Z"
   },
   {
     "categoria": "Ciência",
@@ -1141,15 +1150,6 @@
     "link": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
     "imagem": "https://static01.nyt.com/images/2026/11/20/multimedia/00nat-mahjong-promo-qhpv/00nat-mahjong-promo-qhpv-mediumSquareAt3X.jpg",
     "data": "2026-11-23T21:46:34.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Major projects bill passes House despite heavy criticism",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/93f067a9-49a4-4455-aad6-2ba134179b34,1796333373219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-11-22T20:53:49.000Z"
   },
   {
     "categoria": "Canadá",
