@@ -1,57 +1,48 @@
 [
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
-    "resumo": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-midterm-money-twgp/03pol-midterm-money-twgp-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T14:37:50.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "resumo": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-    "data": "2026-12-04T14:36:12.000Z"
+    "titulo": "Five killed in explosion at Russian nuclear centre, officials say",
+    "resumo": "Officials say there is \"no threat\" after the incident at a nuclear research and development facility.",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+    "data": "2026-12-04T15:41:38.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Inmet emite alerta de tempestade para mais de 100 cidades do Ceará; confira lista",
-    "resumo": "Inmet emite alerta de tempestade para mais de 100 cidades do Ceará O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de tempestade para 103 municípios do Ceará. De acordo com o órgão, o aviso termina às 23h59 desta sexta-feira (4). Cidades como Tianguá, Santana do Cariri, Juazeiro do Norte e Barbalha estão na lista (confira ab",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/04/inmet-emite-alerta-de-tempestade-para-mais-de-100-cidades-do-ceara-confira-lista.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Y5xOAAloOvr8Ng-N2DK6REdBncc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/o/l/S9o731R6KiLAYlIqLFHw/whatsapp-image-2025-02-20-at-11.19.43.jpeg",
-    "data": "2026-12-04T14:35:06.000Z"
+    "titulo": "Natal lidera desigualdade de renda no Brasil em 2025, diz IBGE",
+    "resumo": "Vista aérea de Natal Secom/Natal Natal é a capital com a maior desigualdade de renda do Brasil em 2025. O Rio Grande do Norte também lidera a concentração de riqueza no Nordeste. Os dados fazem parte da Síntese de Indicadores Sociais, divulgada neste dia 4 pelo Instituto Brasileiro de Geografia e Estatística (IBGE). De acordo com o Índice",
+    "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/04/natal-lidera-desigualdade-de-renda-no-brasil-em-2025-diz-ibge.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/wtMw6b5KzAUd83Q9E9lnHRF4tYQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/P/D/r4wXioTfmLA9NYxJQtzw/secom-natal.jpeg",
+    "data": "2026-12-04T15:37:17.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "TV Integração de Uberlândia ao vivo: assista aos telejornais",
-    "resumo": "TV Integração de Uberlândia ao vivo: assista aos telejornais",
-    "link": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberlandia.ghtml",
-    "imagem": null,
-    "data": "2026-12-04T14:34:48.000Z"
+    "titulo": "Litoral de SP tem 76 praias impróprias para banho neste fim de semana; veja a lista",
+    "resumo": "Praia da Cocanha em Caraguatatuba Gustavo/Vanguarda Repórter O litoral de São Paulo está com 76 praias impróprias para banho, segundo boletim de balneabilidade divulgado pela Companhia Ambiental do Estado de São Paulo (Cetesb) nesta quinta-feira (3). Do total das praias classificadas como impróprias, 22 estão no Litoral Norte, enquanto ou",
+    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/04/litoral-de-sp-tem-76-praias-improprias-para-banho-neste-fim-de-semana-veja-a-lista.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/0yNih9ySnU5SzFnPqWnwrFjkiys=/s.glbimg.com/jo/g1/f/original/2016/07/11/gustavo_praia_da_cocanha_em_caraguatatuba.jpg",
+    "data": "2026-12-04T15:36:04.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Judge Orders Release of Princeton Ph.D. Student Detained by ICE",
+    "resumo": "Eva Yi Xie, a Chinese-born researcher, was detained at an airport on her way home to New Jersey from a neuroscience conference last month.",
+    "link": "https://www.nytimes.com/2026/12/04/us/princeton-chinese-student-released-ice.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04xp-student-kvbp/04xp-student-kvbp-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T15:35:14.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "'É nossa, é nossa': dupla foge aos gritos após jovem de 18 anos ser morto com mais de 20 tiros em MS; VÍDEO",
-    "resumo": "Câmera de segurança registrou a fuga dos suspeitos em uma motocicleta em MS Uma câmera de segurança registrou dois homens em uma motocicleta gritando “É nossa, é nossa” após o assassinato de Vinicius Henrique Gomes da Silva, de 18 anos, na noite desta quinta-feira (3), no Jardim Paulo Coelho Machado, em Campo Grande. O jovem foi morto com",
-    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/04/e-nossa-e-nossa-dupla-foge-aos-gritos-apos-jovem-de-18-anos-ser-morto-com-mais-de-20-tiros-em-ms-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/p7MZ1xhfY7Mob9q12lEwFcV4hkA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/A/2mP0xpSbOLFXDLKEJ8ag/whatsapp-image-2026-12-04-at-10.24.02.jpeg",
-    "data": "2026-12-04T14:34:26.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Assista ao Link Vanguarda ao vivo no g1",
-    "resumo": "Assista ao Link Vanguarda ao vivo no g1 Assista diariamente aos telejornais da emissora no g1. De segunda a sexta-feira, assista ao Bom Dia Vanguarda, Link Vanguarda e Jornal Vanguarda. Aos sábados, acompanhe o Link Vanguarda e o Jornal Vanguarda",
-    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/-aKNpXu5tkH1IMbZNlTHrGL7GBE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/9/m/0EIsytSK6hz2JpLJ2VsA/texto-do-seu-paragrafo-23-.png",
-    "data": "2026-12-04T14:34:26.000Z"
+    "titulo": "Mulher presa por venda clandestina de emagrecedores usava filha adolescente para fazer envios",
+    "resumo": "Mulher de 64 anos é presa em Campinas suspeita de vender emagrecedores proibidos Uma adolescente de 17 anos fazia envios de remédios emagrecedores injetáveis comercializados de forma clandestina a pedido da mãe, segundo a Polícia Civil. A mulher, de 64 anos, foi presa em flagrante nesta quinta-feira (3), em Campinas (SP). Os Policiais da ",
+    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/04/mulher-presa-por-venda-clandestina-de-emagrecedores-usava-filha-adolescente-para-fazer-envios.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/_YymcXupELiIybAreIWprQb6TVQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/4/NAcVeGRGOwn6q11Owh4Q/whatsapp-image-2026-12-04-at-09.07.26.jpeg",
+    "data": "2026-12-04T15:34:39.000Z"
   },
   {
     "categoria": "Brasil",
@@ -60,70 +51,205 @@
     "resumo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial Mercosul vive uma encruzilhada, com Argentina e Uruguai pleiteando mais liberdade para fechar acordos por conta própria. Brasil acredita que negociações paralelas prejudicam o bloco. Lula participa nesta sexta (4) em Montevidéu, no Uruguai, da cúpul",
     "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
     "imagem": "https://s2-g1.glbimg.com/VsOZ_z8Jmmkb-xfR3atAY2erUHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/V/uPrfYfSgWYfIBT4KJ5bw/captura-de-tela-2026-12-04-110059.png",
-    "data": "2026-12-04T14:33:50.000Z"
+    "data": "2026-12-04T15:34:28.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Batida entre caminhões termina com motorista morto na BR-364 em MT",
-    "resumo": "Motorista morre após batida entre dois caminhões na BR-364 em MT Um motorista ainda não identificado morreu após dois caminhões se envolverem em uma batida na madrugada desta sexta-feira (4), na BR-364, em Santo Antônio de Leverger, a 35 km de Cuiabá. Com o impacto, um dos veículos de carga saiu da pista, tombou e espalhou uma carga de so",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/batida-entre-caminhoes-termina-com-motorista-morto-na-br-364-em-mt.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/sSQE_eIy5E7H_fP5jZ5OQtBzbhM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/z/Yizl8hTTqkLFiIzXdxbQ/enem-82-.jpg",
-    "data": "2026-12-04T14:32:33.000Z"
+    "titulo": "VÍDEO: Raposa foge de incêndio florestal próximo a comunidade indígena em Roraima",
+    "resumo": "VÍDEO: Raposa foge de incêndio próximo a comunidade indígena em Roraima Um vídeo gravado por um morador mostra o momento em que uma raposa foge de um incêndio em uma área de lavrado no Cantá, no Norte de Roraima. O fogo começou na quinta-feira (3), na região da Terra Indígena Malacacheta, onde vivem cerca de 1,4 mil pessoas. Veja acima. ✅",
+    "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/04/video-raposa-foge-de-incendio-florestal-proximo-a-comunidade-indigena-em-roraima.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/ooULVAEXvfSJjV4hh4LT02UzImo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/K/fM8A8nQ1amAAovUtognQ/raposafoge.png",
+    "data": "2026-12-04T15:33:38.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Remembering Oscar-winning actor Michael Caine",
+    "resumo": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including <em>Alfie, The Ipcress File</em> and <em>The Dark Knight </em>Batman films.<em> Originally broadcast in 1992 and 2010.</em>",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6063485",
+    "data": "2026-12-04T15:33:28.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Jaqueline San Galo, prima de Ivete e especialista em direitos autorais, morre em Salvador",
-    "resumo": "Jaqueline San Galo morreu nesta sexta-feira (4) Redes sociais Jaqueline San Galo, prima de Ivete Sangalo, morreu nesta sexta-feira (4), aos 60 anos, em Salvador. Ela era professora, mestra e doutoranda em Direito pela Universidade Federal da Bahia (Ufba), além de ser referência nacional em direitos autorias. Ainda não há informações sobre",
-    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/morre-jaqueline-san-galo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/rKbslaP3ObWwgwrjkQlW8ZzwjhQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/s/zHFpS5TtiQd0bkTKZS0g/foto-no-tamanho-home-42-.png",
-    "data": "2026-12-04T14:31:44.000Z"
+    "titulo": "Câmera registra acidente que matou motociclista em Ariquemes, RO",
+    "resumo": "Câmera registra acidente que matou motociclista em Ariquemes, RO Uma mulher identificada como Joselina Araujo Lima morreu após um acidente entre a motocicleta que pilotava e uma caminhonete na tarde de quinta-feira (3), em Ariquemes (RO). Segundo a Polícia Militar (PM), a motociclista trafegava pela via quando colidiu na lateral esquerda ",
+    "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/04/camera-registra-acidente-que-matou-motociclista-em-ariquemes-ro.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/HQdvVJ8k8Sf_INUpZj1ezepTHGQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/h/KECmDdT1Kvjl7qWmFkCA/design-sem-nome-18-.jpg",
+    "data": "2026-12-04T15:31:42.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Bugio, quero-quero e araucária inspiram espetáculo de Natal que valoriza a natureza",
-    "resumo": "Musical ‘Alma do Natal’ reúne referências à fauna, à flora e à cultura da serra gaúcha. Apresentações têm entrada gratuita. Marcelo de Moura o Bugios, quero-queros e araucárias estão entre as referências à natureza presentes no espetáculo natalino “Alma do Natal – Cores em Sentimentos”, que acontece neste sábado (5), em São Francisco de P",
-    "link": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/04/bugio-quero-quero-e-araucaria-inspiram-espetaculo-de-natal-que-valoriza-a-natureza-no-rs.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/OgVGkAhR7hAa0zlPOwRHdowC8Po=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/5/KjA4iST8aF2AfPUKuLLg/img-4644.jpg.jpeg",
-    "data": "2026-12-04T14:31:40.000Z"
+    "titulo": "Durante cúpula do Mercosul, Milei é o único líder a não parabenizar Lula por eleição",
+    "resumo": "Cúpula do Mercosul reúne presidentes de Bolívia, Argentina, Uruguai, Brasil e Paraguai Martin Varela Umpierrez / Reuters O presidente da Argentina, Javier Milei, foi o único entre os líderes do Mercosul que não parabenizou o presidente Luiz Inácio Lula da Silva durante a cúpula do bloco nesta sexta-feira (4) em Montevidéu, no Uruguai. ✅ S",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/04/com-excecao-de-milei-lideres-do-mercosul-parabenizam-lula-por-reeleicao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/hw-5kZvYy_wMYaIxoQYnpip3xFI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/K/2MYcBmSs645ZbNdM92Kg/2026-12-04t141853z-1263972586-rc211pa1gm2l-rtrmadp-3-uruguay-mercosur-summit.jpg",
+    "data": "2026-12-04T15:30:40.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+    "resumo": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-arch-zjqt/04dc-arch-zjqt-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T15:30:39.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "AO VIVO: Assista ao GR1",
-    "resumo": "AO VIVO: Assista ao GR1 Acompanhe o GR2 desta quinta-feira (3), com apresentação de João Barbosa",
-    "link": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr1.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/LZb8QbTm8CW1jRMWBV4P1y0tLXs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/l/UqO1MlTr2rNpenm2tUjg/whatsapp-image-2026-12-04-at-10.57.26.jpeg",
-    "data": "2026-12-04T14:31:22.000Z"
+    "titulo": "Zanin vota para extinguir ação do PSD que pede 2º turno para governador do RJ",
+    "resumo": "O ministro Cristiano Zanin Evaristo Sá/AFP O ministro Cristiano Zanin, do Supremo Tribunal Federal (STF), votou nesta sexta-feira (4) pela extinção de uma ação do Partido Social Democrático (PSD) que busca a realização de um segundo turno na eleição para governador do Rio de Janeiro. Ele é o relator da ação. O pedido questiona uma decisão",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/stf-julga-acao-psd-segundo-turno-para-governador-do-rj.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/VwfkeMivyp3j2gfqBw_8WJvX3L8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/H/2Re5MmRlyNMYDqGETraw/afp-20250911-748l3d3-v1-midres-brazilpoliticsjusticetrial.jpg",
+    "data": "2026-12-04T15:30:23.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Com apoio do FBI, influenciadora e marido são presos após deportação dos EUA por suspeita de esquema com jogos de aposta",
-    "resumo": "Ana Carolina Guerreiro divulga jogos de aposta nas redes sociais Reprodução/Instagram Uma influenciadora digital de São José do Rio Preto (SP) e o marido dela foram presos pela Polícia Federal na manhã desta sexta-feira (4), após serem deportados dos Estados Unidos. O casal era investigado por suspeita de envolvimento em um esquema de lav",
-    "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/04/prisao-influenciadora-esquema-apostas.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/a-ZsbNL89LV3FIUuVtFrOuzrPlo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/r/RkGFuyRMmGvpGi7WlazA/foto-g1-83-.png",
-    "data": "2026-12-04T14:31:02.000Z"
+    "titulo": "VÍDEOS: GR1 de sexta-feira, 4 de dezembro de 2026",
+    "resumo": "Confira os vídeos do telejornal com as notícias do Sertão de Pernambuco",
+    "link": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/04/videos-gr1-de-sexta-feira-4-de-dezembro-de-2026.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/WCoNTRoUwwg0DW4lrmtTrIDO8EQ=/s01.video.glbimg.com/deo/vi/95/78/15307895",
+    "data": "2026-12-04T15:29:04.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Requeijão cresce no Brasil e impulsiona investimentos em tecnologia na indústria",
-    "resumo": "Na fabricação de requeijão e outros queijos cremosos, alcançar a textura, a cremosidade e a estabilidade desejadas exige controle rigoroso das etapas de processamento Crédito: Tetra Pak O requeijão, produto tradicional da mesa dos brasileiros, representa uma oportunidade importante para a indústria nacional de laticínios. Com uma produção",
-    "link": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/tetra-pak/noticia/2026/12/04/requeijao-cresce-no-brasil-e-impulsiona-investimentos-em-tecnologia-na-industria.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/JYJaXo05QtEEl-tgnyKuVC2FCxg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/a/459TXEQtK7Sb4J1s4Xww/foto-1.jpg",
-    "data": "2026-12-04T14:30:38.000Z"
+    "titulo": "Polícia Federal investiga suspeita de fraude de R$ 1,5 milhão no Programa Farmácia Popular em MG",
+    "resumo": "Polícia Federal Júlia Valgas / g1 Zona da Mata A Operação Red Friday, da Polícia Federal (PF), investiga suspeita de fraude na distribuição de medicamentos do Programa Farmácia Popular em Viçosa, na Zona da Mata mineira. O prejuízo estimado é de R$ 1,5 milhão. Em entrevista coletiva realizada nesta sexta-feira (4), o delegado da Polícia F",
+    "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/policia-federal-investiga-suspeita-de-fraude-de-r-15-milhao-no-programa-farmacia-popular-em-mg.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/zpZHi7FtZClpt7QKBjL4LAwO7OE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/r/kEwAl5TuWhYggS7CEUWA/whatsapp-image-2026-12-04-at-11.25.53.jpeg",
+    "data": "2026-12-04T15:27:18.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Comércio de Presidente Prudente tem horário estendido em dezembro para as compras de Natal; confira",
-    "resumo": "Lojas no Calçadão de Presidente Prudente (SP) ficarão abertas até as 22h Reprodução/TV TEM Quem pretende antecipar as compras de Natal terá mais tempo para visitar as lojas de Presidente Prudente (SP) durante o mês de dezembro. O comércio funcionará em horário especial em datas específicas, com atendimento até as 22h em alguns dias. 📲 Pa",
-    "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/04/comercio-de-presidente-prudente-tem-horario-estendido-em-dezembro-para-as-compras-de-natal-confira.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/IKo74tHcH_wZF0Y3MuZFUA2Crbs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/b/r/R4OuwQST2J4RFvSYvd6w/bau-apresenta-prudente-310825-frame-18396.jpeg",
-    "data": "2026-12-04T14:30:27.000Z"
+    "titulo": "Sebrae investe R$ 5,5 milhões e atende 6,8 mil pequenos negócios na região Leste",
+    "resumo": "Sebrae Comunica Leste, no Teatro Francisca Clotilde Sebrae/CE Aproximadamente 40 mil atendimentos, R$ 5,5 milhões em investimentos e 6,8 mil pequenos negócios atendidos. Esses são alguns dos resultados do trabalho desenvolvido pelo Sebrae Ceará na região Leste ao longo de 2026. Os dados foram apresentados pela instituição na última quarta",
+    "link": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/04/sebrae-investe-r-55-milhoes-e-atende-68-mil-pequenos-negocios-na-regiao-leste.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/H4ZvpIO5XgRJTSRsJ8bWewgkpQI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/S/dE87rMSEakRkjYypGXWA/moa05742.jpeg",
+    "data": "2026-12-04T15:27:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Policial militar é condenado a 19 anos de prisão por matar pedreiro na Bahia; vítima estava em carro por app quando foi baleado",
+    "resumo": "Justiça condena PM a mais de 19 anos de prisão A Justiça condenou o policial militar Antônio Araújo da Silva Filho a 19 anos e três meses de prisão em regime fechado, pela morte de um pedreiro em 2024, em Itabuna, no sul da Bahia. O julgamento ocorreu na quinta-feira (3), na mesma cidade. A defesa informou que vai recorrer da decisão. O r",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/policial-militar-e-condenado-por-matar-pedreiro-na-bahia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/MdOejmyB0arlaFyvvXC7aN1UZWY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/4/2/iBNkwPSWWRBEmU1ihRdQ/prontissima-pra-voces-meus-amores-94-.png",
+    "data": "2026-12-04T15:26:48.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Here’s the latest.",
+    "resumo": "",
+    "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/heres-the-latest",
+    "imagem": null,
+    "data": "2026-12-04T15:26:27.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Nvidia ignored warning signs of smuggling to China.",
+    "resumo": "",
+    "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/nvidia-ignored-warning-signs-of-smuggling-to-china",
+    "imagem": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X-v2.jpg",
+    "data": "2026-12-04T15:21:35.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "resumo": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+    "data": "2026-12-04T15:08:12.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Jensen Huang’s testimony does not compute",
+    "resumo": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
+    "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T15:03:43.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/87fe2ee6-cddc-47d1-a9b7-afffbbed71da,1796395593978/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+    "data": "2026-12-04T15:02:48.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+    "resumo": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors [&#8230;]",
+    "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-04T15:01:58.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "resumo": "Economists had expected the economy to add 90,000 in the month.",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+    "data": "2026-12-04T14:59:42.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+    "resumo": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+    "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-04T14:55:25.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
+    "resumo": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-erictrump-fund-qlvz/dc-erictrump-fund-qlvz-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T14:51:45.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "O que se sabe sobre o incidente que matou 5 em centro nuclear russo",
+    "resumo": "Cinco pessoas morreram após explosão em complexo estratégico do programa nuclear russo. Autoridades afirmam que investigam as causas do ocorrido e que não há risco para a população nem aumento dos níveis de radiação.",
+    "link": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-incidente-que-matou-5-em-centro-nuclear-russo/a-80142440?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-04T14:51:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "O que é a leptospirose, doença suspeita entre participantes de corrida",
+    "resumo": "São Paulo investiga atualmente 22 casos suspeitos de leptospirose. Participantes de prova na lama apresentaram sintomas da doença.",
+    "link": "https://www.dw.com/pt-br/o-que-é-a-leptospirose-doença-suspeita-entre-participantes-de-corrida/a-80143460?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-04T14:39:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
+    "resumo": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-midterm-money-twgp/03pol-midterm-money-twgp-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T14:37:50.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -135,18 +261,9 @@
     "data": "2026-12-04T14:25:02.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "resumo": "Economists had expected the economy to add 90,000 in the month.",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
-    "data": "2026-12-04T14:22:07.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Report shaping future of Innu child services to be released in Sheshatshiu, N.L.",
+    "titulo": "Report shaping future of Innu child services being released in Sheshatshiu, N.L.",
     "resumo": "",
     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/77e3f4b5-2c84-4c45-9795-847c64e48602,1796312114403/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
@@ -162,6 +279,15 @@
     "data": "2026-12-04T14:21:00.000Z"
   },
   {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Entidades veem risco à democracia em julgamento da Lei da Dosimetria",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a>",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/entidades-veem-risco-democracia-em-julgamento-da-lei-da-dosimetria",
+    "imagem": null,
+    "data": "2026-12-04T14:20:00.000Z"
+  },
+  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "5 HIV organizations lose funding by federal health agency despite worrying infection rates",
@@ -173,7 +299,7 @@
   {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
-    "titulo": "US-backed peacekeeping force to enter Gaza: What are the risks?",
+    "titulo": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
     "resumo": "Analyst say the ISF&#039;s mandate is unclear and risks facilitating &#039;the West Bankinisation of Gaza&#039;.",
     "link": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
     "imagem": null,
@@ -225,18 +351,9 @@
     "data": "2026-12-04T13:40:23.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 in November",
-    "resumo": "Canada's job market had been suffering through a rough patch, with three straight months of losses between August and October. With the job market showing positive signs, an economist says the Bank of Canada is likely to hike its key interest rate at its meeting next week.",
-    "link": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1692de67-461d-4934-821b-9516ba5fc39f,1796390917703/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C613%2C7471%2C4202%29%3B",
-    "data": "2026-12-04T13:38:36.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "More infant remains recovered at former mother-and-babies home",
+    "titulo": "Remains of another 21 infants found at former mother-and-baby home",
     "resumo": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
     "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6df/live/b7e4dd00-efe3-11f1-aa70-5520e578d71a.jpg",
@@ -250,15 +367,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-04T13:32:28.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Five killed in explosives accident at Russian nuclear centre, officials say",
-    "resumo": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov.",
-    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-12-04T13:27:11.000Z"
   },
   {
     "categoria": "Internacional",
@@ -460,12 +568,12 @@
   },
   {
     "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-    "resumo": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
-    "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X-v2.jpg",
-    "data": "2026-12-04T11:43:06.000Z"
+    "fonte": "NPR",
+    "titulo": "Sen. Chris Van Hollen on Jensen Huang&apos;s Senate testimony and the lingering questions",
+    "resumo": "NPR&apos;s A Martinez asks Democratic Senator Chris Van Hollen of Maryland what questions remain after Nvidia CEO Jensen Huang appeared before lawmakers.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6063602",
+    "data": "2026-12-04T11:42:37.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -547,15 +655,6 @@
     "link": "https://www.dw.com/pt-br/fortuna-de-bilionários-brasileiros-cresceu-mais-que-a-média-mundial/a-80139882?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-04T10:44:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Enamed 2026: resultados individuais serão divulgados nesta sexta",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
-    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-2026-resultados-individuais-serao-divulgados-nesta-sexta",
-    "imagem": null,
-    "data": "2026-12-04T10:42:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -702,15 +801,6 @@
     "data": "2026-12-04T09:00:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "The Rings of Power has a big budget and beloved IP. So why are critics calling it 'dull' and 'a disaster'?",
-    "resumo": "The Rings of Power has one of the biggest budgets of any series ever and is set in the famed world of Middle Earth, created by author J.R.R Tolkien. But not everyone is convinced it's living up to expectations.",
-    "link": "https://www.cbc.ca/news/entertainment/rings-of-power-hype-cringe-lotr-prequel-9.7446647?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/21def51e-1878-4d55-957e-b3d00d9989f2,1796321275814/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C25%2C3000%2C1687%29%3B",
-    "data": "2026-12-04T09:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Suíça tenta resolver mistério de corpo preso no gelo há 70 anos",
@@ -729,24 +819,6 @@
     "data": "2026-12-04T07:36:17.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Head of Nobel Peace Prize committee won&apos;t get second term in rare move",
-    "resumo": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world&apos;s most prestigious honors.",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F2f%2Fcd7b878d4c21819d443b9e39c35c%2Fap26337405894437.jpg",
-    "data": "2026-12-04T07:12:34.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Edmundo González, Venezuela&apos;s election winner, returns from exile in Spain",
-    "resumo": "González, the retired ambassador widely recognized as the winner of Venezuela&apos;s last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4652x3101+0+0/resize/4652x3101!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F91%2F4d1f6abe4220b06d0eb30cb14ec5%2Fap26338101535871.jpg",
-    "data": "2026-12-04T06:32:22.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Who are the winners and losers from the Scottish Budget?",
@@ -763,15 +835,6 @@
     "link": "https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html",
     "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-rafter-hp-kpmb/05xp-rafter-hp-kpmb-mediumSquareAt3X.jpg",
     "data": "2026-12-04T05:15:03.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-    "resumo": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.",
-    "link": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/25/multimedia/00pol-dems-house-260-gbmz/00pol-dems-house-260-gbmz-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T05:02:09.000Z"
   },
   {
     "categoria": "Internacional",
@@ -810,24 +873,6 @@
     "data": "2026-12-04T03:58:24.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks",
-    "resumo": "A planning commission with numerous Trump allies voted to advance two of his Washington construction projects, a golf course and the site of a planned sculpture garden.",
-    "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-trump-golf-glzf/03dc-trump-golf-glzf-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T03:30:39.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Hundreds of Animals Found Dead at Flooded Southern California Ranch",
-    "resumo": "The ranch, in a suburb of Ventura County, was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.",
-    "link": "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-storm-animals-tlcz/03nat-storm-animals-tlcz-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T02:12:26.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Number of billionaires hits record high, banking giant says",
@@ -844,24 +889,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
     "data": "2026-12-04T01:41:18.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Newly Graduated Washington State Deputy Charged With Reckless Driving",
-    "resumo": "Hours after graduating, the man was still in uniform as a corrections deputy in Thurston County, Wash., when he was spotted speeding into oncoming traffic.",
-    "link": "https://www.nytimes.com/2026/12/03/us/washington-correction-deputy-fired-reckless-driving.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-deputy/03xp-deputy-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T01:36:13.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "New York City to ban fast e-bikes after fatal crashes",
-    "resumo": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-    "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0671/live/a9b7dad0-ef65-11f1-8d3a-df41663ad6e4.jpg",
-    "data": "2026-12-04T00:19:25.000Z"
   },
   {
     "categoria": "Economia",
@@ -900,6 +927,15 @@
     "data": "2026-12-03T23:46:51.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Organizers of Toronto event tied to federally listed terrorist group slam shutdown, voice support for Hamas",
+    "resumo": "Organizers of a Toronto conference police shut down this week for its connection to Masar Badil — a recently designated terrorist entity in Canada — say they see it as their \"duty to uplift\" Palestinian resistance including militant groups Hamas and Palestinian Islamic Jihad.",
+    "link": "https://www.cbc.ca/news/canada/toronto/toronto-conference-shutdown-terrorism-9.7447107?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/095b5270-caa2-43c2-a517-e8baa6d4e2b7,1796332915518/full/max/0/default.jpg?im=Crop%2Crect%3D%28536%2C1141%2C2223%2C1250%29%3B",
+    "data": "2026-12-03T23:18:32.000Z"
+  },
+  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "Silicon Valley, is this your king?",
@@ -925,24 +961,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
     "data": "2026-12-03T22:51:27.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "9 big moments from Jensen Huang’s hearing",
-    "resumo": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly",
-    "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-03T21:47:18.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Congress to Jensen: Seriously?",
-    "resumo": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few [&#8230;]",
-    "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-03T21:36:56.000Z"
   },
   {
     "categoria": "Internacional",
@@ -981,15 +999,6 @@
     "data": "2026-12-03T19:37:21.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Alemanha quer ser capaz de travar \"guerra espacial\" até 2029",
-    "resumo": "Governo alemão planeja investimento multibilionário em \"estratégia de segurança espacial\" para combater satélites inimigos a partir do solo e garantir locais para futuros lançamentos.",
-    "link": "https://www.dw.com/pt-br/alemanha-quer-ser-capaz-de-travar-guerra-espacial-até-2029/a-80135903?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-03T19:28:00.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Greenhouses need the sun. This one harnesses it for power",
@@ -999,22 +1008,13 @@
     "data": "2026-12-03T19:00:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "China seeks to regulate relationships between humans and robots",
     "resumo": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
     "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
     "data": "2026-12-03T18:53:03.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Suposta vítima do Titanic nunca embarcou no navio, aponta pesquisa",
-    "resumo": "Documentos apontam que marinheiro nunca embarcou no navio e foi incluído por engano na lista de mortos do naufrágio, tendo morrido afogado meses depois em NY. Descoberta pode mudar contagem de vítimas oficiais.",
-    "link": "https://www.dw.com/pt-br/suposta-vítima-do-titanic-nunca-embarcou-no-navio-aponta-pesquisa/a-80134659?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-03T18:07:00.000Z"
   },
   {
     "categoria": "Economia",
