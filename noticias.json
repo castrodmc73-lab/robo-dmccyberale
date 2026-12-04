@@ -2,11 +2,191 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
+    "titulo": "ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm",
+    "resumo": "Jacob Hillhouse, a content creator, drew the ire of the local authorities after filming himself on an inflatable raft during the storm that pummeled Southern California this week.",
+    "link": "https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html",
+    "imagem": null,
+    "data": "2026-12-04T05:15:03.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+    "resumo": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-04T05:10:30.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+    "resumo": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.",
+    "link": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+    "imagem": "https://static01.nyt.com/images/2026/11/25/multimedia/00pol-dems-house-260-gbmz/00pol-dems-house-260-gbmz-mediumSquareAt3X.jpg",
+    "data": "2026-12-04T05:02:09.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Milhas podem virar herança: STJ mantém direito de sucessão sobre pontos acumulados em caso do RS",
+    "resumo": "O que acontece com as milhas acumuladas por uma pessoa após a morte dela? A resposta para essa pergunta foi o centro de uma disputa judicial que chegou ao Superior Tribunal de Justiça (STJ) e terminou com a derrota de uma companhia aérea. Por unanimidade, a Terceira Turma do STJ negou provimento ao recurso da Gol Linhas Aéreas e manteve d",
+    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/04/milhas-heranca-stj-sucessao-pontos-acumulados-rs.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/QO__jfPKjq6wgLUdFIQnyIbzyLw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/g/AyWAPCSnGxYUJQVzylsA/g1-36-.jpg",
+    "data": "2026-12-04T05:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Um em cada quatro caminhões é flagrado com ocupantes sem cinto de segurança em rodovias estaduais do Triângulo",
+    "resumo": "Apesar de película escura no vidro dificultar visibilidade, é possível ver que motorista estava sem cinto de segurança Reprodução/TV TEM Mais de 20% dos veículos pesados que trafegam em rodoviais estaduais do Triângulo Mineiro tinham ocupantes sem o cinto de segurança. De acordo com o relatório, os flagrantes foram mais comuns nas estrada",
+    "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/04/um-em-cada-quatro-caminhoes-e-flagrado-com-ocupantes-sem-cinto-de-seguranca-em-rodovias-estaduais-do-triangulo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/I8Q6XqSWQLyTDDtePQNs3w0UlyA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2017/T/L/APsoEQQRGE9K5rrEFLEQ/caminhao-1.jpg",
+    "data": "2026-12-04T05:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ex-candidato a vereador é preso suspeito de matar homem no meio de rua em Goiás",
+    "resumo": "Ex-candidato a vereador é preso suspeito de matar homem a facadas em Iaciara Um ex-candidato a vereador de Iaciara, no nordeste do estado, foi preso por suspeita de matar um homem a facadas no meio da rua. De acordo com a investigação, depois do crime ele fugiu e foi encontrado escondido no fundo de uma casa. Testemunhas disseram que houv",
+    "link": "https://g1.globo.com/go/goias/noticia/2026/12/04/ex-candidato-a-vereador-e-preso-suspeito-de-matar-homem-no-meio-de-rua-em-goias.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/lAxWRGMgPXlPoS8etRDQsITlsdg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/8/JRDlZiS3yAoCpdrCXVhw/co-49-.jpg",
+    "data": "2026-12-04T05:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Entregadores cobram promessa de zerar IPVA de motos após governo de Pernambuco enviar projeto para taxar carros elétricos",
+    "resumo": "Presidente do Sindicato dos Entregadores cobra isenção de IPVA para motos em Pernambuco Motociclistas que trabalham com entregas por aplicativo têm cobrado do governo de Pernambuco a isenção do Imposto sobre a Propriedade de Veículos Automotores (IPVA) para motocicletas de até 180 cilindradas. A medida foi promessa de campanha feita pela ",
+    "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/04/entregadores-promessa-zerar-ipva-motos-pernambuco.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/sk5fAjpN_IWJpYABUY-sWKnIobA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/H/DA7AyVRYqNw6EBVTofBg/cade-ipva-zero.transfer-frame-4939.jpeg",
+    "data": "2026-12-04T05:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Siriricando, Filhos de Glande e Tarado ni Você: vereadora do PL quer proibir blocos de rua com nomes de duplo sentido em SP",
+    "resumo": "Protesto de blocos de carnaval contra restrições impostas pela Prefeitura de São Paulo, nos desfiles de 2026. Frâncio de Holanda/Divulgação A vereadora Rute Costa (PL) apresentou um projeto de lei na Câmara Municipal de São Paulo que pretende proibir que blocos de rua da capital paulista tenham “nomes de cunho sexual, de duplo sentido ou ",
+    "link": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/04/siriricando-filhos-de-glande-e-tarado-ni-voce-vereadora-do-pl-quer-proibir-blocos-de-rua-com-nomes-de-duplo-sentido-em-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/xfJ9DyQ61H_V1MFbZuAQtTTJXPg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/o/N5M0Q0RzWgdW4fVMQiaA/fotojet-2026-12-03t183847.429.jpg",
+    "data": "2026-12-04T05:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Sorriso Maroto, Rodox, Vexora Festival e Batuke do Pretinho da Serrinha animam fim de semana no DF",
+    "resumo": "Turnê “Sorriso Eu Gosto no Pagode”, do Sorriso Maroto, chega a Pernambuco com show em Olinda Sandro Mendonça/Divulgação O primeiro fim de semana de dezembro chegou cheio de atrações no Distrito Federal. Um dos destaques é o show Sorriso Eu Gosto no Pagode, do Sorriso Maroto, neste sábado (5), no Na Praia Parque. Para os fãs de rock, a ban",
+    "link": "https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2026/12/04/sorriso-maroto-rodox-vexora-festival-e-batuke-do-pretinho-da-serrinha-animam-fim-de-semana-no-df.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/86tgJJ8lgLhDjR1dWhMrNynJMQE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/h/bijmXiTpKjOYJDslWjJw/grupo-20-20credito-20sandro-20mendonca.jpeg",
+    "data": "2026-12-04T05:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Perfume: o que é body splash, 'eau de parfum' ou elixir? Conheça as diferenças",
+    "resumo": "Entenda a diferença entre água de colônia, body splash e perfume Já percebeu que um perfume pode ter vários “sobrenomes”? Nas lojas, dá para achar um nome famoso que seja água de colônia e também tenha versões como “eau de parfum” ou até mesmo um “elixir”. 👃Todos são criados a partir da mistura de fragrâncias naturais ou sintéticas diluí",
+    "link": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/perfume-o-que-e-body-splash-eau-de-parfum-ou-elixir-conheca-as-diferencas.ghtml",
+    "imagem": null,
+    "data": "2026-12-04T05:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+    "resumo": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+    "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+    "data": "2026-12-04T04:38:48.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+    "resumo": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T04:36:06.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Bitcoin hits two-year low over AI encryption fears",
+    "resumo": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
+    "data": "2026-12-04T04:33:50.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "resumo": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+    "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+    "data": "2026-12-04T04:22:31.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "AI enables mass surveillance and profiling of the public, study warns",
+    "resumo": "AI agents are eroding &#039;practical obscurity&#039; that made mass surveillance impractical in the past, researchers say.",
+    "link": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T04:20:32.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Previsão do tempo hoje para Brasília (DF): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+    "resumo": "Previsão do tempo hoje em Brasília g1 A previsão do tempo para esta sexta-feira (4) para Brasília (DF) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 30ºC e as mínimas de 20ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol, pancadas de",
+    "link": "https://g1.globo.com/df/distrito-federal/previsao-do-tempo/noticia/2026/12/04/previsao-do-tempo-hoje-para-brasilia-df-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Hax64Wb-fHvg6hcWtNuoqiz8afc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/h/63Ml60R5i5emcPhXgWYg/previsao-tempo-bras-lia-20261204-011552.jpeg",
+    "data": "2026-12-04T04:16:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Previsão do tempo hoje para Goiânia (GO): sol com algumas nuvens; chove rápido durante o dia e à noite",
+    "resumo": "Previsão do tempo hoje em Goiânia g1 A previsão do tempo para esta sexta-feira (4) para Goiânia (GO) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 31ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No período da tarde, sol",
+    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/04/previsao-do-tempo-hoje-para-goiania-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/LkZ0izsqKufPaX7sRoLO5RPsGF0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/Z/GytPilTVWjMZdyL7GJCw/previsao-tempo-goi-nia-20261204-011534.jpeg",
+    "data": "2026-12-04T04:15:45.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Previsão do tempo hoje para Aparecida de Goiânia (GO): sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+    "resumo": "Previsão do tempo hoje em Aparecida de Goiânia g1 A previsão do tempo para esta sexta-feira (4) para Aparecida de Goiânia (GO) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 31ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e t",
+    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/04/previsao-do-tempo-hoje-para-aparecida-de-goiania-go-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/fRLIGMT_2qGJ0fzVhyZIkL0bF0c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/v/Jj5awGS5uh1oiN0MgVrQ/previsao-tempo-aparecida-de-goi-nia-20261204-011514.jpeg",
+    "data": "2026-12-04T04:15:26.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Previsão do tempo hoje para Cuiabá (MT): sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+    "resumo": "Previsão do tempo hoje em Cuiabá g1 A previsão do tempo para esta sexta-feira (4) para Cuiabá (MT) é de sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde. À noite, temporal. As máximas são de 33ºC e as mínimas de 24ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tarde",
+    "link": "https://g1.globo.com/mt/mato-grosso/previsao-do-tempo/noticia/2026/12/04/previsao-do-tempo-hoje-para-cuiaba-mt-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/xSaHv2ZwNB7-biDiDGkoL05_Tkc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/9/BXkwZWRVG2JJv9dX2XtQ/previsao-tempo-cuiab-20261204-011456.jpeg",
+    "data": "2026-12-04T04:15:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Previsão do tempo hoje para Campo Grande (MS): chuva forte de manhã; aberturas de sol à tarde e pancadas de chuva que vão até a noite",
+    "resumo": "Previsão do tempo hoje em Campo Grande g1 A previsão do tempo para esta sexta-feira (4) para Campo Grande (MS) é de chuva forte de manhã. Aberturas de sol à tarde e pancadas de chuva que vão até a noite. As máximas são de 25ºC e as mínimas de 22ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, chuva e trovoadas. No pe",
+    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/previsao-do-tempo/noticia/2026/12/04/previsao-do-tempo-hoje-para-campo-grande-ms-chuva-forte-de-manha-aberturas-de-sol-a-tarde-e-pancadas-de-chuva-que-vao-ate-a-noite.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/B2X6ykDZW2_Iuf4EWeh4o7_knCs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/5/JXBkv6T2GBjVJkvejkYg/previsao-tempo-campo-grande-20261204-011440.jpeg",
+    "data": "2026-12-04T04:14:51.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
     "titulo": "Three North Carolina Men Charged With Abusing, Killing 35 Bears",
     "resumo": "A father and his two sons cut and hit the bears before killing them, at times recording their actions, the authorities said.",
     "link": "https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html",
     "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03xp-bear-torture/03xp-bear-torture-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T03:58:23.000Z"
+    "data": "2026-12-04T03:58:24.000Z"
   },
   {
     "categoria": "Internacional",
@@ -27,6 +207,15 @@
     "data": "2026-12-04T03:47:35.000Z"
   },
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+    "resumo": "The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+    "data": "2026-12-04T03:39:36.000Z"
+  },
+  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks",
@@ -34,15 +223,6 @@
     "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
     "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-trump-golf-glzf/03dc-trump-golf-glzf-mediumSquareAt3X.jpg",
     "data": "2026-12-04T03:30:39.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
-    "resumo": "O presidente da Nvidia, Jensen Huang, prestou depoimento no Senado americano nesta quinta-feira (3) em meio a um escândalo que mistura suspeita de espionagem e disputa tecnológica entre Estados Unidos e China. O caso envolve um relacionamento extraconjugal com uma empresária chinesa suspeita de trabalhar para o serviço de inteligência de ",
-    "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/eST-fjbfVOtRL7983dWF5hu94jc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/t/xdZBW3RWeDC1x52jcijA/2026-11-24t130310z-1-lynxnpeman147-rtroptp-4-nvidia-ceo-taiwan.jpg",
-    "data": "2026-12-04T03:30:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -63,103 +243,13 @@
     "data": "2026-12-04T03:07:38.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Sicredi celebra legado de Theodor Amstad em audiência geral com o Papa Leão XIV",
-    "resumo": "Representantes do Sicredi participam de audiência geral com o Papa Leão XIV, no Vaticano Divulgação/Sicredi Representantes do Sicredi participaram da audiência geral com o Papa Leão XIV, no Vaticano, como parte da programação de encerramento das duas primeiras turmas do Programa de Formação de Liderança Corporativa (PFLC). Durante a audiê",
-    "link": "https://g1.globo.com/rj/regiao-serrana/especial-publicitario/sicredi-paranapanema-serrana-parcerias-impulsionam-a-regiao-serrana/noticia/2026/12/04/sicredi-celebra-legado-de-theodor-amstad-em-audiencia-geral-com-o-papa-leao-xiv.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/HLZh00v_O322J5TXPsJcv_2v4sQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/Q/C5uLyARzacHVMaBveAeQ/release-sicredi-papa-leao-xiv-2-.jpg",
-    "data": "2026-12-04T03:06:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
-    "resumo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial Mercosul vive uma encruzilhada, com Argentina e Uruguai pleiteando mais liberdade para fechar acordos por conta própria. Brasil acredita que negociações paralelas prejudicam o bloco. Lula participa nesta sexta (4) em Montevidéu, no Uruguai, da cúpul",
-    "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-    "imagem": null,
-    "data": "2026-12-04T03:04:17.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Município capacita enfermagem em classificação de risco",
-    "resumo": "Capacitação foi organizada pela UFF e Secretaria de Saúde Divulgação A enfermagem tem um papel essencial no acolhimento ao paciente e na classificação do risco de cada caso, para assegurar o encaminhamento ideal, reduzir complicações e salvar vidas. Em parceria com a Universidade Federal Fluminense -UFF, o Município concluiu uma capacitaç",
-    "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/04/municipio-capacita-enfermagem-em-classificacao-de-risco.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/V_AEhxE_439ayHVjiwbYU1PCO70=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/s/cYoTmBTnig3AbsmReiKg/320x180-foto-destaque-horizontal-5-.png",
-    "data": "2026-12-04T03:03:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Macaeprev realiza reversão histórica de R$ 300 milhões ao fundo previdenciário",
-    "resumo": "Aporte inédito de R$ 300 milhões garante maior solidez ao patrimônio previdenciário de Macaé Arquivo Secom O Instituto de Previdência do Município de Macaé (Macaeprev) formalizou a primeirareversão parcial das sobras acumuladas de sua reserva administrativa para o Fundo em Capitalização, totalizando R$ 300 milhões. De acordo com a autarqu",
-    "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/04/macaeprev-realiza-reversao-historica-de-r-300-milhoes-ao-fundo-previdenciario.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Ua2WDhXNlj4Wddbj6v9LV7V6QMo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/8/PE2xVSSVi45JsCZ0ebeQ/foto-1-macaeprev.jpeg",
-    "data": "2026-12-04T03:03:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Renovar a pintura no fim do ano pode transformar a casa sem grandes intervenções",
-    "resumo": "Nem toda mudança na casa precisa começar por uma grande reforma. Quando pisos, móveis e marcenaria continuam funcionando bem, renovar a pintura pode criar outra percepção dos ambientes sem interferir em toda a estrutura. No fim do ano, sala, quarto, corredores e outros espaços podem ganhar uma nova atmosfera apenas com a mudança de cor ou",
-    "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/04/renovar-a-pintura-no-fim-do-ano-pode-transformar-a-casa-sem-grandes-intervencoes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/432flh5ekk301FXT2hGwuAWOdwA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/y/aM8n8sSSGB5e0n1tDMJA/foto-1-3-.png",
-    "data": "2026-12-04T03:03:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Dia Mundial da Prematuridade: Unimed Costa do Sol reforça o cuidado após a alta",
-    "resumo": "Legenda: Um bebê prematuro marca o início de uma jornada de cuidados especializados, atenção e acompanhamento contínuo para favorecer seu desenvolvimento e bem-estar Cezar Fernandes O nascimento de um bebê prematuro representa o início de uma jornada que exige atenção, cuidados especializados e acompanhamento contínuo. Embora a alta hospi",
-    "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/unimed-costa-do-sol/noticia/2026/12/04/dia-mundial-da-prematuridade-unimed-costa-do-sol-reforca-o-cuidado-apos-a-alta.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/7bv_xAjnZdINLVBdHB_mxwdnkv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/j/AIrepDSxu1EBfgjNBAqg/foto-1-cezar-fernandes.jpg",
-    "data": "2026-12-04T03:02:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Prato Cheio: Dia D terá shows, serviços e estacionamento grátis no Teresina Shopping nesta sexta-feira (4)",
-    "resumo": "Prato Cheio: campanha mobiliza piauienses para arrecadar alimentos e ajudar instituições O Dia D do Prato Cheio acontece nesta sexta-feira (4), das 6h às 20h, na entrada 7 do Teresina Shopping, na capital do Piauí. Promovida pela Rede Clube, a campanha busca arrecadar alimentos não perecíveis para famílias em situação de vulnerabilidade s",
-    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/prato-cheio-dia-d-sexta-feira-4.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/qVkFiBkdWyg5GqZ9BlzLeGjBcIk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/8/84S3FPSVmYyBuCu4PgDw/whatsapp-image-2026-12-02-at-09.36.21.jpeg",
-    "data": "2026-12-04T03:01:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'Jamais imaginei que chegaria tão longe', diz primeira secretária travesti do RN",
-    "resumo": "Rebecka de França será secretária de Mulheres no governo Cadu Reprodução Nascida em Natal, Rebecka de França diz que jamais imaginou que chegaria a ocupar um cargo de tamanha importância na administração pública. Aos 41 anos, ela se prepara para assumir a Secretaria de Estado das Mulheres, da Juventude, da Igualdade Racial e dos Direitos ",
-    "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/04/jamais-imaginei-que-chegaria-tao-longe-diz-primeira-secretaria-travesti-do-rn.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zlqxvLYAN8VckLWZf8Tp-3_tR-U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/a/eufQC8RZAtXjIAe8g54Q/saveclip.app-707490786-18100861208025545-5191198045912682585-n.jpg",
-    "data": "2026-12-04T03:01:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Filho de Warren Buffet defende doação de 99,5% da herança para caridade: 'De quanto dinheiro uma pessoa precisa?",
-    "resumo": "Peter Buffett, filho de Warren Buffet. Reprodução Dois dias após a morte do maior investidor de todos os tempos Warren Buffett, seu filho, Peter Buffett, publicou um artigo de opinião no jornal americano The New York Times em que defende a destinação da maior parte da fortuna do pai a iniciativas filantrópicas. No texto, publicado nesta q",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/04/filho-de-warren-buffet-defende-doacao-de-995percent-da-heranca-para-caridade-de-quanto-dinheiro-uma-pessoa-precisa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/bjV4Jc8wE-fvCyC38uu7AamUcJQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/f/BJTW2vR1GQmWd97lUjPA/1900x1900-000000-81-0-0.jpg",
-    "data": "2026-12-04T03:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "RJ registra quase 30 casos de Mpox em crianças de até 9 anos; sintomas podem ser confundidos com outras doenças",
-    "resumo": "Rio registra quase 30 casos em crianças Adobe Stock O estado do Rio de Janeiro registrou 29 casos de Mpox em crianças de 0 a 9 anos em 2026. Segundo a Secretaria de Estado de Saúde (SES-RJ), foram confirmados 604 casos da doença e duas mortes em todo o território fluminense até quinta-feira (3). Desse total de casos, 4,87% correspondem a ",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/rj-registra-quase-30-casos-de-mpox-em-criancas-de-ate-9-anos-sintomas-podem-ser-confundidos-com-outras-doencas.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/g_Xwpdcj8goss05P7ECP2MZbF9Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/U/nX1wfuRIC0alIkINQOwA/adobestock-956190497.jpeg",
-    "data": "2026-12-04T03:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Novos relatórios da PF sobre relação entre ministros do STF e Master podem arrastar crise no tribunal para 2027",
-    "resumo": "Sadi: Relatórios sobre ministros do STF no caso Master se tornam jogo de empurra na corte A determinação pelo presidente do Supremo Tribunal Federal (STF), Edson Fachin, para que a Polícia Federal (PF) aprofunde a análise de dados sobre as relações de quatro ministros do STF com o ex-banqueiro Daniel Vorcaro deve arrastar a crise do Maste",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/04/novos-relatorios-da-pf-sobre-relacao-entre-ministros-do-stf-e-master-podem-arrastar-crise-no-tribunal-para-2027.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/kUs0bFH50zdIrb4vwUOze3IRD9s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/5/kLdgD9SRufHunxXnUBBg/globo-canal-4-20260925-2000-frame-124656.jpeg",
-    "data": "2026-12-04T03:00:01.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "She won MasterChef Canada. Haida Nation threw a party | The Moment",
+    "resumo": "Haida Nation member and Canada's first MasterChef winner Geraldine Russ, along with fellow community member Christopher Collison, tells The National what the big win means for their community.",
+    "link": "https://www.cbc.ca/player/play/9.7447655?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/d7f724cf-3d34-414d-a1f1-bd32529a9e0c,1796351823669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-04T03:03:51.000Z"
   },
   {
     "categoria": "Internacional",
@@ -187,15 +277,6 @@
     "link": "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
     "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-storm-animals-tlcz/03nat-storm-animals-tlcz-mediumSquareAt3X.jpg",
     "data": "2026-12-04T02:12:26.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-    "resumo": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.",
-    "link": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-    "imagem": "https://static01.nyt.com/images/2026/11/25/multimedia/00pol-dems-house-260-gbmz/00pol-dems-house-260-gbmz-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T02:06:31.000Z"
   },
   {
     "categoria": "Internacional",
@@ -297,6 +378,15 @@
     "data": "2026-12-04T00:48:55.000Z"
   },
   {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
+    "imagem": null,
+    "data": "2026-12-04T00:42:00.000Z"
+  },
+  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Court hears audio of murder suspect recorded in an undercover jail sting",
@@ -322,15 +412,6 @@
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
     "imagem": null,
     "data": "2026-12-04T00:25:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-    "resumo": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-12-04T00:22:08.000Z"
   },
   {
     "categoria": "Internacional",
@@ -387,15 +468,6 @@
     "data": "2026-12-04T00:04:02.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-    "resumo": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T00:00:00.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "What to know about PJ.2.1, the variant some media outlets call 'Canadian COVID'",
@@ -423,15 +495,6 @@
     "data": "2026-12-03T23:56:06.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Trump signs permitting bill for development despite environment concerns",
-    "resumo": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
-    "link": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-03T23:54:34.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Canada may use cyber 'offensive capabilities' after hit to military export system, Carney says",
@@ -439,15 +502,6 @@
     "link": "https://www.cbc.ca/news/politics/ai-hack-government-websites-defence-export-control-system-9.7447074?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/c3ca2569-e32b-4160-840a-f4055d9b0637,1796335721768/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B",
     "data": "2026-12-03T23:46:51.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Trump Pardons Clean Air Act Violators, Drug Offenders",
-    "resumo": "The president has been using his clemency powers to send political messages, including undermining a bedrock environmental law disdained by Republicans.",
-    "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-pardons-clean-air-act-violators-drug-offenders.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-pardons-cbhj/03dc-pardons-cbhj-mediumSquareAt3X.jpg",
-    "data": "2026-12-03T23:39:30.000Z"
   },
   {
     "categoria": "Brasil",
@@ -513,15 +567,6 @@
     "data": "2026-12-03T22:56:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Carney says he sees a potential 'landing zone' for a trade deal with Trump",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/4267d841-ca9d-4715-8fea-a58f92ab20a2,1796335005985/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-03T22:55:33.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "The biggest revelations of Jensen Huang's week in Washington",
@@ -556,15 +601,6 @@
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-conhece-adversarios-no-mundial-de-volei-masculino-de-2027",
     "imagem": null,
     "data": "2026-12-03T22:35:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Inmet emite alerta para tempestade do Rio com ventos de até 100km/h",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-para-tempestade-do-rio-com-ventos-de-ate-100kmh\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-para-tempestade-do-rio-com-ventos-de-ate-100kmh",
-    "imagem": null,
-    "data": "2026-12-03T22:28:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -792,15 +828,6 @@
     "data": "2026-12-03T16:56:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-    "resumo": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
-    "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg",
-    "data": "2026-12-03T16:46:35.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Canadian Museum for Human Rights CEO Isha Khan resigns over polarizing Nakba exhibit",
@@ -846,8 +873,8 @@
     "data": "2026-12-03T15:28:16.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
+    "categoria": "Economia",
+    "fonte": "BBC Business",
     "titulo": "Tech companies issue urgent call for advanced security over AI threat",
     "resumo": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
     "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
@@ -954,15 +981,6 @@
     "data": "2026-12-03T10:00:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Record-breaking El Niño pushes global temperatures to new heights",
-    "resumo": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-    "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg",
-    "data": "2026-12-03T09:49:12.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
@@ -999,8 +1017,8 @@
     "data": "2026-12-03T00:52:38.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
     "resumo": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
     "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
@@ -1042,15 +1060,6 @@
     "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
     "data": "2026-12-02T16:12:07.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Universal Credit back online six days after cyber attack hit DWP",
-    "resumo": "Millions of people lost access to online services following the cyber attack.",
-    "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1be0/live/10be76d0-ee53-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-12-02T13:10:16.000Z"
   },
   {
     "categoria": "Ciência",
@@ -1148,7 +1157,7 @@
     "titulo": "Major projects bill passes House despite heavy criticism",
     "resumo": "",
     "link": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/08f77fcd-d30b-4f3d-8de6-9eadd3db3a49,1796332555591/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C594%2C7214%2C4057%29%3B",
+    "imagem": "https://i.cbc.ca/ais/93f067a9-49a4-4455-aad6-2ba134179b34,1796333373219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-11-22T20:53:49.000Z"
   }
 ]
