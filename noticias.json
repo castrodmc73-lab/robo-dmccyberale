@@ -1,12 +1,291 @@
 [
   {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "They left Iraq for a better life. They died on the front lines of Russia&apos;s war",
+    "resumo": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia&apos;s war on Ukraine.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg",
+    "data": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "AI agents can save you money — but this is what you have to give up",
+    "resumo": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1552x1160+0+0/resize/1552x1160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F9a%2Fd7625ce346948e93faa9d57262b0%2Fbob-lindsey.jpg",
+    "data": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "What has an AI company done now?! The quiz has the answer",
+    "resumo": "Plus: deaths, airports, baseball and more!",
+    "link": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2Fbe%2F00f048e14614ad76a62d6fc6be53%2Ftaylor-pedro-micheal.jpg",
+    "data": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ex-vereador de Coqueiro Seco é assassinato a tiros na zona rural do município",
+    "resumo": "Ex-vereador Ruytemberg Oliveira é morto a tiros em Coqueiro Seco, região metropolitana de Maceió Reprodução/Câmara Municipal de Coqueiro Seco Um ex-vereador de Coqueiro Seco, na Região Metropolitana de Maceió, foi assassinado a tiros na tarde de quinta-feira (3), na zona rural do município. A vítima foi identificada como Ruytemberg Olivei",
+    "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/04/ex-vereador-de-coqueiro-seco-e-assassinato-a-tiros-na-zona-rural-do-municipio.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/uRD1WU2Q-Bxh7glZCzqb1oBgnXw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/t/RhrCttSval1E7JCIdJFg/ex-vereador-ruytemberg-oliveira-e-morto-a-tiros-em-coqueiro-seco-regiao-metropolitana-de-maceio.jpg",
+    "data": "2026-12-04T09:51:44.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Empresa faz mutirão com 1,3 mil vagas para operador de telemarketing em Salvador",
+    "resumo": "Empresa oferece vagas para operador de telemarketing na Bahia Divulgação/Prefeitura de Mogi das Cruzes Uma empresa realiza um mutirão em Salvador com 1,3 mil vagas para operador de telemarketing receptivo. O evento vai acontecer no sábado (5), às 11h, no bairro do Comércio. Para participar, os candidatos devem ter concluído o ensino médio",
+    "link": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/04/empresa-faz-mutirao-com-13-mil-vagas-para-operador-de-telemarketing-na-ba.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Ihw-5YPkyk2QKXYT2VUfeyn6MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/M/U/cEsza0THiAMUNkUzeP0w/telemarkiting.jpg",
+    "data": "2026-12-04T09:47:19.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ciee oferece mais de 60 vagas de estágio e jovem aprendiz no Alto Tietê; veja lista",
+    "resumo": "Ciee disponibiliza vagas de estágio no Alto Tietê Bruna Bonfim/g1 O Centro de Integração Empresa - Escola (Ciee) tem 65 vagas no Alto Tietê nesta sexta-feira (04). Deste total, 54 são para estágio e 11 para jovem aprendiz. As oportunidades são para estudantes do ensino médio, técnico e superior. As vagas estão disponíveis em Guararema, Mo",
+    "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/04/ciee-oferece-mais-de-60-vagas-de-estagio-e-jovem-aprendiz-no-alto-tiete-veja-lista.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/bGrB4r3CWVqBDVUN9MhSBGTycxs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/D/5/rQ7OOpQXm2BYeAdyBNMg/img-3947-jpg-1-.jpg",
+    "data": "2026-12-04T09:46:47.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Natal Encantado de Guararema começa nesta sexta-feira",
+    "resumo": "Guararema anuncia Natal Encantado 2026 Divulgação/Prefeitura de Guararema O Natal Encantado 2026 de Guararema começa nesta sexta-feira (4) e segue até 3 de janeiro de 2027. A programação conta com decoração natalina em seis pontos da cidade, feira noturna gastronômica, feira de artesanato e participação de estabelecimentos comerciais. 🚩 ",
+    "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/04/natal-encantado-de-guararema-comeca-nesta-sexta-feira.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/_PLN4phrMwkPlaUUt57V5vkNNxI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/p/EJcz8bTDyo0F5hOskAcg/g1-minimo-2048x1366.jpg",
+    "data": "2026-12-04T09:46:42.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Incidente em centro de pesquisa de armas nucleares na Rússia deixa cinco mortos",
+    "resumo": "Cinco funcionários de um centro de pesquisa nuclear russo morreram em um incidente grave na noite de quinta-feira (3), informou o Ministério de Situações de Emergência da Rússia nesta sexta-feira (4). Um incêndio ocorreu em uma parte das instalações, mas não havia materiais físseis no local, e os níveis de radiação permaneceram dentro dos",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/04/incidente-em-centro-de-pesquisa-de-armas-nucleares-na-russia-deixa-mortos.ghtml",
+    "imagem": null,
+    "data": "2026-12-04T09:43:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Motorista perde controle de carro, atravessa canteiro, bate em árvores e vai parar na contramão na orla de Vitória",
+    "resumo": "Motorista perde o controle de veículo, atravessa canteiro e acaba na contramão em Vitória Um motorista perdeu o controle do carro, atravessou o canteiro central e bateu em árvores na Avenida Dante Michelini, na altura da Mata da Praia, em Vitória, na madrugada desta sexta-feira (4). O acidente aconteceu por volta das 4h, quando o veículo ",
+    "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/motorista-perde-controle-de-carro-atravessa-canteiro-bate-em-arvores-e-vai-parar-na-contramao-na-orla-de-vitoria.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/F2g-sLZ9Q-E-tub3yZnVaJlu_EU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/r/kfPPAWS7uJaDxpykqDmg/img-acidente-camburi-04-12-2026.mp4-snapshot-00.34.166.jpg",
+    "data": "2026-12-04T09:43:06.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Morning news brief",
+    "resumo": "Nvidia CEO Jensen Huang faced extensive questions during a contentious Senate hearing, NSA warns AI labs have discovered a potential threat to encryption, fears grow that U.S.-Iran war is expanding.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief",
+    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060041",
+    "data": "2026-12-04T09:42:53.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ótica abre mais de 40 vagas de emprego em Salvador; há oportunidades para 1º emprego",
+    "resumo": "Imagem meramente ilustrativa de um óculos de grau Freepik A Doutor Lentes abriu mais de 40 vagas de emprego para atuação em Salvador a partir deste mês de dezembro. A empresa do segmento óptico está inaugurando novas lojas, portanto, precisa aumentar o quadro de profissionais. As oportunidades contemplam diversas áreas, desde atividades a",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/vagas-de-emprego-em-salvador.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/GWiWesKTyJN_6UW5PIjqyuYDf8c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/g/C/BAGBj2RKKRAv1y16IUzw/programa-crianca-com-visao-prefeitura-de-palhoca-nsc.jpg",
+    "data": "2026-12-04T09:42:32.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Pintor de 64 anos que viralizou ao cantar Elton John em Teresina aprendeu inglês sozinho: 'Vida me ensinou'",
+    "resumo": "Pintor de 64 anos viraliza ao cantar Elton John nas ruas de Teresina O pintor José Luís de Souza Correia, de 64 anos, conhecido como Ney Magrine, aprendeu inglês sozinho e mantém a música como uma paixão desde a juventude. Recentemente, uma interpretação da canção \"Skyline Pigeon\", do cantor britânico Elton John, em uma rua de Teresina, c",
+    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/pintor-viralizou-cantar-elton-john.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/kukJK2bJQ_dp_j7CyKi6KX4Fs3Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/A/oTdx7oTCSuDv5X3PsArA/edicao-imagens-g1-6-.jpg",
+    "data": "2026-12-04T09:42:09.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+    "resumo": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T09:39:19.000Z"
+  },
+  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Bitcoin hits two-year low over AI encryption fears",
     "resumo": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
     "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg",
-    "data": "2026-12-04T08:48:49.000Z"
+    "data": "2026-12-04T09:37:17.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Câmera de segurança filma momento em que duas mulheres são assaltadas em bairro nobre de Salvador",
+    "resumo": "Mulheres são assaltadas em barro nobre de Salvador Uma câmera de segurança filmou o momento em que duas mulheres foram assaltadas no Horto Florestal, bairro nobre de Salvador. De acordo com a Polícia Civil, o assalto ocorreu na quarta-feira (2) e um dos dois suspeitos foi preso na quinta (3) e confessou o crime. No vídeo, duas mulheres ap",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/mulheres-sao-assaltadas-em-bairro-nobre-de-salvador-1.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/FyLpFhT7RstV75iXq3thhk36bak=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/4/eky9LmTlaJDSAbgKbNzA/foto-2-uruguai.png",
+    "data": "2026-12-04T09:37:14.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+    "resumo": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg",
+    "data": "2026-12-04T09:35:40.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
+    "resumo": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win.",
+    "link": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T09:32:36.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Report shaping future of Innu child services to be released in Sheshatshiu",
+    "resumo": "Innu leadership and provincial politicians are expected to be present this morning for the release of the final report from the public inquiry into child protection services in Innu communities.",
+    "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/8c8deb55-302b-4c49-a3c5-b31f72b90889,1796331204432/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C223%2C4240%2C2385%29%3B",
+    "data": "2026-12-04T09:30:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Câmera de segurança filma momento em que das mulheres são assaltadas em bairro nobre de Salvador",
+    "resumo": "Uma câmera de segurança filmou o momento em que duas mulheres foram assaltadas no Horto Florestal, bairro nobre de Salvador. De acordo com a Polícia Civil, o assalto ocorreu na quarta-feira (2) e um dos dois suspeitos foi preso na quinta (3) e confessou o crime. Esse não foi o primeiro assalto registrado durante a semana no bairro.na terç",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/mulheres-sao-assaltadas-em-bairro-nobre-de-salvador.ghtml",
+    "imagem": null,
+    "data": "2026-12-04T09:28:19.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Polícia faz operação contra lavagem de dinheiro ligada ao CV; dono de joalheria e mulher de ex-deputado são alvos",
+    "resumo": "Polícia faz operação contra lavagem de dinheiro ligada ao Comando Vermelho; dono de joalheria e mulher de ex-deputado são alvos A Polícia Civil do Rio deflagrou nesta sexta-feira (4) a Operação Véu de Ouro contra um grupo investigado por lavar dinheiro do tráfico de drogas do Comando Vermelho nos complexos do Alemão e da Penha, na Zona No",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/policia-faz-operacao-contra-lavagem-de-dinheiro-ligada-faccao-criminosa.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/jHVzPqe4RnljZ39I-iusoPOPk88=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/D/AJ7GhATQCH0s5kWzUfRg/cv.jpg",
+    "data": "2026-12-04T09:25:25.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Operações miram esquema de lavagem de dinheiro ligado ao Comando Vermelho em SP; Justiça determina bloqueio de até R$ 2,2 bilhões",
+    "resumo": "Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), do Ministério Público de São Paulo. Divulgação/MP-SP Uma força-tarefa formada pelas polícias Civil e Militar e pelo Ministério Público de São Paulo (MP-SP) deflagrou, na manhã desta sexta-feira (4), duas operações contra esquemas de lavagem de dinheiro ligados ao tráfico de",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/04/operacoes-miram-esquema-de-lavagem-de-dinheiro-ligado-ao-comando-vermelho-em-sp-justica-determina-bloqueio-de-ate-r-22-bilhoes.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/zUF6Ylb6_idXyC5KnkHxocWlzug=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/Q/roIeVJR6aa8mMIgdE3LA/gaeco-sp.jpeg",
+    "data": "2026-12-04T09:24:58.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Philippine VP Sara Duterte testifies at impeachment trial",
+    "resumo": "Protesters gathered outside the Senate demanding Philippine Vice President&#039;s conviction.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T09:23:45.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Five dead in serious incident at Russian nuclear centre, officials say",
+    "resumo": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b542/live/07a81670-efc8-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-04T09:21:24.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Man rescued from railway tracks seconds before train passes in Vietnam",
+    "resumo": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T09:09:47.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+    "resumo": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T09:09:16.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "How Major League Baseball players think the game can be improved without a salary cap",
+    "resumo": "Pitcher Jameson Taillon was playing during the last Major League Baseball lockout in 2021. He and his fellow players see ways of improving the game they love without turning to a salary cap — and they aren't swayed by owner arguments that payroll limits and minimums will bring competitive balance.",
+    "link": "https://www.cbc.ca/sports/baseball/mlb/baseball-players-mlb-lockout-9.7445809?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/d57978ff-9602-46c3-9649-860bba962d99,1796256008647/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C5648%2C3177%29%3B",
+    "data": "2026-12-04T09:08:52.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Arqueólogos descobrem tumbas reais maias intactas na Guatemala",
+    "resumo": "Rara descoberta oferece um vislumbre sobre a vida dos governantes de uma cidade sobre a qual os arqueólogos sabiam pouco até agora.",
+    "link": "https://www.dw.com/pt-br/arqueólogos-descobrem-tumbas-reais-maias-intactas-na-guatemala/a-80138795?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-04T09:08:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "AI detection tools like Pangram are blowing up the publishing world. Can they be trusted?",
+    "resumo": "There's been a spate of recent scandals involving writers accused of using generative AI, including CBC literary prize winners, after their works were run through an AI-detection tool such as Pangram. But there are also concerns that these tools aren't perfect and may produce false positives.",
+    "link": "https://www.cbc.ca/news/canada/ai-scandals-pangram-publishing-9.7441826?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/835974c4-94bc-4aa7-bd38-a2e4575046c6,1796239949208/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C417%2C4000%2C2250%29%3B",
+    "data": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Catherine O'Hara auction highlights fab fashion, quirky props from Schitt's Creek, Home Alone and Beetlejuice",
+    "resumo": "An upcoming auction will dive into Catherine O'Hara's five-decade long career, showcasing a trove of fabulous fashions, original artwork, props, scripts and personal ephemera from the personal collection of the Canadian comedy icon, who died in January .",
+    "link": "https://www.cbc.ca/news/entertainment/catherine-ohara-auction-9.7445521?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/fdacfcd4-3743-4b5c-9960-5410fae50254,1796332920634/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C129%2C3600%2C2025%29%3B",
+    "data": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "CBSA needs to change how it treats harassment, discrimination: workplace review",
+    "resumo": "The Canada Border Services Agency is plagued by serious mistrust issues where employees have little faith management will address harassment, bullying or discrimination within its ranks, according to the results of a yearlong workplace culture investigation.",
+    "link": "https://www.cbc.ca/news/politics/cbsa-border-agency-workplace-complaints-report-9.7446898?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/aca73051-0925-485d-9648-0738080501af,1796327825531/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C344%2C6500%2C3656%29%3B",
+    "data": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Norway invests more in mental health than Canada. Here's what that looks like",
+    "resumo": "Norway is often considered one of the top countries in the world when it comes to its investment in mental health services. Some Canadians say Canada can learn from Norway's approach to mental health and invest more money and in training mental health workers.",
+    "link": "https://www.cbc.ca/radio/whitecoat/norway-mental-health-care-9.7442365?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/2dc4ef6d-6cee-467e-b2f5-3161f5c2a1f2,1795788358815/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
+    "data": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+    "resumo": "Emergency services say radiation levels are within normal range after incident.",
+    "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-04T08:54:56.000Z"
   },
   {
     "categoria": "Internacional",
@@ -45,33 +324,6 @@
     "data": "2026-12-04T08:20:17.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Testemunha diz que ligou 3 vezes para a PM ao ouvir mulher pedir socorro antes de ser morta no litoral de SP",
-    "resumo": "Vídeo mostra manicure que morreu asfixiada pedindo socorro durante discussão em SP Uma testemunha contou à Polícia Civil que ouviu os gritos de socorro de Beatriz Borges Monteiro de Castro e ligou três vezes para a Polícia Militar. Segundo o depoimento, ela foi informada de que a ocorrência havia sido registrada como perturbação do sosseg",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/testemunha-diz-que-ligou-3-vezes-para-a-pm-ao-ouvir-mulher-pedir-socorro-antes-de-ser-morta-no-litoral-de-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/OCqfhpZ4NZArRRTfYmLU3s4HzV0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/r/bDiyAVTRSkxhExUYZsdg/vitima-4-.jpg",
-    "data": "2026-12-04T08:13:16.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Torcedores de Santos e Botafogo estavam armados com barras de ferro em briga que terminou com morte",
-    "resumo": "Briga entre torcedores do Santos e Botafogo termina com morte na Rodovia dos Imigrantes A Polícia Civil informou que integrantes das torcidas do Santos e do Botafogo estavam armados com barras de ferro durante o confronto na Rodovia dos Imigrantes que terminou com a morte de um jovem de 23 anos. A corporação investiga como os objetos fora",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/torcedores-de-santos-e-botafogo-estavam-armados-com-barras-de-ferro-em-briga-que-terminou-com-morte.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/s3HLLb47VRHR10dog_OGrjm1yaM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/w/lMhwu8QQ6JU7hqKk2jzg/design-sem-nome-73-.png",
-    "data": "2026-12-04T08:12:14.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Homem flagrado agredindo mulher em apartamento será investigado mesmo sem denúncia da vítima; entenda",
-    "resumo": "Homem é flagrado agredindo mulher dentro de apartamento O homem de 28 anos que foi flagrado agredindo uma mulher com socos e uma rasteira em um apartamento em Praia Grande, no litoral de São Paulo, foi identificado pela Polícia Civil. Ao g1, o delegado assistente da Delegacia de Defesa da Mulher (DDM) da cidade, Bruno Siqueira Campos Pint",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/04/homem-flagrado-agredindo-mulher-em-apartamento-sera-investigado-mesmo-sem-denuncia-da-vitima-entenda.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/YoYyMeQKH4C2JssVwL9cZtnNnf4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/X/sAYyBSRLONmUcqjTmVvQ/agresao-pg.jpg",
-    "data": "2026-12-04T08:11:41.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Marseille fan charged after violence at Europa League match against Levski",
@@ -79,87 +331,6 @@
     "link": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-04T08:01:18.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Quem é e como trabalha pesquisador que 'caça' imagens sacras furtadas em MG",
-    "resumo": "Quem é e como trabalha homem que 'caça' imagens sacras furtadas em MG A devolução da imagem de São Vicente Ferrer à Igreja Matriz de Nossa Senhora da Conceição, em Conceição da Barra de Minas, nesta quarta-feira (2), foi resultado de uma investigação iniciada há mais de uma década pelo pesquisador Matheus Teixeira. A peça do século XVIII,",
-    "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/quem-e-e-como-trabalha-pesquisador-que-caca-imagens-sacras-furtadas-em-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Fjn37hbcpRsbplgqyVgjJCFaJvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/I/oKt4HBTvSwjn6Q8KKBvQ/capturar.jpg",
-    "data": "2026-12-04T08:00:07.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Polícia Militar da Bahia define novas regras para concursos e estabelece seis provas no TAF",
-    "resumo": "PM-BA define novas regras para concursos e estabelece seis provas para candidatos no TAF Magnific A Polícia Militar da Bahia (PM-BA) definiu novas regras para os concursos públicos de ingresso na corporação. Entre as mudanças está a ampliação de três para seis provas no Teste de Aptidão Física (TAF), com a inclusão de abdominal, natação e",
-    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/policia-militar-da-bahia-define-novas-regras-para-concursos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/quwGms9sWtmZeeBt_1cb4j7BZfo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/B/wBhBBLQSKQmcPSFxfKQg/young-fitness-woman-runner-1-.jpg",
-    "data": "2026-12-04T08:00:02.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Estudantes criam robôs para evitar contaminação da água e monitorar riscos de deslizamentos no RJ",
-    "resumo": "Estudantes criam robôs para evitar contaminação da água e monitorar riscos de deslizamentos no RJ Estudantes desenvolveram soluções tecnológicas para prevenir desastres ambientais e proteger ecossistemas no Rio de Janeiro. Os projetos são apresentados no Torneio Regional Sesi de Robótica, que acontece até esta sexta-feira (4), no ExpoRio,",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/estudantes-criam-robos-no-rj.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/FLkcjP3hlJ5aF3iScwaKRv1Ig4w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/U/mFV9JtRbqMoLYdGijVnQ/rj2-limpo-20261203-1830-frame-115685.jpeg",
-    "data": "2026-12-04T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Peixe arranca parte do dedo do pé de homem que nadava em lagoa no interior de MG",
-    "resumo": "Peixe arranca parte do dedo do pé de homem na Praia Municipal de Lagoa da Prata Arquivo Pessoal Um homem de 36 anos perdeu parte de um dos dedos do pé esquerdo após ser atacado por um peixe na Praia Municipal de Lagoa da Prata, no Centro-Oeste de Minas. Ele estava em um passeio com amigos quando foi mordido, no último domingo (29). A espé",
-    "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/04/peixe-arranca-parte-do-dedo-do-pe-de-homem-que-nadava-em-lagoa-no-interior-de-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/-7NIBhOSjt-QstQPPwEkpQe84J4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/Y/vcWXxfT2ifocVCKEHQgQ/peixe-arranca-parte-do-dedo-do-pe-de-homem-na-praia-municipal-de-lagoa-da-prata.jpg",
-    "data": "2026-12-04T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
-    "resumo": "PCC expande presença pela África e Europa e é mapeado em 36 países O Primeiro Comando da Capital (PCC) ampliou sua presença internacional e agora tem integrantes identificados em 36 países, oito a mais do que no levantamento anterior, divulgado há pouco mais de um ano. O novo mapeamento do Ministério Público de São Paulo obtido com exclus",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/04/pcc-avanca-no-exterior-monta-operacao-na-africa-pela-1a-vez-e-esta-presente-em-36-paises.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/gFHkCXGwitw3ZyuheSgnSsN25H8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/A/V4xtKOQNOBlactyQCHsQ/pcc-em-36-paises.jpg",
-    "data": "2026-12-04T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Fumaça das queimadas provoca mais de 300 casos de intoxicação, suspende aulas e cancela Caminhada de Fé com Maria em Santarém",
-    "resumo": "Fumaça das queimadas provoca mais de 300 casos de intoxicação, suspende aulas e cancela Caminhada de Fé com Maria Divulgação: Redes sociais A fumaça provocada pelas queimadas continua afetando a rotina da população de Santarém, no oeste do Pará, e provocando uma série de medidas das autoridades. Nesta quinta-feira (3), o município ultrapa",
-    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/04/fumaca-das-queimadas-provoca-mais-de-300-casos-de-intoxicacao-suspende-aulas-e-cancela-caminhada-de-fe-com-maria-em-santarem.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/IDTr4g99ryFk1kmtAYgFpS8yYPQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/f/xdX3LqRlqkOgecxnAPgA/queimadas-em-santarem-saubal.jpg",
-    "data": "2026-12-04T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
-    "resumo": "Réplica em 3D do Titanic revela detalhes do naufrágio Mais de 114 anos após o naufrágio do Titanic, pesquisadores concluíram que a lista oficial de vítimas da tragédia precisa ser corrigida. Segundo investigação do historiador suíço Günter Bäbler e do jornalista alemão Jens Ostrowski, o operador de caldeira George Marett, considerado por ",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/04/como-misterio-envolvendo-marinheiro-pode-mudar-o-numero-oficial-de-vitimas-do-titanic.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/KjsZ21aOC0Skq6c3eQ9eFQMC6kY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/U/Z/idxCD2QyOQxFJPIDAC1Q/rms-titanic-3.jpg",
-    "data": "2026-12-04T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Nando Reis, Moacyr Franco, Eduardo Moscovis e Chris MC: veja o que curtir em Juiz de Fora e região no fim de semana",
-    "resumo": "O g1 lista algumas das atrações nas cidades da Zona da Mata e no Campo das Vertentes entre 04 e 06 de dezembro g1 O fim de semana chegou, e o g1 reuniu algumas opções de lazer para você curtir em Juiz de Fora e região entre esta sexta-feira (4) e domingo (6). Fique por dentro de shows, exposições, espetáculos de teatro, festivais e muito ",
-    "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/04/nando-reis-moacyr-franco-eduardo-moscovis-e-chris-mc-veja-o-que-curtir-em-juiz-de-fora-e-regiao-no-fim-de-semana.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/S76F8sFvPpDbKKAn54BjH5aPYhU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/f/SN1PB6SFix6o3pp7MHgA/voce-viu.png",
-    "data": "2026-12-04T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Baleado no olho, motorista de aplicativo relata medo de morrer durante sequestro no AC; VÍDEO",
-    "resumo": "Motorista de aplicativo fala sobre recuperação após ser baleado em confronto no Acre “Eu pensei que ia morrer ali mesmo''. É assim que o motorista de aplicativo e garçom Max Douglas Napiano de Araújo, de 48 anos, relembra o momento em que ficou preso no porta-malas do próprio carro, após ser sequestrado por três criminosos em Rio Branco n",
-    "link": "https://g1.globo.com/ac/acre/noticia/2026/12/04/baleado-no-olho-motorista-de-aplicativo-relata-medo-de-morrer-durante-sequestro-no-ac-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/nTcZZz_dDmEETLjpjCW8_Oyn8dY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/v/OGUxuLS2CFTkXAZFspKA/midia-de-distribuicao-g1-57-.png",
-    "data": "2026-12-04T08:00:01.000Z"
   },
   {
     "categoria": "Internacional",
@@ -216,24 +387,6 @@
     "data": "2026-12-04T07:12:22.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Israeli settlers want to rid the Holy Land of Christians",
-    "resumo": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
-    "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T06:48:59.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "The Gambia’s Barrow seeks re-election on a broken promise",
-    "resumo": "The president is seeking a third term under the constitution he repeatedly pledged to replace.",
-    "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T06:47:39.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Edmundo González, Venezuela&apos;s election winner, returns from exile in Spain",
@@ -252,33 +405,6 @@
     "data": "2026-12-04T06:26:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "In Gaza, quail farming becomes a lifeline for families trying to survive",
-    "resumo": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living as Israeli bombing continues.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T06:14:51.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-    "resumo": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T05:24:06.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-    "resumo": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T05:22:45.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "ICE Arrests Canadian Man Who Rafted Down L.A. River During Storm",
@@ -286,24 +412,6 @@
     "link": "https://www.nytimes.com/2026/12/04/us/la-river-rafter-storm-ice.html",
     "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-rafter-hp-kpmb/05xp-rafter-hp-kpmb-mediumSquareAt3X.jpg",
     "data": "2026-12-04T05:15:03.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-    "resumo": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T05:12:21.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-    "resumo": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11fe/live/1b067cc0-ef78-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-12-04T05:10:30.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -317,8 +425,8 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-    "resumo": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+    "titulo": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+    "resumo": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
     "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
     "data": "2026-12-04T04:38:48.000Z"
@@ -367,15 +475,6 @@
     "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
     "imagem": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-trump-golf-glzf/03dc-trump-golf-glzf-mediumSquareAt3X.jpg",
     "data": "2026-12-04T03:30:39.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "She won MasterChef Canada. Haida Nation threw a party | The Moment",
-    "resumo": "Haida Nation member and Canada's first MasterChef winner Geraldine Russ, along with fellow community member Christopher Collison, tells The National what the big win means for their community.",
-    "link": "https://www.cbc.ca/player/play/9.7447655?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/d7f724cf-3d34-414d-a1f1-bd32529a9e0c,1796351823669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-04T03:03:51.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -450,15 +549,6 @@
     "data": "2026-12-04T00:42:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Court hears audio of murder suspect recorded in an undercover jail sting",
-    "resumo": "Jackson Doyle is charged with the first-degree murder of his father Henry Doyle, who died on a forest service road near Egmont, B.C., in 2023.",
-    "link": "https://www.cbc.ca/news/canada/british-columbia/son-charged-with-murder-of-father-sunshine-coast-9.7446434?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1.6979401,1796340262340/full/max/0/default.jpg?im=Crop%2Crect%3D%2869%2C992%2C2448%2C1377%29%3B",
-    "data": "2026-12-04T00:35:29.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias",
@@ -488,7 +578,7 @@
   {
     "categoria": "Economia",
     "fonte": "BBC Business",
-    "titulo": "'Don't make it too personal': What's the secret to a good Secret Santa present?",
+    "titulo": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
     "resumo": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
     "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
@@ -576,15 +666,6 @@
     "data": "2026-12-03T23:21:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Behold the 1st footage of an anglerfish sucking prey into its pointy-toothed maw",
-    "resumo": "An anglerfish hoovering up its prey like a vacuum cleaner with teeth isn't exactly a pretty sight, but Solvin Zankl was thrilled to have a front-row seat to the grisly show.",
-    "link": "https://www.cbc.ca/radio/asithappens/anglerfish-feeding-footage-9.7447059?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/97812f4b-d1aa-4c28-b8c3-ec69ad2786f2,1796330936794/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C1200%2C675%29%3B",
-    "data": "2026-12-03T23:16:48.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "Silicon Valley, is this your king?",
@@ -610,15 +691,6 @@
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-dispara-177-e-fecha-r-568-em-dia-de-tensao-fiscal",
     "imagem": null,
     "data": "2026-12-03T22:56:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Carney says he sees a potential 'landing zone' for a trade deal with Trump",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/politics/trump-carney-tariff-landing-zone-9.7447297?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/4267d841-ca9d-4715-8fea-a58f92ab20a2,1796335005985/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-03T22:55:33.000Z"
   },
   {
     "categoria": "Economia",
@@ -664,15 +736,6 @@
     "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
     "data": "2026-12-03T22:21:29.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "DoorDash says customers' personal data was accessed in AI-assisted cybersecurity breach",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/da9d67ec-c3fd-4472-9e98-7f2f228cfd71,1796333872491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C156%2C3000%2C1687%29%3B",
-    "data": "2026-12-03T22:08:41.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -745,15 +808,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-12-03T20:22:46.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Montreal police officers competed to cut suspects' locs, kept hair in lockers: affidavit",
-    "resumo": "Officers within the Montréal-Nord police station competed to rip locs — sometimes called dreadlocks — from Black suspects during arrests and kept the hair in their lockers as trophies, according to a newly obtained search warrant affidavit.",
-    "link": "https://www.cbc.ca/news/canada/montreal/montreal-police-spvm-station-39-hair-lockers-9.7446866?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/c1609f7b-9b10-439b-9855-0ab869dbe690,1759953381524/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1179%2C663%29%3B",
-    "data": "2026-12-03T20:17:49.000Z"
   },
   {
     "categoria": "Internacional",
@@ -855,15 +909,6 @@
     "data": "2026-12-03T17:48:17.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Is Russia deliberately targeting foreign embassies in Ukraine?",
-    "resumo": "German Defence Minister Boris Pistorius condemned Russian President Vladimir Putin over a deadly drone strike on Thursday that hit just metres from the German embassy in Kyiv, saying what happened \"is dangerous, it is provocative, it is completely unacceptable.\"",
-    "link": "https://www.cbc.ca/news/world/russia-ukraine-embassies-9.7446468?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/4daafa67-3be1-4f7c-89a0-79c29d9e1784,1796318775056/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C2000%2C1125%29%3B",
-    "data": "2026-12-03T17:41:06.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
@@ -900,15 +945,6 @@
     "data": "2026-12-03T16:34:02.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
-    "resumo": "Kennedy was the critically revered author of two dozen plays, including <em>Funnyhouse of a Negro. </em>She wrote with a lyrical quality that dove deep into the subconscious underpinnings of race and gender.",
-    "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
-    "imagem": "https://media.npr.org/assets/img/2023/08/04/gettyimages-1288888202_custom-9def9640add1954b3f483a0cc3e8867f01119b2a.jpg",
-    "data": "2026-12-03T16:20:55.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Por que as estátuas da Antiguidade têm pênis tão pequenos",
@@ -925,15 +961,6 @@
     "link": "https://www.dw.com/pt-br/versões-conflitantes-da-nvidia-ampliam-pressão-do-congresso-dos-eua/a-80133069?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-03T15:47:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "There&apos;s a better way to FaceTime with your grandkids",
-    "resumo": "Video chatting with little kids can be chaotic for everyone involved. Here&apos;s how to make it a more pleasant and meaningful experience.",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2100x1500+0+0/resize/2100x1500!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2F50%2Fa5e26a194998bd10ffdddd2155c7%2Ffacetime-dreadful-final.jpg",
-    "data": "2026-12-03T15:28:16.000Z"
   },
   {
     "categoria": "Ciência",
@@ -963,15 +990,6 @@
     "data": "2026-12-03T14:29:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "India&apos;s parliament expansion draws scrutiny over gerrymandering, Modi gains",
-    "resumo": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi&apos;s strongholds, despite government assurances of fairness.",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7688x5125+0+0/resize/7688x5125!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F83%2F3f4f13ff4bc0bc0e75c4c41eb23f%2Fap26337441754642.jpg",
-    "data": "2026-12-03T14:26:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Ataque perto de embaixada em Kiev acirra atrito entre Berlim e Moscou",
@@ -979,33 +997,6 @@
     "link": "https://www.dw.com/pt-br/ataque-perto-de-embaixada-em-kiev-acirra-atrito-entre-berlim-e-moscou/a-80129532?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-03T14:05:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Race to form new Israeli governing coalition hit by ultimatum",
-    "resumo": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-    "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
-    "data": "2026-12-03T13:51:18.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "SCOTUS skeptical in gun case. And, Nolan Wells&apos; parents discuss fight for answers",
-    "resumo": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells&apos; parents sit down for an interview with NPR.",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-    "imagem": null,
-    "data": "2026-12-03T12:24:02.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Como famílias chinesas dominam negócios no Sudeste Asiático",
-    "resumo": "Muitas das famílias empresariais mais ricas do Sudeste Asiático têm ascendência chinesa, o que levanta questões sobre a influência de Pequim em suas redes comerciais de longa data na região.",
-    "link": "https://www.dw.com/pt-br/como-famílias-chinesas-dominam-negócios-no-sudeste-asiático/a-80126528?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-03T12:07:00.000Z"
   },
   {
     "categoria": "Ciência",
@@ -1159,5 +1150,14 @@
     "link": "https://www.cbc.ca/news/politics/final-vote-major-projects-bill-house-9.7446931?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/93f067a9-49a4-4455-aad6-2ba134179b34,1796333373219/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-11-22T20:53:49.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Hundreds of reservists could lose jobs as Canada ramps up defence spending: sources",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/politics/army-reserves-defence-budget-cuts-9.7447317?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/8e03156a-5bac-4392-a139-87eaf3aff555,1796346055855/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C489%2C6000%2C3375%29%3B",
+    "data": "2021-03-09T23:21:34.000Z"
   }
 ]
