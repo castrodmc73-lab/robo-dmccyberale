@@ -1,5 +1,149 @@
 [
   {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "Meet the face behind a viral AI chatbot",
+    "resumo": "An AI chatbot modelled on a real person has gone viral - with some clips of its interactions being viewed more than 70 million times.",
+    "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41c1/live/5e5bbc70-f07b-11f1-a094-5fdc692f3e33.png",
+    "data": "2026-12-05T07:48:33.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Tatuador desce 68 km de rio boiando até o mar para chamar atenção para causa animal no ES; VÍDEO",
+    "resumo": "Tatuador desce rio do ES boiando até chegar no mar e viraliza Um tatuador viralizou nas redes sociais ao se desafiar a descer boiando, com apenas um colete, um trecho de mais de 60 km do Rio Itapemirim, no Espírito Santo, entre as cidades de Cachoeiro e Marataízes, já no litoral capixaba. Edivaldo Ferreira publicou um vídeo sobre o início",
+    "link": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/05/tatuador-desce-68-km-de-rio-boiando-ate-o-mar-para-chamar-atencao-para-causa-animal-no-es-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/6NAqMk1DMsOAYwK48YWuJSzgR-c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/t/biWod9R7AMG0z8NMDqXA/thumb-fotos-12-.jpg",
+    "data": "2026-12-05T07:00:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Deus é bom o tempo todo', diz motorista filmado ao se ajoelhar no asfalto e rezar após escapar ileso de acidente em SP",
+    "resumo": "Motorista se ajoelha no asfalto, reza e comemora após escapar ileso de batida em rodovia O sentimento é de gratidão para o auxiliar administrativo Sérgio José da Silva Filho, que escapou ileso de um acidente envolvendo a caminhonete que dirigia e dois caminhões na tarde desta sexta-feira (4), na Rodovia Cândido Portinari (SP-334), em Jard",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/05/deus-e-bom-o-tempo-todo-diz-motorista-filmado-ao-se-ajoelhar-no-asfalto-e-rezar-apos-escapar-ileso-de-acidente-em-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/VU8kj28R0kLMTfrzbiNl3fmlx7E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/O/B5decBQ0Otg2ZM8x8xPQ/motorista-ajoelhado-acidente.jpg",
+    "data": "2026-12-05T07:00:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Uma linha vermelha está sendo cruzada': como a imprensa argentina repercutiu o atrito entre Lula e Milei no Mercosul",
+    "resumo": "Presidente da Argentina, Javier Milei (à esquerda), o presidente do Uruguai, Yamandú Orsi (no centro), e o presidente do Brasil, Luiz Inácio Lula da Silva (à direita) REUTERS/Martin Varela Umpierrez Na última sexta-feira (4), o presidente da Argentina, Javier Milei, o Luiz Inácio Lula da Silva (PT) tiveram seu primeiro encontro cara a car",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/05/uma-linha-vermelha-esta-sendo-cruzada-como-a-imprensa-argentina-repercutiu-o-atrito-entre-lula-e-milei-no-mercosul.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/uqXRFxHYD1HsH0gkKVMu2K1aM94=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/Z/j9sNmRSWeeJ5I58haG0A/meow-meow-meow-meow-97-.png",
+    "data": "2026-12-05T07:00:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Funcionária demitida por histórico criminal do marido será indenizada em R$ 20 mil em MG",
+    "resumo": "Fachada do Tribunal Regional do Trabalho da 3ª Região, em Belo Horizonte TRT-MG/Divulgação Uma rede de supermercados foi condenada a pagar R$ 20 mil de indenização por danos morais a uma funcionária demitida por causa do histórico criminal do marido dela. A mulher trabalhava em uma unidade do Supermercado Rena, em Carmópolis de Minas. O T",
+    "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/05/funcionaria-demitida-por-historico-criminal-do-marido-sera-indenizada-em-r-20-mil-em-mg.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/w96SFJaKTumeXOIBVQh-y5Hs-E8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/d/ioSwihSaOPSY9OjKmAgg/trt-mg.jpg",
+    "data": "2026-12-05T07:00:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "El Niño bate recordes e eleva temperatura global a nível sem precedentes: saiba o que esperar para os próximos meses no Brasil",
+    "resumo": "A Indonésia enfrentou uma temporada de incêndios severa, em parte devido ao El Niño. Getty Images/BBC O El Niño deste ano já é o mais intenso desde o início dos registros, informou a agência de meteorologia e clima da ONU. Nas últimas semanas, as temperaturas do mar em partes do Pacífico tropical, um indicador crucial do El Niño, atingira",
+    "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/05/el-nino-bate-recordes-e-eleva-temperatura-global-a-nivel-sem-precedentes-saiba-o-que-esperar-para-os-proximos-meses-no-brasil.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/2aBZ1hWr30wHSQwD-yHVC9zab4s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/U/OQ5QkkQduR0vnSnk0dcA/imagem-cortada-65-.jpg",
+    "data": "2026-12-05T07:00:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Maquiagem feita com algas e bactérias marinhas busca reduzir o uso de derivados do petróleo",
+    "resumo": "Você usaria maquiagem feita de algas e bactérias? Cientistas brasileiras desenvolvem maquiagem com pigmentos de algas e bactérias marinhas. A proposta é reduzir o uso de derivados do petróleo. \"O que nós fizemos foi extrair essas cores das algas e colocar essas cores nas nossas maquiagens. Por exemplo, o vermelho e o rosa que a gente usa ",
+    "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/05/maquiagem-feita-com-algas-e-bacterias-marinhas-busca-reduzir-o-uso-de-derivados-do-petroleo.ghtml",
+    "imagem": null,
+    "data": "2026-12-05T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Me devolveram a vida': influenciadora arrastada por 100 metros em carro comemora prisão de ex que estava foragido",
+    "resumo": "Influenciadora Bárbara Souza, arrastada por 100 metros em carro, comemora prisão de ex que estava foragido Reprodução/Instagram | Polícia Civil de Alagoas A influenciadora digital Bárbara Souza, de 24 anos, comemorou a prisão do ex-companheiro, preso nesta quinta-feira (3) em Campinas (SP). O homem, de 32 anos, estava foragido da Justiça ",
+    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/05/me-devolveram-a-vida-influenciadora-arrastada-por-100-metros-em-carro-comemora-prisao-de-ex-que-estava-foragido.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/bu_sSDmHB4xluX7EhvnE7tU4KFs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/t/NGZfyBSJmKV7ZusJdJEA/preso-arrasta-influenciadora-2-.png",
+    "data": "2026-12-05T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Pacientes de projeto do Ministério da Saúde que testa semaglutida no SUS perdem, em média, 4 kg em um mês",
+    "resumo": "Guilherme Henrique Panichi, motorista de aplicativo de 39 anos, foi o primeiro paciente a receber caneta emagrecedora pelo SUS Rafael Nascimento/MS Os pacientes do projeto-piloto que avalia o uso de canetas emagrecedoras no SUS (Sistema Único de Saúde) perderam, em média, 4 kg no primeiro mês de tratamento com semaglutida, segundo dados p",
+    "link": "https://g1.globo.com/saude/noticia/2026/12/05/pacientes-de-projeto-do-ministerio-da-saude-que-testa-semaglutida-no-sus-perdem-em-media-4-kg-em-um-mes.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/AkQs46Yk0dlrfn50pQkjug1dzsU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/0/YuRmZAS864F6nf8AaPRg/55358626621-fe1c4b3e62-k.jpg",
+    "data": "2026-12-05T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Casal que foi morar junto 15 dias após se conhecer em festa comemora 35 anos de casados",
+    "resumo": "Baianos se conhecem em festa, vão morar juntos e casamento já dura 35 anos E quem um dia irá dizer que não existe razão nas coisas feitas pelo coração? Em 1992, dois soteropolitanos se conheceram em um show do Chiclete com Banana e se apaixonaram. Quinze dias depois, decidiram ir contra todas as normas sociais e morar juntos. Essa históri",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/05/casal-que-foi-morar-junto-15-dias-apos-se-conhecer-em-festa-comemora-35-anos-de-casados.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/I3UEQGDBA70qis129jIgIweUfw4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/N/jfLuGoQKqYis1sHlOtMw/foto-1-golpista-5-.png",
+    "data": "2026-12-05T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Área no AP onde suspeito foi flagrado ateando fogo teve o equivalente a 420 campos de futebol destruídos pelas chamas",
+    "resumo": "Motorista flagra homem ateando fogo em área de mata às margens de rodovia no Amapá Um incêndio às margens da rodovia AP-70 destruiu aproximadamente 300 hectares de vegetação no Amapá, área equivalente a cerca de 420 campos de futebol oficiais. As chamas começaram por volta das 11h de quarta-feira (2), a cerca de 75 quilômetros de Macapá, ",
+    "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/05/area-no-ap-onde-suspeito-foi-flagrado-ateando-fogo-teve-o-equivalente-a-420-campos-de-futebol-destruidos-pelas-chamas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/SDWI1MZ_1KY2PpXs1_g72RuFazs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/h/8FeAh5QnmABzF1Uyp4Hg/aleixo-g1-24-.jpg",
+    "data": "2026-12-05T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Bombons' nos galhos? Conheça a técnica milenar usada para clonar pés de lichia; VÍDEO",
+    "resumo": "Que bombom é esse no galho do pé de lichia? Já viu bolinhas em formato de bombom penduradas nos galhos de um pé de lichia? São feitas de musgo úmido embrulhado em plástico e fazem nascer raízes ainda na árvore, em cerca de dois meses. Mais de 90% desses galhos viram mudas. A técnica se chama alporquia e é usada há milhares de anos. Em vez",
+    "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/05/bombons-nos-galhos-conheca-a-tecnica-milenar-usada-para-clonar-pes-de-lichia-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Tft_ruioYzPTsM_PMdfxyyWUqgs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/1/JY4Z6BSBerNCcW00iUAw/bombom-1200x800.jpg",
+    "data": "2026-12-05T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Quer investir como Warren Buffett? 4 livros e 1 leitura de graça explicam o método dele",
+    "resumo": "Warren Buffett começou a investir com 11 anos — e, ao se aposentar, tinha fortuna de mais de US$ 140 bilhões REUTERS Warren Buffett, o investidor mais famoso do mundo, morreu na terça-feira (1º), aos 96 anos. Ele deixou um raro registro do próprio raciocínio: por décadas, explicou por escrito, em linguagem simples, como escolhia empresas,",
+    "link": "https://g1.globo.com/guia/guia-de-compras/lazer/livros/quer-investir-como-warren-buffett-4-livros-e-1-leitura-de-graca-explicam-o-metodo-dele.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/txajxCSdnGBAkOcu0F1hkpKft_8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/b/MdeKpkTGilq41w3MjniQ/2026-12-01t231737z-1040801894-rc2bzoazg2qs-rtrmadp-3-people-warren-buffett.jpg",
+    "data": "2026-12-05T07:00:01.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Trump names UN envoy Mike Waltz as White House press secretary",
+    "resumo": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T06:59:57.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+    "resumo": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T06:59:50.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "resumo": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-05T06:57:02.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "The peril of affordability politics",
@@ -27,6 +171,15 @@
     "data": "2026-12-05T06:05:49.000Z"
   },
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Highway tunnel fire in China kills 26, state media reports",
+    "resumo": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
+    "data": "2026-12-05T06:05:38.000Z"
+  },
+  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
@@ -34,96 +187,6 @@
     "link": "https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/f3e0de07-1eab-4e53-99de-154c13d2e3ee,1796423364759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C1000%2C562%29%3B",
     "data": "2026-12-05T06:02:12.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Anthropic investor calls for global AI regulations or risk extinction",
-    "resumo": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-12-05T06:01:17.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
-    "resumo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, r",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Ihw-5YPkyk2QKXYT2VUfeyn6MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/M/U/cEsza0THiAMUNkUzeP0w/telemarkiting.jpg",
-    "data": "2026-12-05T06:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Astronauta da Nasa vai correr maratona de 42 km a bordo da Estação Espacial Internacional",
-    "resumo": "Nesta foto divulgada pela NASA em 19 de novembro de 2026, o astronauta da NASA Anil Menon trabalha a bordo da Estação Espacial Internacional NASA via AP Enquanto milhares de corredores percorrem as ruas de Memphis, nos Estados Unidos, neste sábado (5), um dos participantes da Maratona St. Jude estará a centenas de quilômetros de altitude:",
-    "link": "https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Ud2NVCPaVID0tSuLa_YzP2UClgI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/f/sE6KAwSW62tOctIprqtw/ap26338563453019.jpg",
-    "data": "2026-12-05T06:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Com 'Dog Qualificado' e 'Xis Estelionato', lanchonete no RS lança cardápio inspirado no código penal",
-    "resumo": "'Xis Estelionato' e 'Dog Qualificado': trailer chama atenção com cardápio inspirado no código penal Hediondo Lanches/Divulgação Um trailer de lanches em Santa Maria, Região Central do Rio Grande do Sul, encontrou uma forma diferente de nomear os itens do cardápio. No Hediondo, os lanches dão lugar a pratos batizados com nomes de crimes e ",
-    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/lanchonete-rs-cardapio-codigo-penal.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/q9SssgqDqKu-yMncJ7aI1RulTJk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/e/uBKNqPQlOftH6A4C2oqw/g1-2026-12-02t180806.638.jpg",
-    "data": "2026-12-05T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Cerca de 20 crianças de comunidade isolada no Sertão do Ceará descem trilha íngreme por 40 minutos para ir à escola todos os dias",
-    "resumo": "Crianças de comunidade isolada no do Ceará descem trilha por 40 minutos para ir à escola O primeiro transporte escolar passa para levar crianças da comunidade Cafundó, no interior do Ceará, às 5h40 da manhã. Mas os estudantes precisam acordar bem mais cedo para estar no ponto do ônibus, na estrada, neste horário. Isso porque, de casa até ",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/cerca-de-20-criancas-de-comunidade-isolada-no-sertao-do-ceara-descem-trilha-ingreme-por-40-minutos-para-ir-a-escola-todos-os-dias.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/j37vBWd0nZ9dAtbmqSBnvaxpnSk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/f/XOpB03SReHgHAyCsLIBw/cafundo-criancas-descida.jpg",
-    "data": "2026-12-05T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Adolescente ajuda a criar máquina que descasca mariscos para aliviar dores da mãe marisqueira; VÍDEO",
-    "resumo": "Adolescente ajuda a criar máquina que descasca mariscos para reduzir dores da mãe Um adolescente de 14 anos recorreu à tecnologia para diminuir o sacrifício da mãe, uma marisqueira de 46 anos que convive com dores no corpo por causa da repetição diária do movimento de descascar mariscos em Goiana, na Zona da Mata Norte de Pernambuco. Robe",
-    "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/05/adolescente-ajuda-a-criar-maquina-que-descasca-mariscos-para-aliviar-dores-da-mae-marisqueira-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/YPpXAqD_WXvWtBK88Q96AFg4QpE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/u/z72YV3QFuM3SAmuf32Tw/maquina-baldes.jpeg",
-    "data": "2026-12-05T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo",
-    "resumo": "Global 8000, jato executivo mais rápido do mundo Divulgação/Bombardier A fabricante canadense de aviões Bombardier anunciou na última quinta-feira (3) que o seu jato Global 8000 atingiu dois recordes do Guinness: o de aeronave civil mais rápida em operação comercial e o de maior velocidade atingida por um modelo civil em um voo de testes.",
-    "link": "https://g1.globo.com/inovacao/noticia/2026/12/05/como-e-o-jato-executivo-que-entrou-para-o-guinness-como-o-mais-rapido-do-mundo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/GkdMYIfUSjVMUIyqaNt86sEcHTI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/4/boMjopRiC2CpopC7BqEg/bombardier-global-8000-2.jpg",
-    "data": "2026-12-05T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Após execução de Haylton Escafura, bicheiro réu pelo crime e filha de Piruinha assumiram pontos de jogo, aponta MPRJ",
-    "resumo": "O Ministério Público afirmou que o bicheiro Marcelo Mesqueu, conhecido como \"Cupim\", formou uma aliança com Monalliza Neves Escafura, filha do bicheiro Piruinha e uma das chefes da família no jogo do bicho do Rio de Janeiro, logo após o homicídio do contraventor Haylton Escafura em 2017. Segundo o MP, Monalliza, que é meia-irmã de Haylton",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/execucao-bicheiro-filha-piruinha-jogo-bicho.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/YX-6vRReWr8x6TyTplQZbMuQ-oU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/b/t/C3GyMyQ7ywpsnx7jwtKg/monalliza-neves-escafura.jpg",
-    "data": "2026-12-05T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
-    "resumo": "Sigla em inglês para inteligência artificial. Aly Song/Reuters Surgiram recentemente novos alertas de governos e grandes empresas de tecnologia sobre a segurança de computadores. Desta vez, o assunto é o complexo tema da criptografia. Há muito tempo, os especialistas neste campo vêm alertando que chegará um dia em que os computadores quân",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/e_p5D9-cHj_FhC5QCIFO2iO88K8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/E/KtPacER0m4SJWav5QKqA/2026-10-13t122313z-1-lynxmpem9c155-rtroptp-4-ai-china-safety.jpg",
-    "data": "2026-12-05T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe?",
-    "resumo": "Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe? Adobe Stock Uma pessoa que não apresenta melhora com a fluoxetina pode responder bem à sertralina ou ao escitalopram, embora os três medicamentos pertençam à mesma classe de antidepressivos e compartilhem o principal mecanismo de ação. As diferen",
-    "link": "https://g1.globo.com/saude/noticia/2026/12/05/sertralina-fluoxetina-e-escitalopram-o-que-diferencia-tres-antidepressivos-da-mesma-classe.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/jKPMT4iSr7z7Xf5Dln20S9lk4yI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/L/xlxnafSIOr0MxTmqwiyQ/adobestock-1226829228.jpeg",
-    "data": "2026-12-05T06:00:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -162,37 +225,10 @@
     "data": "2026-12-05T05:03:35.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Condomínio de luxo no Tatuapé usa terreno público da Prefeitura de SP como espaço pet sem autorização, diz processo",
-    "resumo": "Condomínio no Tatuapé, Zona Leste de SP Reprodução Um condomínio de luxo no Tatuapé, na Zona Leste de São Paulo, utiliza parte de um terreno público municipal como espaço para pets sem autorização da prefeitura. A irregularidade foi constatada por fiscais da Subprefeitura da Mooca durante uma vistoria realizada em outubro de 2026. Segundo",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/condominio-de-luxo-no-tatuape-usa-terreno-publico-da-prefeitura-de-sp-como-espaco-pet-sem-autorizacao-diz-processo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Mea6t5llA-5myLSblYGhzh8-Sa8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/2/15XgiGTBK0nsGTigbZ1Q/fotojet-152-.jpg",
-    "data": "2026-12-05T05:00:02.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Aos 21 anos, ela já tem empresa, casa própria e nunca trabalhou com carteira assinada",
-    "resumo": "Aos 21 anos, ela transformou o primeiro emprego no próprio negócio Aos 15 anos, enquanto muitos adolescentes buscavam o primeiro emprego, Maria Luiza Carvalho, a Malu, encontrou outro caminho: criou o próprio trabalho. Em plena pandemia, diante da escassez de vagas para jovens da sua idade, ela começou a atender clientes em casa, fazendo ",
-    "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/05/aos-21-anos-ela-ja-tem-empresa-casa-propria-e-nunca-trabalhou-com-carteira-assinada.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/HItFb4zF9fuPVvYG6ZT1lscQX6E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/L/6gWUChTYSFx9dXc0DcGQ/captura-de-tela-2026-11-30-102712.png",
-    "data": "2026-12-05T05:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Detran no DF abre vagas em curso grátis para motoristas com medo de dirigir; veja como participar",
-    "resumo": "Engarrafamento no Eixão Sul, em Brasília TV Globo/Reprodução O Departamento de Trânsito do Distrito Federal (Detran-DF) está com inscrições abertas para o curso gratuito de superação do medo de dirigir. A nova turma terá 20 vagas, preenchidas de acordo com a ordem de inscrição. 🚗 A iniciativa é direcionada a motoristas habilitados que de",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/detran-no-df-abre-vagas-em-curso-gratis-para-motoristas-com-medo-de-dirigir-veja-como-participar.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/qK-Z0om3iNumkn5BkkrnwFhYI78=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/j/sxjeigRe2rvFaphPH25A/transito-jogo.jpeg",
-    "data": "2026-12-05T05:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
-    "titulo": "Fire breaks out in Chinese traffic tunnel, kills 26",
-    "resumo": "Truck caught fire at about midnight in Fujian province and spread to other vehicles in tunnel, according to state media.",
+    "titulo": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+    "resumo": "Truck catches fire in Fujian province, and flames spread to other vehicles, according to state media.",
     "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-05T04:42:38.000Z"
@@ -263,7 +299,7 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Huang said 'I do not recall' 138 times in closed-door testimony",
+    "titulo": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
     "resumo": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
@@ -333,15 +369,6 @@
     "data": "2026-12-05T02:34:15.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "ICC hears testimony linking ex-Philippines president to death squads",
-    "resumo": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T02:27:54.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Justice Dept. Ends Review of Mississippi Sheriff’s Office Accused of Torture",
@@ -349,15 +376,6 @@
     "link": "https://www.nytimes.com/2026/12/04/us/justice-dept-ends-review-of-mississippi-sheriffs-office-accused-of-torture.html",
     "imagem": "https://static01.nyt.com/images/2025/12/29/multimedia/04LIF-DOJ-Rankin/00lif-ms-aycock-btch-mediumSquareAt3X.jpg",
     "data": "2026-12-05T02:25:57.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-    "resumo": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T02:14:48.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -466,15 +484,6 @@
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte",
     "imagem": null,
     "data": "2026-12-05T00:33:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "The air in our city is now so toxic, we limit our three-year-old's time outside",
-    "resumo": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
-    "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-12-05T00:11:33.000Z"
   },
   {
     "categoria": "Canadá",
@@ -855,15 +864,6 @@
     "data": "2026-12-04T17:31:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Chris Hemsworth charged at by man at Avengers event",
-    "resumo": "Australian police have charged a 27-year-old with causing public nuisance.",
-    "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg",
-    "data": "2026-12-04T17:17:58.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse",
@@ -1141,15 +1141,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
     "imagem": null,
     "data": "2026-12-03T09:34:08.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-    "resumo": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
-    "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
-    "data": "2026-12-03T00:52:38.000Z"
   },
   {
     "categoria": "Ciência",
