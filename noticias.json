@@ -1,5 +1,158 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "resumo": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+    "data": "2026-12-05T02:34:15.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "ICC hears testimony linking ex-Philippines president to death squads",
+    "resumo": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T02:27:54.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Justice Dept. Ends Review of Mississippi Sheriff’s Office Accused of Torture",
+    "resumo": "The civil rights investigation into the department with a self-described Goon Squad of deputies had been one of the few that continued under the Trump administration.",
+    "link": "https://www.nytimes.com/2026/12/04/us/justice-dept-ends-review-of-mississippi-sheriffs-office-accused-of-torture.html",
+    "imagem": "https://static01.nyt.com/images/2025/12/29/multimedia/04LIF-DOJ-Rankin/00lif-ms-aycock-btch-mediumSquareAt3X.jpg",
+    "data": "2026-12-05T02:25:57.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Incêndio dentro de túnel deixa 22 mortos na China",
+    "resumo": "Vinte e duas pessoas morreram após um caminhão pegar fogo dentro de um túnel, na China, nesta sexta-feira (4). As informações foram divulgadas pela imprensa estatal chinesa. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O incêndio aconteceu em um túnel na província de Fujian, no sudeste do país. Segundo a emissora estatal CC",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/04/incendio-dentro-de-tunel-deixa-22-mortos-na-china.ghtml",
+    "imagem": null,
+    "data": "2026-12-05T02:18:18.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+    "resumo": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T02:14:48.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cúpula do Mercosul termina sem acordo sobre impasse comercial, e Lula faz defesa firme sobre união do bloco",
+    "resumo": "Cúpula do Mercosul termina sem solução para o impasse comercial sobre acordos paralelos A cúpula do Mercosul terminou nesta sexta-feira (4) sem solução para o impasse comercial sobre acordos paralelos dos países integrantes. O presidente Lula fez uma defesa firme da união do bloco. Logo na chegada, os presidentes dos cinco países membros ",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/cupula-do-mercosul-termina-sem-acordo-sobre-impasse-comercial-e-lula-faz-defesa-firme-sobre-uniao-do-bloco.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/NFKOdfAhv7W4nYriq-_feMPqPY8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/n/EqayeeSrmZoapkF22Rfg/globo-canal-4-20261204-2000-frame-133552.jpeg",
+    "data": "2026-12-05T02:13:17.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Prefeitura de Manaus abre inscrições para treinamento gratuito de vendas e planejamento financeiro",
+    "resumo": "Curso de capacitação será realizado presencialmente no Shopping Phelippe Daou Divulgação/Semtepi A Prefeitura de Manaus abriu, nesta sexta-feira (4), as inscrições para 60 vagas no treinamento gratuito “Venda Mais, Lucre Melhor: Gestão e Planejamento Financeiro”. O curso será realizado presencialmente no dia 9 de dezembro, das 8h às 12h, ",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/04/prefeitura-de-manaus-abre-inscricoes-para-treinamento-gratuito-de-vendas-e-planejamento-financeiro.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/VXserF4PPQulv1nxZcPj85rNdmg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/w/OfARACRU2eMvN2k1JUCg/sala-semtepi.jpeg",
+    "data": "2026-12-05T02:10:32.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
+    "resumo": "The detail about Jensen Huang’s security clearance sheds light on his access to government information.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-huang-clearance-vmtz/04dc-huang-clearance-vmtz-mediumSquareAt3X.jpg",
+    "data": "2026-12-05T02:09:29.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "The biggest revelations of Jensen Huang's week in Washington",
+    "resumo": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+    "data": "2026-12-05T02:08:26.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Potássio do Brasil ainda busca financiamento e prevê concluir estudos para projeto em Autazes em 2027",
+    "resumo": "Cidade de Autazes, no Amazonas Potássio do Brasil A Potássio do Brasil prevê concluir até o fim do primeiro trimestre de 2027 os estudos de engenharia necessários para avançar na busca de financiamento para o projeto de extração de potássio em Autazes, no interior do Amazonas. A informação foi dada pelo presidente da empresa, Sérgio Leite",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/04/potassio-do-brasil-ainda-busca-financiamento-e-preve-concluir-estudos-para-projeto-em-autazes-em-2027.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/8wquEDyXilPTGv48n4xhYP-E7g8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/2/k/oJ9w74TGyGlBzVtnqAWw/aerea-do-municipio-de-autazes-potassio-do-brasil.jpg",
+    "data": "2026-12-05T02:06:57.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Aliados da Ucrânia pretendem transformar necessidade da Rússia de importar combustível em instrumento de pressão",
+    "resumo": "Europeus tentam pressionar Rússia para acabar com guerra Representantes de mais de 40 países discutiram nesta sexta-feira (4) formas de aumentar a pressão econômica sobre a Rússia - com atenção especial à gasolina. O país enfrenta desabastecimento depois de uma série de ataques ucranianos. Se o petróleo nunca faltou a um dos maiores produ",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/aliados-da-ucrania-pretendem-transformar-necessidade-da-russia-de-importar-combustivel-em-instrumento-de-pressao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/vPQYoT1VFUq1AcrpElW_j9aeo1I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/5/20B1rPSiahxijurlwhrQ/globo-canal-4-20261204-2000-frame-139612.jpeg",
+    "data": "2026-12-05T02:00:02.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "OPP issue Amber Alert for 2 girls last seen in Hamilton, Ont.",
+    "resumo": "Ontario Provincial Police have issued an Amber Alert for two girls last seen in Hamilton, Ont.",
+    "link": "https://www.cbc.ca/news/canada/toronto/opp-amber-alert-december-9.7449322?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/badef030-8f6c-4c47-9229-604aaf18c0fd,1796437065969/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
+    "data": "2026-12-05T02:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "The National | Ottawa threatens to fight back after cyberattack",
+    "resumo": "Dec. 4, 2026 | The federal government weighs striking back after a serious cyberattack. U.S. President Donald Trump tempers his support for embattled Nvidia CEO Jensen Huang. And, ICE agents detain a Canadian streamer after a reckless stunt.",
+    "link": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/fa41acba-338b-4f02-a1c8-b6ff2d308f11,1793794144270/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
+    "data": "2026-12-05T02:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
+    "resumo": "Lula e primeira-dama, Janja da Silva, no evento do grupo Prerrogativas em SP nesta sexta-feira (4). Hadass Leventhal / g1 O presidente Luiz Inácio Lula da Silva (PT) participou, na noite desta sexta-feira (4), de um jantar promovido pelo grupo de advogados Prerrogativas, em São Paulo. Lula estava acompanhado da primeira-dama, Janja da Sil",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/r9tsERYDSrI7nw8BeEnjPyVOGv0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/k/dYamKmROi71MEn4Cw1Xg/montagem-horizontal-1280x720px-4-.jpg",
+    "data": "2026-12-05T01:58:54.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Eleitores de 7 cidades vão voltar às urnas para eleger novos prefeitos no domingo (6)",
+    "resumo": "Eleitores de sete cidades vão voltar às urnas no domingo (6) Eleitores de sete cidades vão voltar às urnas para eleger novos prefeitos no domingo (6). Eleição agora? \"O pessoal está recebendo o trem com um pouco de medo, está sem saber por que está tendo isso aqui na minha cidade”, diz o comerciante José Geraldo Santos Júnior. Ele mora em",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/eleitores-de-7-cidades-vao-voltar-as-urnas-para-eleger-novos-prefeitos-no-domingo-6.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/9ekSPPdOBbaLxspVC_4kbB4p3l4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/L/5eDOW7RWyFp0BejRPTfw/globo-canal-4-20261204-2000-frame-123982.jpeg",
+    "data": "2026-12-05T01:52:58.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Espetáculo de drones ilumina céu sobre o Teatro Amazonas, em Manaus; VÍDEO",
+    "resumo": "Espetáculo de drones ilumina céu sobre o Teatro Amazonas, em Manaus Dezenas de drones iluminaram o céu do Centro de Manaus em um espetáculo natalino realizado no Largo de São Sebastião, na noite desta sexta-feira (4). Com o Teatro Amazonas de fundo, a apresentação uniu o espírito do Natal a símbolos da região amazônica. A apresentação com",
+    "link": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/04/espetaculo-de-drones-ilumina-ceu-sobre-o-teatro-amazonas-em-manaus-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/6HU3OMbEVayVNmvjvMSR4PFL3f8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/G/GJH8JDQBu5vAnCCcpXvg/captura-de-tela-2026-12-04-214546.png",
+    "data": "2026-12-05T01:50:58.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Trump signs order renaming California national forest after John Wayne",
+    "resumo": "U.S. President Donald Trump signed an executive order renaming San Bernardino National Forest, east of Los Angeles, to the John Wayne National Forest. The move comes after a southern California county voted to drop the late movie star's name from its airport over past racist comments.",
+    "link": "https://www.cbc.ca/news/world/trump-california-forest-john-wayne-9.7449285?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/20986d38-f870-4bc3-a331-102f41368e9e,1796434528683/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C3054%2C1717%29%3B",
+    "data": "2026-12-05T01:50:00.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "Quatro ministros do Supremo validam lei que pode reduzir penas de condenados por atos golpistas, incluindo a de Jair Bolsonaro",
@@ -81,60 +234,6 @@
     "data": "2026-12-05T01:12:26.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Lotofácil 3846: seis apostas de MT acertam 14 números e ganham até R$ 3,6 mil",
-    "resumo": "Lotofácil Millena Sartori/g1 Seis apostas feitas em Mato Grosso acertaram 14 dos 15 números sorteados no concurso 3846 da Lotofácil, realizado nesta sexta-feira (4). Os prêmios variam de R$ 1.844,85 a R$ 3.689,70. Duas apostas de Água Boa foram premiadas com R$ 3.689,70 cada. Ambas foram feitas em apostas simples com 16 números. Já em Alt",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/lotofacil-3846-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-36-mil.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png",
-    "data": "2026-12-05T01:09:18.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Chacina em festa infantil na Grande BH termina com quatro condenados e quatro absolvidos",
-    "resumo": "O Tribunal do Júri condenou, nesta sexta-feira (4), quatro dos oito réus pela chacina em uma festa infantil em Ribeirão das Neves, na Grande BH. Pedro Paulo Ferreira Lima recebeu a maior pena, de 94 anos, 7 meses e 7 dias de prisão. Os outros quatro acusados foram absolvidos. O júri chegou ao fim nesta sexta-feira (4), após 12 dias consec",
-    "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/04/chacina-em-festa-infantil-em-ribeirao-das-neves-termina-com-quatro-condenados-e-quatro-absolvidos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/2ZKqCNM7Utdo_WD8rpWLcUSCDnI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/H/5/DFY97gQiyLnjAWTpBUZA/whatsapp-image-2024-05-23-at-22.05.17.jpeg",
-    "data": "2026-12-05T01:05:29.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "PGR apresenta primeira denúncia contra 20 acusados de participarem do esquema de descontos ilegais no INSS",
-    "resumo": "PGR apresenta denúncia contra 20 acusados no escândalo do INSS A Procuradoria-Geral da República apresentou a primeira denúncia contra 20 acusados do escândalo do INSS. Entre eles, o ex-presidente do instituto, Alessandro Stefanutto. A denúncia envolve descontos indevidos feitos por duas entidades associativas. A Conafer - Confederação Na",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/pgr-apresenta-primeira-denuncia-contra-20-acusados-de-participarem-do-esquema-de-descontos-ilegais-no-inss.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/lg5hrxbDBZ00BVzabp3O78jGVaA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/q/FQ0JnlTguEJDAE1J7luQ/globo-canal-4-20261204-2000-frame-97660.jpeg",
-    "data": "2026-12-05T00:57:38.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Maria Rita apresenta novo espetáculo na Concha Acústica do TCA, em Salvador",
-    "resumo": "Maria Rita apresenta novo espetáculo na Teatro Castro Alves, em Salvador Renato Nascimento/Divulgação A cantora Maria Rita se apresenta em Salvador no dia 11 de dezembro, com o espetáculo \"Redescobrir Vol. 2\". O show será realizado às 19h, na Concha Acústica do Teatro Castro Alves (TCA), e propõe uma releitura de clássicos da música brasi",
-    "link": "https://g1.globo.com/ba/bahia/o-que-fazer-em-salvador/noticia/2026/12/04/maria-rita-se-apresenta-em-salvador.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/AqUcOo3zBUveZymEWxqXtJXIm90=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/I/TFlf66RgaF54vkLPRYLw/foto.png",
-    "data": "2026-12-05T00:57:13.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Suspeito de dopar e estuprar mulheres em Teresina é indiciado por quatro crimes",
-    "resumo": "Investigado por estupro de vulnerável é preso em Teresina Arquivo pessoal // SSP-PI O homem suspeito de dopar e estuprar mulheres em Teresina foi indiciado, nesta sexta-feira (4), pelos crimes de estupro de vulnerável, ameaça, lesão corporal e violência psicológica. A informação foi confirmada ao g1 pelo delegado Lucas Adalício, da Políci",
-    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/04/suspeito-dopar-e-estuprar-mulheres-indiciado.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/wtevdTipp606XolzxIhIpPNIeRg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/E/9eNYYsT96KPkmLqlyTPg/edicao-imagens-g1-54-.jpg",
-    "data": "2026-12-05T00:56:21.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Justiça manda soltar PMs acusados de forjar confronto em caso ligado à morte de advogado em Cuiabá",
-    "resumo": "Os investigados Jorge Rodrigo, Wailson Alessandro Ramos, Leandro Cardoso e Wekcerlley Benevides Reprodução O juiz João Bosco Soares da Silva, da 14ª Vara Criminal de Cuiabá, revogou a prisão preventiva de quatro policiais militares da Rotam e concedeu liberdade provisória mediante o cumprimento de medidas cautelares, nesta sexta-feira (4)",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/04/justica-manda-soltar-pms-acusados-de-forjar-confronto-em-caso-ligado-a-morte-de-advogado-em-cuiaba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ouMUIzv186gZAYCSnWX2rEEMqsk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/0/4/tMlf4KSiqt0xU9ONdWLQ/jardes-g1-4-.png",
-    "data": "2026-12-05T00:55:26.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
@@ -153,24 +252,6 @@
     "data": "2026-12-05T00:53:40.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Idosa resgatada após 30 anos em situação análoga à escravidão foi explorada por duas gerações da mesma família na BA",
-    "resumo": "Mulher de 66 anos é resgatada em Ilhéus A trabalhadora doméstica de 66 anos que foi resgatada de uma situação análoga à escravidão, em Ilhéus, no sul da Bahia, foi explorado por duas gerações de uma mesma família. A informação foi divulgada pelo Ministério Público do Trabalho (MPT) nesta sexta-feira (4). O resgate aconteceu na quarta (2).",
-    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/04/idosa-resgatada-em-situacao-analoga-a-escravidao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/FglqMRbALBj_3ywLvyeCP0rrjzc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/a/AW1CNMT9atZNBjibR2Sg/foto-2-uruguai.png",
-    "data": "2026-12-05T00:52:05.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Viatura da PM tenta desviar de carro e bate em caminhonete em Petrolândia; VÍDEO",
-    "resumo": "Acidente em Petrolândia Uma colisão envolvendo uma viatura da Polícia Militar (PM) e uma caminhonete foi registrada na manhã desta sexta-feira (4) em Petrolândia, no Sertão de Pernambuco. Câmeras de segurança às margens da BR-316 flagraram o momento em que os veículos batem frontalmente. Três pessoas ficaram feridas. Segundo a Polícia Rod",
-    "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/04/viatura-da-pm-tenta-desviar-de-carro-e-bate-em-caminhonete-em-petrolandia-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/l519sZm9dP5TknCf0ZNS_mP8TT0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/4/P50JVJQcWtYCGk21aVGA/mulher-e-morta-em-jupi-20-.png",
-    "data": "2026-12-05T00:51:55.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Hack of Immigration Department's access card system compromises data of 18,000 workers",
@@ -178,15 +259,6 @@
     "link": "https://www.cbc.ca/news/politics/cyber-attack-immigration-refugees-citizenship-canada-9.7449183?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/26d0f3e8-715c-4da0-9a54-a14ee81bba67,1796426919840/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4370%2C2458%29%3B",
     "data": "2026-12-05T00:48:14.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Alberta man sentenced after accidentally shooting 6-year-old son while hunting",
-    "resumo": "Nearly three years after Brandon Darling accidentally shot his son in the head while hunting coyotes, a judge has granted him a conditional discharge and two years of probation. The boy is now in a wheelchair dealing with severe brain injuries.",
-    "link": "https://www.cbc.ca/news/canada/calgary/alberta-man-accidentally-shoots-son-9.7449221?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/58d9973e-5463-4be2-9a04-7d273c99a5da,1780598360409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C7008%2C3942%29%3B",
-    "data": "2026-12-05T00:34:37.000Z"
   },
   {
     "categoria": "Canadá",
@@ -261,15 +333,6 @@
     "data": "2026-12-04T23:40:13.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "NFL and players' union launch independent investigation into handling of Jalen Hurts' diagnosis",
-    "resumo": "The NFL and NFL Players Association are officially launching an independent investigation into the Philadelphia Eagles' handling of Jalen Hurts' blood clot diagnosis.",
-    "link": "https://www.cbc.ca/sports/football/hurts-blood-clots-pro-athletes-nfl-investigation-dec-4-9.7449156?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/f28e1d1b-86ea-482b-a63b-94e09806bfa9,1796426935851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C41%2C3340%2C1878%29%3B",
-    "data": "2026-12-04T23:36:50.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Billie Holiday Receives Posthumous Pardon From Trump",
@@ -295,15 +358,6 @@
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
     "imagem": null,
     "data": "2026-12-04T23:30:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
-    "resumo": "The detail about Jensen Huang’s security clearance sheds light on his access to government information.",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-huang-clearance-vmtz/04dc-huang-clearance-vmtz-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T23:12:59.000Z"
   },
   {
     "categoria": "Ciência",
@@ -358,15 +412,6 @@
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
     "imagem": null,
     "data": "2026-12-04T22:56:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "New poll finds Premier Doug Ford more popular in rest of Canada than in Ontario",
-    "resumo": "Ontario Premier Doug Ford is by far the best known provincial premier in Canada, but when it comes to how he is viewed, he is more popular in the rest of the country than in his home province, a new poll suggests.",
-    "link": "https://www.cbc.ca/news/canada/toronto/pollara-strategic-insights-online-poll-doug-ford-9.7448927?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/526ae5b2-9c6e-4d1b-bb03-b1c6f57566a2,1796421467671/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C68%2C7715%2C4339%29%3B",
-    "data": "2026-12-04T22:53:43.000Z"
   },
   {
     "categoria": "Brasil",
@@ -522,15 +567,6 @@
     "data": "2026-12-04T21:30:18.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Nearly 30 million Americans are without health insurance in 2026: CDC",
-    "resumo": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T21:27:47.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
@@ -547,24 +583,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
     "data": "2026-12-04T21:14:42.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "resumo": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-    "data": "2026-12-04T21:13:36.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Colombia arrests three linked to bombing attacks on media outlets",
-    "resumo": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T21:12:19.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -601,15 +619,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8798/live/0937b250-f024-11f1-99a1-253766e7ad8b.jpg",
     "data": "2026-12-04T20:51:29.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
-    "resumo": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-china-cyber-kvzh/04dc-china-cyber-kvzh-mediumSquareAt3X.jpg",
-    "data": "2026-12-04T20:22:24.000Z"
   },
   {
     "categoria": "Internacional",
@@ -1051,15 +1060,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
     "data": "2026-12-04T00:09:49.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "The biggest revelations of Jensen Huang's week in Washington",
-    "resumo": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
-    "data": "2026-12-03T22:51:27.000Z"
   },
   {
     "categoria": "Ciência",
