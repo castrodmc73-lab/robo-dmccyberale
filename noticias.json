@@ -1,12 +1,183 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "US military executes Fort Hood attacker by firing squad",
+    "resumo": "The execution, the first carried out by the US military since 1961, was been the subject of a years-long legal battle.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+    "data": "2026-12-05T19:24:11.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Dono de vaca que causou acidente com morte de motociclista é indiciado por homicídio culposo no PI",
-    "resumo": "Dono de vaca que causou acidente com morte de motociclista é indiciado por homicídio culposo no PI Divulgação/GPM de Lagoa do Barro do Piauí O dono da vaca envolvida no acidente que matou o motociclista Nilton Dias de Sousa, de 54 anos, foi indiciado por homicídio culposo, quando não há intenção de matar. Segundo a Polícia Civil, o caso a",
-    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/acidente-com-morte-indiciado.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/CFoO8tEDhHt2yccTS1pCkfXX46A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/K/iHH7ZRThmmkii7xgIPBA/edicao-imagens-g1-73-.jpg",
-    "data": "2026-12-05T18:18:57.000Z"
+    "titulo": "Buracos, lixo e falta de iluminação: bairro de Santa Isabel enfrenta problemas há 11 anos",
+    "resumo": "Moradores de Cachoeiras, em Santa Isabel, cobram melhorias há onze anos Moradores do bairro Cachoeiras, em Santa Isabel, convivem há pelo menos 11 anos com ruas esburacadas, descarte irregular de lixo e problemas na iluminação pública. Segundo eles, a situação piorou ao longo dos anos e as condições das vias já impedem a circulação do tra",
+    "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/05/buracos-lixo-e-falta-de-iluminacao-bairro-de-santa-isabel-enfrenta-problemas-ha-11-anos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/0-HMN1y0Mz0d0xvRxXgbtIoL58M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/B/UBu0anTOCjEYlT9TBreA/captura-de-tela-2026-12-05-155127.png",
+    "data": "2026-12-05T19:21:13.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cinco pessoas ficam feridas em batida entre carros na RJ-106",
+    "resumo": "Colisão entre dois veículos deixa cinco pessoas feridas em Saquarema Cinco pessoas ficaram feridas em uma batida entre dois carros na madrugada deste sábado (5), em Saquarema, na Região dos Lagos do Rio. O acidente aconteceu por volta de 1h10, na altura do km 73 da RJ-106, no bairro Bonsucesso. Segundo o Corpo de Bombeiros, quatro vítimas",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/05/cinco-pessoas-ficam-feridas-em-batida-entre-carros-na-rj-106.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/5OpEFOs_Kq4BYOeAEVXmaM0KxXQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/L/B7CcebQgeBm9s8OeyunQ/batida-de-carro.jpg",
+    "data": "2026-12-05T19:20:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cantor João Maciel, campeão nacional de trova, morre aos 78 anos em acidente na BR-285 no Rio Grande do Sul",
+    "resumo": "Cantor tradicionalista João Alberto Freire Maciel, de 78 anos, morreu em acidente no RS, na BR-285, neste sábado (5) Polícia Civil/Divulgação e Reprodução O cantor tradicionalista João Alberto Freire Maciel, de 78 anos, morreu em um acidente na BR-285, entre São Luiz Gonzaga e Santo Antônio das Missões, na madrugada deste sábado (5). Maci",
+    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/cantor-joao-maciel-trova-78-anos-acidente-br-285-rio-grande-do-sul.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/k6x3dxbN9bVTBa_iYgEu56t5dx0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/F/t13YZNRkKjqRXdubAsZw/g1-2026-12-05t155357.324.jpg",
+    "data": "2026-12-05T19:19:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: JL1 de sábado, 5 de dezembro de 2026",
+    "resumo": "Assista ao telejornal apresentado por João Jadson.",
+    "link": "https://g1.globo.com/pa/para/edicao/2026/12/05/videos-jl1-de-sabado-5-de-dezembro-de-2026.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gROAH1mb7OmeVkYecvw59r37tyA=/s01.video.glbimg.com/deo/vi/67/15/15311567",
+    "data": "2026-12-05T19:18:50.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Parece um zoológico': tamanduá-bandeira é filmado passeando por rua no interior de SP",
+    "resumo": "Tamanduá é flagrado caminhando por rua residencial de Jales Um tamanduá-bandeira foi flagrado caminhando por uma rua residencial na região central de Jales (SP), na manhã deste sábado (5). O animal foi filmado pelo empresário Júnior César Barbosa, que passava de carro pelo local quando percebeu a presença do visitante inesperado, próximo ",
+    "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/05/parece-um-zoologico-tamandua-bandeira-e-filmado-passeando-por-rua-no-interior-de-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/EYZcjlzqxLI5EG8RdEn6SvVCtks=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/u/e7tanDRGeztFxU9G3VZw/tamandua-jales.jpeg",
+    "data": "2026-12-05T19:15:10.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Dupla acusada de matar dois amigos e tentar matar outras duas pessoas é absolvida pelo júri no Acre",
+    "resumo": "Cleiton Pereira de Almeida e Francimar Gabriel dos Santos foram absolvidos nesta quinta-feira (26) Divulgação/Polícia Civil do Acre A dupla Cleiton Pereira de Almeida e Francimar Gabriel dos Santos, foi absolvida da acusação de terem invadindo uma casa, matar dois amigos em Capixaba, no interior do Acre, em fevereiro de 2018. Conforme o p",
+    "link": "https://g1.globo.com/ac/acre/noticia/2026/12/05/dupla-acusada-de-matar-dois-amigos-e-tentar-matar-outras-duas-pessoas-e-absolvida-pelo-juri-no-acre.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/-pzUpW2AVZGcCTuLDe34OP-frpM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/G/s1amcoQWelwcmYu1qXNQ/nao-apagar-montagem-estadual-1-.jpg",
+    "data": "2026-12-05T19:15:04.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Concurso da PM acontece neste domingo (6), em Teresina; salários chegam a R$ 9,7 mil",
+    "resumo": "Concurso da PM acontece neste domingo (6), em Teresina; salários chegam a R$ 9,7 mil Reprodução Os candidatos inscritos no concurso público da Polícia Militar do Piauí (PM-PI) farão as provas neste domingo (6), em Teresina. A apresentação está marcada para as 8h, e os portões dos locais de aplicação serão fechados às 8h30. Após esse horár",
+    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/concurso-pm-teresina.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/4A9vr09B9f3NOBWxe_w2LlwKW60=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/m/3KAZCNQdARCxzYuTqloA/edicao-imagens-g1-54-.jpg",
+    "data": "2026-12-05T19:15:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ibama relata ameaças a brigadistas durante combate a incêndios florestais no sul do Amapá",
+    "resumo": "Especialistas alertam que incêndio em floresta no Amapá está causando morte de animais O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) relatou episódios de hostilidade contra brigadistas que atuam no combate aos incêndios florestais no sul do Amapá, região que enfrenta uma das situações mais críticas da ",
+    "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/05/ibama-relata-ameacas-a-brigadistas-durante-combate-a-incendios-florestais-no-sul-do-amapa.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/LhjTSK4_QlN9UD1CMPpEgqaZvUk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/j/6gA12FRNa1RipHWwWkuw/whatsapp-image-2026-11-28-at-21.53.03.jpeg",
+    "data": "2026-12-05T19:13:43.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mieloma múltiplo: entenda o tipo de câncer diagnosticado na atriz Aline Fanju",
+    "resumo": "Atriz Aline Fanju revela diagnóstico de câncer e fala sobre o tratamento Reprodução A atriz Aline Fanju revelou na sexta-feira (4) que recebeu o diagnóstico de mieloma múltiplo, um tipo de câncer no sangue. Ela soube da doença em junho deste ano, já concluiu as sessões de radioterapia, está fazendo imunoterapia e disse que vai passar por ",
+    "link": "https://g1.globo.com/saude/noticia/2026/12/05/mieloma-multiplo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/mUr8yK0Ir1TCtqEzmPsBta86Nno=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/1/AcGkGfTfeNMAtYraBtug/montagem-horizontal-1280x720px.jpg",
+    "data": "2026-12-05T19:13:20.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Pastel de árvore de Natal, churros salgado e batata em espiral: as comidas diferentes do Natal Iluminado 2026 de Campina Grande",
+    "resumo": "Pastel de árvore de Natal, churros salgado e batata em espiral: conheça comidas diferentes do Natal Iluminado 2026 de Campina Grande. Montagem/g1 Entre as atrações do Natal Iluminado de Campina Grande, a gastronomia também tem espaço para a criatividade. No Parque Evaldo Cruz, o Açude Novo, e no Parque do Povo, comerciantes aproveitam o p",
+    "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/05/pastel-de-arvore-de-natal-churros-salgado-e-batata-em-espiral-as-comidas-diferentes-do-natal-iluminado-2026-de-campina-grande.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Atf_yXgTwujDtyre73GBVpYmuoA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/6/9bBFrtSZKLbEVAUjLH2w/design-sem-nome-27-.png",
+    "data": "2026-12-05T19:12:06.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Bebê sai ileso de batida frontal na BR-262 em Uberaba",
+    "resumo": "Carro invadiu rodovia na contramão e bateu de frente em outro veículo Divulgação/PRF Um bebê de um ano saiu ileso de um acidente de carro na BR-262 em Uberaba, na noite de sexta-feira (4). A criança estava em um veículo que colidiu com automóvel que trafegava na contramão da rodovia. Duas pessoas ficaram feridas. A colisão ocorreu no trec",
+    "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/05/bebe-sai-ileso-de-batida-frontal-na-br-262-em-uberaba.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/7wtlY8kkcTIZ3G66h4ByS80HpyM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/M/XUFxSpQWiK8jHldGHWBg/locoff-bebe-acidente.jpeg",
+    "data": "2026-12-05T19:10:26.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEO: motoristas ajudam envolvidos em tombamento de caminhão seguido de engavetamento na BR-381, em BH",
+    "resumo": "Motoristas ajudam envolvidos em tombamento de carreta seguido de engavetamento na B Um caminhão perdeu o controle, tombou e atingiu um carro de passeio na BR-381, em Belo Horizonte, na manhã deste sábado (05). O acidente, no km 450, sentido Governador Valadares, acabou gerando um engavetamento. Imagens enviadas ao g1 mostram motoristas aj",
+    "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/05/video-motoristas-ajudam-envolvidos-em-tombamento-de-caminhao-seguido-de-engavetamento-na-br-381-em-bh.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/xPikKwDNmpybsHBRZjIhAPZONYk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/j/M2S2o6ReGU1WuF20ONPA/acidente-tombamento.png",
+    "data": "2026-12-05T19:06:26.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Massive fire engulfs two warehouses in St Louis",
+    "resumo": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis&#039;s Near North Riverfront neighbourhood.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T19:06:12.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+    "resumo": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
+    "data": "2026-12-05T19:05:28.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "resumo": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+    "data": "2026-12-05T19:04:15.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Hezbollah says it is launching political movement to defend its existence",
+    "resumo": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-12-05T18:55:01.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "U.S. army prepares to execute Fort Hood shooter by firing squad",
+    "resumo": "The U.S. army is set to execute Nidal Hasan, a former army major, by firing squad Saturday at Fort Hood, the same Texas military base where he killed 13 people in 2009.",
+    "link": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/1a644e5a-7879-4614-877d-c2c8dbc5b695,1796494587624/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C160%2C4617%2C2597%29%3B",
+    "data": "2026-12-05T18:33:26.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Moraes pede vista em julgamento sobre escola cívico-militar",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><st",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
+    "imagem": null,
+    "data": "2026-12-05T18:27:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Trump pardons jazz singer Billie Holiday, dozens of others",
+    "resumo": "The<strong> </strong>influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg",
+    "data": "2026-12-05T18:25:34.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -28,30 +199,12 @@
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Suspeitos são presos após furtar 630 kg de fios avaliados em quase R$ 22 mil em Pederneiras",
-    "resumo": "Caso é investigado pela Polícia Civil de Pederneiras (SP) Reprodução Dois homens foram presos suspeitos de participar de um esquema de furto e receptação de cabos de telefonia em Pederneiras (SP), na sexta-feira (4). Segundo a Polícia Civil, uma operação foi realizada no assentamento rural Horto de Aymorés, com apoio de equipes de Bauru. ",
-    "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/05/suspeitos-sao-presos-apos-furtar-630-kg-de-fios-avaliados-em-quase-r-22-mil-em-pederneiras.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/k2NE30EXXX1w0vMK4Umt--1t6i0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/N/ci0QMyTC6QRwDT7qcgQQ/novo-projeto.png",
-    "data": "2026-12-05T18:11:27.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Filha de tenente da PM morre com tiro acidental da arma do pai em apartamento no Acre",
-    "resumo": "Criança de 11 anos morre após ser atingida por disparo acidental de arma de fogo no Acre Ana Clara Ferrari Eloy, de 11 anos, morreu após ser atingida com um tiro ao manusear a arma de fogo do pai, que é tenente da Polícia Militar. O caso ocorreu na noite dessa sexta-feira (4) em um apartamento na Rua Veterano Ernesto Sáles, bairro Abraão ",
-    "link": "https://g1.globo.com/ac/acre/noticia/2026/12/05/filha-de-tenente-da-pm-morre-com-tiro-acidental-da-arma-do-pai-em-apartamento-no-acre.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/gpXjJPmgaaBNvySoNMBzBAaNZRM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/n/LAVBCOQ5O1dIvHdcJ17A/midia-de-distribuicao-g1-53-.jpg",
-    "data": "2026-12-05T18:10:50.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
-    "resumo": "Relatório de agência da ONU alerta para risco de ressurgimento da epidemia de HIV no mundo \"Há 10 minutos, antes de começarmos a conversar, eu a vi, sempre a vejo, e ainda não acredito, ainda não processei tudo completamente. Às vezes eu me lembro. Estou tomando banho e digo: 'Tenho HIV'.\" Pablo está se referindo ao comprimido que faz par",
-    "link": "https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/AIM2o-0EIpCr9-TUuxfgImFMx6Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/0/Y8NB8ETSmyCr1hPVkw5Q/montagem-horizontal-1200px-3-.jpg",
-    "data": "2026-12-05T18:09:29.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Tempestades atingem Sudeste, Centro-Oeste e Sul neste fim de semana",
+    "resumo": "<p><strong>O Instituto Nacional de Meteorologia (Inmet) prevê chuvas e tempestades para diversas áreas do Brasil neste fim de semana e na segunda-feira (7). </strong><img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1711424&o=rss\" style=\"width:1px; height:1px; display:inline;\" /><img src=\"https://agenciabrasil.ebc.com.br/ebc.gif?id=17",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/tempestades-atingem-sudeste-centro-oeste-e-sul-neste-fim-de-semana",
+    "imagem": null,
+    "data": "2026-12-05T18:10:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -63,15 +216,6 @@
     "data": "2026-12-05T18:08:07.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Aparelhos de academia apreendidos de grupo que movimentou R$ 300 milhões passam a ser usados por policiais no PI",
-    "resumo": "Aparelhos de academia apreendidos de grupo que movimentou R$ 300 milhões passam a ser usados por policiais no PI Divulgação/SSP-PI Equipamentos de musculação apreendidos durante a operação contra um grupo criminoso que movimentou cerca de R$ 300 milhões, passaram a integrar a Academia de Polícia Civil do Piauí. O material foi transferido ",
-    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/05/aparelhos-de-academia-operacao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/D_OK9XeTdIf-Klz-IubpKCMi-Io=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/P/ykyMA2SZ2nssHnqlPQdw/edicao-imagens-g1-74-.jpg",
-    "data": "2026-12-05T18:07:12.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Música pop saudita floresce sob tutela de regime autoritário",
@@ -81,58 +225,13 @@
     "data": "2026-12-05T18:07:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ibama embarga mil hectares de soja transgênica em terra indígena de MS",
-    "resumo": "Aldeia de MS tem mil hectares de soja embargados pelo Ibama Moisés Conquista, TV Morena O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) embargou mil hectares de plantação de soja na aldeia Ñande Ru Marangatu, em Antônio João (MS) A área é cultivada por moradores da comunidade indígena, que afirmam depend",
-    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/05/ibama-embarga-mil-hectares-de-soja-transgenica-em-terra-indigena-de-ms.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/iuxPM7avLK1hQ2K0VEtdfvx45GE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/w/eM64XNT3aSq3oemjrnKg/rgbfhg.png",
-    "data": "2026-12-05T18:00:45.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Hélio De La Peña apresenta 'Preto de Neve' em Manaus neste sábado (5)",
-    "resumo": "Show \"Preto de Neve\": humor e diversão do fim de semana com Hélio De L Peña O humorista Hélio De La Peña apresenta o espetáculo de comédia “Preto de Neve” neste sábado (5), em Manaus. O show começa às 20h, no auditório do Centro Universitário Martha Falcão Wyden. Os ingressos estão à venda pela internet. No show solo, o humorista aborda t",
-    "link": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/05/helio-de-la-pena-apresenta-preto-de-neve-em-manaus-neste-sabado-5.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/RBDbKKly0uNkdCI10i69UUPlJQQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/H/zX33LiSxyVfMBv3tA6AA/helio.jpg",
-    "data": "2026-12-05T18:00:36.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mulher é encontrada morta a facadas dentro de chácara na Serra",
-    "resumo": "Mulher é morta a facadas na Serra Uma mulher de 60 anos foi encontrada morta, dentro de casa, na manhã deste sábado (5), no bairro São Marcos 2, na Serra, na Grande Vitória. Maria de Fátima Fernandes foi assassinada a facadas. Ela morava sozinha em uma chácara, onde cultivava e vendia verduras. Foi genro da vítima quem encontrou o corpo. ",
-    "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/05/mulher-e-encontrada-morta-a-facadas-dentro-de-chacara-na-serra.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/UZNd_1kADM9jmLhlc0R4ewkq9Kw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/0/ba0TlQQQqAdYjdMCUYkg/thumb-fotos-2026-12-05t145411.153.jpg",
-    "data": "2026-12-05T17:58:05.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Carro capota após colisão com carreta e atinge motociclista no litoral de SP; VÍDEO",
-    "resumo": "Carro capota após colisão com carreta e atinge motociclista em Guarujá, SP Um carro capotou após colidir com uma carreta e atingiu um motociclista em Guarujá, no litoral de São Paulo. As imagens, que circulam nas redes sociais e foram obtidas pelo g1 neste sábado (5), mostram o momento da colisão (assista acima). De acordo com a Prefeitur",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/05/carro-capota-apos-colisao-com-carreta-e-atinge-motociclista-no-litoral-de-sp-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/HAhmmDA-x_rgt1GNhwsFoT3Nv1Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/X/TvH2AMQ2i8YP8VBEBmQA/acidente-guaruja-1-.jpg",
-    "data": "2026-12-05T17:53:39.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Polícia prende integrante da ‘Gangue do Ouro’ em São Gonçalo",
-    "resumo": "Policiais civis da 74ª DP (Alcântara) prenderam, nesta sexta-feira (4), um homem apontado como integrante da “Gangue do Ouro”, grupo especializado em roubos de joias e objetos de alto valor em Niterói e São Gonçalo, na Região Metropolitana do Rio. Ele foi localizado na comunidade do Miriambi, em São Gonçalo, onde, segundo as investigações",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/policia-prende-integrante-da-gangue-do-ouro-em-sao-goncalo.ghtml",
-    "imagem": null,
-    "data": "2026-12-05T17:51:29.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-    "resumo": "Mercado de criptomoedas derrete e perde US$ 200 bilhões em um dia; bitcoin se aproxima dos US$ 40 mil Jornal Nacional/ Reprodução O mercado de criptomoedas perdeu US$ 242 bilhões em menos de 24 horas depois que o governo dos Estados Unidos alertou que ferramentas de inteligência artificial encontraram falhas nos sistemas que protegem dado",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ZdRksVz48hOU4d80CKscacUsF2E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/u/AApHV2ReSg6qMPKGcdRA/globo-canal-4-20261030-2000-frame-70251.jpeg",
-    "data": "2026-12-05T17:51:06.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Canadians win 1st-ever world title in women's wheelchair rugby",
+    "resumo": "Canada captured gold at the inaugural women’s wheelchair rugby world championships on Saturday in Paris. The team scored a thrilling 52-43 victory over Great Britain in the Newman Cup final to become the first-ever women's wheelchair rugby world champions.",
+    "link": "https://www.cbc.ca/sports/paralympics/women-s-world-rugby-championship-gold-canada-9.7449588?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/646de9cc-b91a-4671-95a0-98cd78726ae1,1796493057541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7193%2C4046%29%3B",
+    "data": "2026-12-05T17:51:38.000Z"
   },
   {
     "categoria": "Ciência",
@@ -142,15 +241,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
     "imagem": null,
     "data": "2026-12-05T17:50:11.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: Jornal do Amazonas 1ª edição de sábado, 5 de dezembro de 2026",
-    "resumo": "",
-    "link": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-de-sabado-5-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/sL4QoH6ls-WKz5Q_jqNpAg6h8xM=/s01.video.glbimg.com/deo/vi/64/12/15311264",
-    "data": "2026-12-05T17:49:25.000Z"
   },
   {
     "categoria": "Brasil",
@@ -187,15 +277,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-05T17:04:52.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
-    "resumo": "A firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.",
-    "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T17:01:27.000Z"
   },
   {
     "categoria": "Internacional",
@@ -272,6 +353,15 @@
   {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
+    "titulo": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+    "resumo": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launchin",
+    "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-05T16:00:00.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
     "titulo": "Hallmark’s PlayStation ornament is a great console replica for just $20",
     "resumo": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]",
     "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
@@ -340,15 +430,6 @@
     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/mpsp-estabelece-recomendacoes-ambientais-para-data-centers-ate-janeiro",
     "imagem": null,
     "data": "2026-12-05T15:15:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-    "resumo": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-    "data": "2026-12-05T15:11:37.000Z"
   },
   {
     "categoria": "Internacional",
@@ -424,30 +505,12 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-    "resumo": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
-    "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T14:15:48.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Planalto anuncia Roger Waters na posse de Lula",
     "resumo": "Fundador do Pink Floyd tocará de graça na cerimônia, diz o governo federal. Confederação Israelita do Brasil lamenta escolha do artista, seguidamente acusado de antissemitismo.",
     "link": "https://www.dw.com/pt-br/planalto-anuncia-roger-waters-na-posse-de-lula/a-80150170?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-05T14:10:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Militants kill 8 and take hostages at Canadian company Barrick's Pakistan gold mine: officials",
-    "resumo": "Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project and took dozens of hostages, including foreign nationals, authorities said on Saturday. It's the latest setback to the South Asian nation's efforts to seek international investments in the volatile region.",
-    "link": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/16b63aff-3cfd-4e88-9b8b-75fb20c64b2b,1796480065897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C1480%2C832%29%3B",
-    "data": "2026-12-05T14:01:18.000Z"
   },
   {
     "categoria": "Brasil",
@@ -475,24 +538,6 @@
     "link": "https://www.dw.com/pt-br/por-que-o-incêndio-em-centro-nuclear-russo-preocupa-especialistas/a-80149704?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-05T13:35:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "TV Brasil transmite ao vivo 31ª edição do Trem do Samba neste sábado",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
-    "imagem": null,
-    "data": "2026-12-05T13:24:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
-    "imagem": null,
-    "data": "2026-12-05T13:12:00.000Z"
   },
   {
     "categoria": "Canadá",
@@ -540,15 +585,6 @@
     "data": "2026-12-05T12:39:58.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "resumo": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-    "data": "2026-12-05T12:28:39.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
@@ -567,8 +603,8 @@
     "data": "2026-12-05T11:00:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "Keep AI under human control or risk extinction, Anthropic investor warns",
     "resumo": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
     "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
@@ -722,15 +758,6 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Ex-Porter flight attendant ‘ashamed’ after posing as a pilot for 245 free flights",
-    "resumo": "A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors have told a judge. Dallas Pokornik, from Toronto, is set to be sentenced in federal court in Honolulu after pleading guilty to wire fraud.",
-    "link": "https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/a3868120-0d5e-41fe-9ba2-7401a7f3b3fc,1796418734758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-05T09:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
     "titulo": "Hallmark holiday movie report card: Rating 2026's festive rom-coms",
     "resumo": "Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations.",
     "link": "https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss",
@@ -740,10 +767,10 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
-    "resumo": "A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing the limits of that leeway.",
-    "link": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/c59c4534-96c0-4f8e-aff4-92c51ed73e4b,1796421846495/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B",
+    "titulo": "Ex-Porter flight attendant ‘ashamed’ after posing as a pilot for 245 free flights",
+    "resumo": "A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors have told a judge. Dallas Pokornik, from Toronto, is set to be sentenced in federal court in Honolulu after pleading guilty to wire fraud.",
+    "link": "https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/a3868120-0d5e-41fe-9ba2-7401a7f3b3fc,1796418734758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-12-05T09:00:00.000Z"
   },
   {
@@ -808,15 +835,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
     "imagem": null,
     "data": "2026-12-05T05:21:30.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Nvidia&apos;s Huang said &apos;I do not recall&apos; 138 times when questioned by the House",
-    "resumo": "U.S. House lawmakers released a 253-page transcript from Jensen Huang&apos;s nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5255x3503+0+0/resize/5255x3503!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Ffa%2F7a482e8043ea980a011d86fd483c%2Fgettyimages-2307762003.jpg",
-    "data": "2026-12-05T03:49:54.000Z"
   },
   {
     "categoria": "Internacional",
@@ -999,15 +1017,6 @@
     "data": "2026-12-04T19:27:07.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Trump is flip-flopping on Jensen Huang — or is he?",
-    "resumo": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Rep",
-    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-04T18:45:03.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
@@ -1136,10 +1145,10 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Canada woos state politicians with Disneyland diplomacy",
+    "titulo": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
     "resumo": "",
-    "link": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/caff8ebb-42f8-444a-b6f3-60e9c431f58e,1796447218431/full/max/0/default.jpg?im=Crop%2Crect%3D%28221%2C245%2C5275%2C2967%29%3B",
+    "link": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/6bba3571-4aca-4e45-adea-4cd53ae10d96,1796497085877/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C7843%2C4411%29%3B",
     "data": "2026-12-03T22:55:33.000Z"
   },
   {
