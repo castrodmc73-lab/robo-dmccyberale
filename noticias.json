@@ -1,5 +1,131 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "The peril of affordability politics",
+    "resumo": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T06:16:32.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Why Europe is struggling to contain the rise of the far right",
+    "resumo": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T06:08:25.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Trump Chooses Michael Waltz to Be White House Press Secretary",
+    "resumo": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.",
+    "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-waltz-asda/04dc-waltz-asda-mediumSquareAt3X.jpg",
+    "data": "2026-12-05T06:05:49.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/f3e0de07-1eab-4e53-99de-154c13d2e3ee,1796423364759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C1000%2C562%29%3B",
+    "data": "2026-12-05T06:02:12.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "Anthropic investor calls for global AI regulations or risk extinction",
+    "resumo": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-05T06:01:17.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
+    "resumo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso semanal para categorias profissionais com regimes especiais, como jornalistas, r",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Ihw-5YPkyk2QKXYT2VUfeyn6MeA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/M/U/cEsza0THiAMUNkUzeP0w/telemarkiting.jpg",
+    "data": "2026-12-05T06:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Astronauta da Nasa vai correr maratona de 42 km a bordo da Estação Espacial Internacional",
+    "resumo": "Nesta foto divulgada pela NASA em 19 de novembro de 2026, o astronauta da NASA Anil Menon trabalha a bordo da Estação Espacial Internacional NASA via AP Enquanto milhares de corredores percorrem as ruas de Memphis, nos Estados Unidos, neste sábado (5), um dos participantes da Maratona St. Jude estará a centenas de quilômetros de altitude:",
+    "link": "https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Ud2NVCPaVID0tSuLa_YzP2UClgI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/f/sE6KAwSW62tOctIprqtw/ap26338563453019.jpg",
+    "data": "2026-12-05T06:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Com 'Dog Qualificado' e 'Xis Estelionato', lanchonete no RS lança cardápio inspirado no código penal",
+    "resumo": "'Xis Estelionato' e 'Dog Qualificado': trailer chama atenção com cardápio inspirado no código penal Hediondo Lanches/Divulgação Um trailer de lanches em Santa Maria, Região Central do Rio Grande do Sul, encontrou uma forma diferente de nomear os itens do cardápio. No Hediondo, os lanches dão lugar a pratos batizados com nomes de crimes e ",
+    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/lanchonete-rs-cardapio-codigo-penal.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/q9SssgqDqKu-yMncJ7aI1RulTJk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/e/uBKNqPQlOftH6A4C2oqw/g1-2026-12-02t180806.638.jpg",
+    "data": "2026-12-05T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cerca de 20 crianças de comunidade isolada no Sertão do Ceará descem trilha íngreme por 40 minutos para ir à escola todos os dias",
+    "resumo": "Crianças de comunidade isolada no do Ceará descem trilha por 40 minutos para ir à escola O primeiro transporte escolar passa para levar crianças da comunidade Cafundó, no interior do Ceará, às 5h40 da manhã. Mas os estudantes precisam acordar bem mais cedo para estar no ponto do ônibus, na estrada, neste horário. Isso porque, de casa até ",
+    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/cerca-de-20-criancas-de-comunidade-isolada-no-sertao-do-ceara-descem-trilha-ingreme-por-40-minutos-para-ir-a-escola-todos-os-dias.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/j37vBWd0nZ9dAtbmqSBnvaxpnSk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/f/XOpB03SReHgHAyCsLIBw/cafundo-criancas-descida.jpg",
+    "data": "2026-12-05T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Adolescente ajuda a criar máquina que descasca mariscos para aliviar dores da mãe marisqueira; VÍDEO",
+    "resumo": "Adolescente ajuda a criar máquina que descasca mariscos para reduzir dores da mãe Um adolescente de 14 anos recorreu à tecnologia para diminuir o sacrifício da mãe, uma marisqueira de 46 anos que convive com dores no corpo por causa da repetição diária do movimento de descascar mariscos em Goiana, na Zona da Mata Norte de Pernambuco. Robe",
+    "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/05/adolescente-ajuda-a-criar-maquina-que-descasca-mariscos-para-aliviar-dores-da-mae-marisqueira-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/YPpXAqD_WXvWtBK88Q96AFg4QpE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/u/z72YV3QFuM3SAmuf32Tw/maquina-baldes.jpeg",
+    "data": "2026-12-05T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo",
+    "resumo": "Global 8000, jato executivo mais rápido do mundo Divulgação/Bombardier A fabricante canadense de aviões Bombardier anunciou na última quinta-feira (3) que o seu jato Global 8000 atingiu dois recordes do Guinness: o de aeronave civil mais rápida em operação comercial e o de maior velocidade atingida por um modelo civil em um voo de testes.",
+    "link": "https://g1.globo.com/inovacao/noticia/2026/12/05/como-e-o-jato-executivo-que-entrou-para-o-guinness-como-o-mais-rapido-do-mundo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/GkdMYIfUSjVMUIyqaNt86sEcHTI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/x/4/boMjopRiC2CpopC7BqEg/bombardier-global-8000-2.jpg",
+    "data": "2026-12-05T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Após execução de Haylton Escafura, bicheiro réu pelo crime e filha de Piruinha assumiram pontos de jogo, aponta MPRJ",
+    "resumo": "O Ministério Público afirmou que o bicheiro Marcelo Mesqueu, conhecido como \"Cupim\", formou uma aliança com Monalliza Neves Escafura, filha do bicheiro Piruinha e uma das chefes da família no jogo do bicho do Rio de Janeiro, logo após o homicídio do contraventor Haylton Escafura em 2017. Segundo o MP, Monalliza, que é meia-irmã de Haylton",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/execucao-bicheiro-filha-piruinha-jogo-bicho.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/YX-6vRReWr8x6TyTplQZbMuQ-oU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/b/t/C3GyMyQ7ywpsnx7jwtKg/monalliza-neves-escafura.jpg",
+    "data": "2026-12-05T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
+    "resumo": "Sigla em inglês para inteligência artificial. Aly Song/Reuters Surgiram recentemente novos alertas de governos e grandes empresas de tecnologia sobre a segurança de computadores. Desta vez, o assunto é o complexo tema da criptografia. Há muito tempo, os especialistas neste campo vêm alertando que chegará um dia em que os computadores quân",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/e_p5D9-cHj_FhC5QCIFO2iO88K8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/E/KtPacER0m4SJWav5QKqA/2026-10-13t122313z-1-lynxmpem9c155-rtroptp-4-ai-china-safety.jpg",
+    "data": "2026-12-05T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe?",
+    "resumo": "Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe? Adobe Stock Uma pessoa que não apresenta melhora com a fluoxetina pode responder bem à sertralina ou ao escitalopram, embora os três medicamentos pertençam à mesma classe de antidepressivos e compartilhem o principal mecanismo de ação. As diferen",
+    "link": "https://g1.globo.com/saude/noticia/2026/12/05/sertralina-fluoxetina-e-escitalopram-o-que-diferencia-tres-antidepressivos-da-mesma-classe.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/jKPMT4iSr7z7Xf5Dln20S9lk4yI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/L/xlxnafSIOr0MxTmqwiyQ/adobestock-1226829228.jpeg",
+    "data": "2026-12-05T06:00:00.000Z"
+  },
+  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
@@ -9,13 +135,22 @@
     "data": "2026-12-05T05:33:26.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-    "resumo": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.",
-    "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-waltz-asda/04dc-waltz-asda-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T05:30:37.000Z"
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+    "resumo": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-05T05:28:55.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "resumo": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-05T05:25:10.000Z"
   },
   {
     "categoria": "Internacional",
@@ -54,33 +189,6 @@
     "data": "2026-12-05T05:00:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Funcionária que causou incêndio em lotérica ateou fogo a malotes com cerca de R$ 12 mil, diz advogado",
-    "resumo": "Ex-funcionária ateia fogo em lotérica em Valparaíso de Goiás. A funcionária que causou um incêndio em uma lotérica em Valparaíso de Goiás, no Entorno do Distrito Federal, ateou fogo a malotes que tinham cerca de R$ 12 mil, segundo o advogado da empresa. O momento em que a mulher pega as duas sacolas com as notas e inicia o incêndio foi re",
-    "link": "https://g1.globo.com/go/goias/noticia/2026/12/05/funcionaria-que-causou-incendio-em-loterica-ateou-fogo-a-malotes-com-cerca-de-r-12-mil-diz-advogado.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/V0GLmVOxs7v8X4TWctAHHpMIa9I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/d/H2zufOQJWTu16yCnO5wg/copia-de-copia-de-padrao-foto-g1-goias-2026-12-04t141012.552.jpg",
-    "data": "2026-12-05T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Comprou celular? Como migrar os dados do antigo para o novo smartphone",
-    "resumo": "Pessoa usando um smartphone Jéshoots/Pexels Aproveitou as ofertas de Black Friday, comprou um um celular e precisa transferir os dados para o novo aparelho? O processo costuma ser bastante direto. 📲 O Guia de Compras separou as dicas de como fazer essa migração seguindo informações fornecidas pela Apple e pelo Google. ⚠️ Apesar de tanto ",
-    "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/comprou-celular-como-migrar-os-dados-do-antigo-para-o-novo-smartphone.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/clfGOTtNWtXT4L9bUyCDjoDXN0A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/L/F/h4KQhLSAmDA2wG3rkJ2Q/pexels-jeshoots-116157.jpg",
-    "data": "2026-12-05T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Privatização, empréstimo, imóveis e venda de carteiras: relembre as saídas pensadas para salvar o BRB",
-    "resumo": "Sede do Banco de Brasília (BRB), na capital TV Globo O Banco de Brasília (BRB) atravessa a maior crise de sua história após as revelações sobre as operações com o Banco Master. Desde que o caso veio à tona, diferentes alternativas foram apresentadas para tentar recuperar a instituição (veja os detalhes abaixo). Até agora, nenhuma delas fo",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/privatizacao-emprestimo-imoveis-e-venda-de-carteiras-relembre-as-saidas-pensadas-para-salvar-o-brb.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Pz61yTXevqlokegdvW8p2o1QHUM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/K/dA9yytTTKtFl3XQdZZqA/f0753-lu-operacao-brb-18112025-frame-41964.jpeg",
-    "data": "2026-12-05T05:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Fire breaks out in Chinese traffic tunnel, kills 26",
@@ -99,15 +207,6 @@
     "data": "2026-12-05T04:33:57.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Trump anuncia Michael Waltz como novo porta-voz da Casa Branca a partir de janeiro de 2027",
-    "resumo": "Deputado Michael Waltz discursa durante convenção nacional republicana, em julho de 2024. REUTERS/Mike Segar/File Photo O presidente dos Estados Unidos, Donald Trump, anunciou neste sábado (5), que Michael Waltz, atual embaixador americano na Organização das Nações Unidas (ONU), assumirá o cargo de porta-voz da Casa Branca em 1º de janeir",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/05/trump-anuncia-michael-waltz-como-novo-porta-voz-da-casa-branca-a-partir-de-janeiro-de-2027.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/riMdgEtVGBl_qo3-h-Cc9aEsxIU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/4/A/tXMMCgQRS8xpecrcMaGw/2024-11-12t002444z-1276354277-rc2dx8abcjh8-rtrmadp-3-usa-trump-waltz.jpg",
-    "data": "2026-12-05T04:19:59.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
@@ -115,51 +214,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-05T04:16:28.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Brasília (DF): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "resumo": "Previsão do tempo hoje em Brasília g1 A previsão do tempo para este sábado (5) para Brasília (DF) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 29ºC e as mínimas de 19ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tarde, sol, pancadas de chuva e trov",
-    "link": "https://g1.globo.com/df/distrito-federal/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-brasilia-df-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zfLyiWfPraHp0eoVxQltuQDKpi4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/h/H0YIgbTFSZs3sQ5x7Wlw/previsao-tempo-bras-lia-20261205-011613.jpeg",
-    "data": "2026-12-05T04:16:23.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Goiânia (GO): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "resumo": "Previsão do tempo hoje em Goiânia g1 A previsão do tempo para este sábado (5) para Goiânia (GO) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 31ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No período da tarde, sol, pan",
-    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-goiania-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/0Q__z2CyS1VzDaynDRgrv1bZCaY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/o/E5GXJrSWyU3BqhBdYClg/previsao-tempo-goi-nia-20261205-011555.jpeg",
-    "data": "2026-12-05T04:16:07.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Aparecida de Goiânia (GO): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "resumo": "Previsão do tempo hoje em Aparecida de Goiânia g1 A previsão do tempo para este sábado (5) para Aparecida de Goiânia (GO) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 30ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No ",
-    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-aparecida-de-goiania-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/QpicaiURPBJIrB3zj9Qn-PaNPSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/m/MoukfSQAexljX9QTRicw/previsao-tempo-aparecida-de-goi-nia-20261205-011539.jpeg",
-    "data": "2026-12-05T04:15:49.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Cuiabá (MT): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "resumo": "Previsão do tempo hoje em Cuiabá g1 A previsão do tempo para este sábado (5) para Cuiabá (MT) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 32ºC e as mínimas de 25ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol, pancadas de chuva e ",
-    "link": "https://g1.globo.com/mt/mato-grosso/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-cuiaba-mt-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Wcae2WzAxkbzHIeNk75oYrsXd9Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/V/iL7KScS6eb3hxKq41keg/previsao-tempo-cuiab-20261205-011522.jpeg",
-    "data": "2026-12-05T04:15:33.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Campo Grande (MS): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "resumo": "Previsão do tempo hoje em Campo Grande g1 A previsão do tempo para este sábado (5) para Campo Grande (MS) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 28ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No período da tarde",
-    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-campo-grande-ms-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/PtHz-s3f2Wd8AmDBERXQKZjTReU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/5/P8jj0sSSCAt7GM6CMw7Q/previsao-tempo-campo-grande-20261205-011506.jpeg",
-    "data": "2026-12-05T04:15:16.000Z"
   },
   {
     "categoria": "Internacional",
@@ -191,8 +245,8 @@
   {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
-    "titulo": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
-    "resumo": "Transcript shows Jensen Huang said &#039;I don&#039;t recall&#039; and &#039;I don’t know&#039; at least 200 times during closed-door testimony.",
+    "titulo": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+    "resumo": "Transcript shows Jensen Huang had a &#039;wilful blindness&#039;, according to the chair of the House Foreign Affairs Committee.",
     "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-05T03:48:59.000Z"
@@ -209,7 +263,7 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "titulo": "Huang said 'I do not recall' 138 times in closed-door testimony",
     "resumo": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
@@ -255,7 +309,7 @@
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-    "resumo": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province&#039;s chief minister says.",
+    "resumo": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
     "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-05T03:10:28.000Z"
@@ -270,8 +324,8 @@
     "data": "2026-12-05T03:04:37.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
+    "categoria": "Economia",
+    "fonte": "BBC Business",
     "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
     "resumo": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
@@ -335,15 +389,6 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "The National | Ottawa threatens to fight back after cyberattack",
-    "resumo": "Dec. 4, 2026 | The federal government weighs striking back after a serious cyberattack. U.S. President Donald Trump tempers his support for embattled Nvidia CEO Jensen Huang. And, ICE agents detain a Canadian streamer after a reckless stunt.",
-    "link": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/fa41acba-338b-4f02-a1c8-b6ff2d308f11,1793794144270/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
-    "data": "2026-12-05T02:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
     "titulo": "Amber Alert ended after 2 girls last seen in Hamilton, Ont., found",
     "resumo": "An Amber Alert issued on Friday for two girls last seen in Hamilton, Ont. has ended after the two girls were located safely, according to Hamilton police.",
     "link": "https://www.cbc.ca/news/canada/toronto/opp-amber-alert-december-9.7449322?cmp=rss",
@@ -387,24 +432,6 @@
     "data": "2026-12-05T01:24:56.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-    "resumo": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
-    "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T01:21:19.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
-    "resumo": "Accounts have been cropping up on social media of a \"mystery illness\" with flu-like symptoms that isn't the flu or COVID-19. But experts say the culprit isn't a new virus, but probably just existing viruses circulating right now.",
-    "link": "https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/f3e0de07-1eab-4e53-99de-154c13d2e3ee,1796423364759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C1000%2C562%29%3B",
-    "data": "2026-12-05T00:55:17.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Man Charged in Shooting of Indiana Cleaning Woman Pleads Guilty",
@@ -421,6 +448,15 @@
     "link": "https://www.cbc.ca/news/politics/cyber-attack-immigration-refugees-citizenship-canada-9.7449183?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/26d0f3e8-715c-4da0-9a54-a14ee81bba67,1796426919840/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C229%2C4370%2C2458%29%3B",
     "data": "2026-12-05T00:48:14.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Alberta man sentenced after accidentally shooting 6-year-old son while hunting",
+    "resumo": "Nearly three years after Brandon Darling accidentally shot his son in the head while hunting coyotes, a judge has granted him a conditional discharge and two years of probation. The boy is now in a wheelchair dealing with severe brain injuries.",
+    "link": "https://www.cbc.ca/news/canada/calgary/alberta-man-accidentally-shoots-son-9.7449221?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/58d9973e-5463-4be2-9a04-7d273c99a5da,1780598360409/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1%2C7008%2C3942%29%3B",
+    "data": "2026-12-05T00:34:37.000Z"
   },
   {
     "categoria": "Brasil",
@@ -450,15 +486,6 @@
     "data": "2026-12-05T00:04:03.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-    "resumo": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T00:00:00.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Vigilante é morto por PM após ser rendido por homem armado em SP",
@@ -475,15 +502,6 @@
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
     "imagem": null,
     "data": "2026-12-04T23:51:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-    "resumo": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
-    "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-04T23:47:16.000Z"
   },
   {
     "categoria": "Canadá",
@@ -1132,15 +1150,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
     "data": "2026-12-03T00:52:38.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-    "resumo": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
-    "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6332/live/6ef63660-eeef-11f1-99b6-a35a62fa4264.jpg",
-    "data": "2026-12-03T00:31:07.000Z"
   },
   {
     "categoria": "Ciência",
