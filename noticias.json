@@ -1,5 +1,95 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+    "resumo": "Source at Al-Shifa Hospital says at least four people killed in air strike on a residential building in Gaza City.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T06:17:58.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mulher encontra cheque de R$ 500 mil na rua e mobiliza família para devolver dinheiro no Paraná: 'Fiquei rica por dois dias', brinca",
+    "resumo": "Mulher encontra cheque de R$ 500 mil na rua e mobiliza família para devolvê-lo Elza Fernandes encontrou, na calçada da Rua Pio XXI, no Centro de Londrina, no Norte do Paraná, um cheque no valor de R$ 500 mil, e não descansou até encontrar o dono do dinheiro e fazer a devolução. Ela contou à RPC, afiliada da TV Globo no Paraná, que primeir",
+    "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/06/mulher-encontra-cheque-de-r-500-mil-na-rua-e-mobiliza-familia-para-devolver-dinheiro-no-parana-fiquei-rica-por-dois-dias-brinca.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/qqOV4hIk2G_Oid7CVPs7fjTZ_Xk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/T/xj3sJcTsWYbB1oUAuWeQ/elza-cheque-perdido.png",
+    "data": "2026-12-06T06:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cansado de robôs te ligando? Saiba como fazer seu celular atender sozinho e filtrar chamadas",
+    "resumo": "Que tal atender ao telefone sem precisar atender? Hoje em dia, usamos o celular para tudo — menos para atender ligações. Na maioria das vezes, é golpe ou alguém ligando por engano. Mas dá para atender as ligações sem precisar atender, pelo menos nos smartphones mais recentes da Apple e da Samsung. Os aparelhos utilizam recursos de intelig",
+    "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/cansado-de-robos-te-ligando-saiba-como-fazer-seu-celular-atender-sozinho-e-filtrar-chamadas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/RPbQIOHM8vRo8r5J3GcgKeKlN50=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/u/ILQHDaTV6cCNlYiqbDuQ/image.jpg",
+    "data": "2026-12-06T06:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Menina haitiana que conseguiu cirurgia de fissura pelo SUS aos 4 anos foi entregue à tutora ainda bebê",
+    "resumo": "Menina do Haiti encontra tratamento em Campinas para corrigir fissura labial Aos quase 5 anos, Miscarline chegou ao Brasil para tratar uma fissura bilateral nos lábios e no céu da boca. A menina haitiana passou por uma cirurgia gratuita pelo SUS no Hospital Sobrapar, em Campinas (SP), mas a história dela com a tutora, Anne Hume, começou q",
+    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/menina-haitiana-que-conseguiu-cirurgia-de-fissura-pelo-sus-aos-4-anos-foi-entregue-a-tutora-ainda-bebe.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/IaAvulY3HDMTHLp7jS5K3t5kMfw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/9/qBRALBQmen3UYS4bRLBg/annie.png",
+    "data": "2026-12-06T06:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "China tenta proibir que pessoas se apaixonem por robôs",
+    "resumo": "'Terceirizar' a vida para a IA pode ser um problema? A China propôs novas regras para impedir que pessoas se apaixonem por robôs. De acordo com as propostas do Ministério da Indústria e Tecnologia da Informação (MIIT, na sigla em inglês), que buscam conter o que o órgão chama de \"acompanhamento emocional excessivo\", os robôs humanoides te",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/hDfkBoHahYT5k2Hzgt6CT-Qtqp4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/A/PF6yLaSLGr1XCpAGuBsg/afp-20260630-b8rq4ad-v1-highres-chinatechnologyrobotics.jpg",
+    "data": "2026-12-06T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Como funciona a lei no Ceará que proíbe ultraprocessados em escolas, similar a projeto aprovado no Senado",
+    "resumo": "Ultraprocessados nas escolas: Ceará já tem lei que proíbe a venda A Comissão de Assuntos Sociais (CAS) do Senado Federal aprovou na quarta-feira (2) um projeto de lei (PL) que proíbe a venda de alimentos ultraprocessados, como refrigerantes, salgadinhos e biscoitos recheados, nas cantinas de escolas públicas e privadas de todo o país. O C",
+    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/como-funciona-a-lei-no-ceara-que-proibe-ultraprocessados-em-escolas-similar-a-projeto-aprovado-no-senado.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/xIorBfvCSrsjK0KmDx78OmT2cV0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/k/YEiLinRy6ZMusheIUPow/prato-comida-merenda-escolar.jpg",
+    "data": "2026-12-06T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Polícia investiga como latrocínio caso de enfermeira achada morta ao lado de carro queimado; veja o que se sabe",
+    "resumo": "Polícia investiga como latrocínio caso de enfermeira achada morta em São Joaquim da Barra A Polícia Civil de São Joaquim da Barra (SP) investiga inicialmente como latrocínio, roubo seguido de morte, o caso da enfermeira encontrada morta e com o corpo parcialmente queimado ao lado do carro esta semana em São Joaquim da Barra (SP). De acord",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/06/policia-investiga-como-latrocinio-caso-de-enfermeira-achada-morta-ao-lado-de-carro-queimado-veja-o-que-se-sabe.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/2bc7S20SsXwOzd8HXjUlz4GK6Co=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/u/w4BxZYSSG2rs8ZCcU0DA/gislaina-manduruca-enfermeira.jpg",
+    "data": "2026-12-06T06:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+    "resumo": "Nvidia anuncia volta de Jensen Huang ao comando da empresa A Nvidia é uma das empresas de tecnologia mais influentes do mundo. Ela fornece os microchips e a tecnologia de computação responsáveis pelo boom da inteligência artificial (IA). Seu CEO (diretor-executivo), Jensen Huang, passou a ser uma das figuras mais conhecidas do setor de te",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/kezQz-7wC4LzsoghkEJ7vYjTlm0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/7/4/8AGdpST3uRBYQFKTfPuA/2025-10-28t100019z-1226650128-rc2z28a7uakr-rtrmadp-3-nvidia-developers.jpg",
+    "data": "2026-12-06T06:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+    "resumo": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T05:48:16.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+    "resumo": "At least one dead and three others missing, the national emergency services say.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T05:45:29.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "DF tem a 2ª maior taxa de elucidação de homicídios do país; entenda como funciona o trabalho de investigação",
@@ -43,69 +133,6 @@
     "link": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/cuidados/aparador-de-pelos-como-escolher-um-modelo-que-nao-machuca-a-pele.ghtml",
     "imagem": "https://s2-g1.glbimg.com/QkSZAJGyECBNAyaSx_uEQ8VGSmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Q/zdFR4qRWKBl7bRrlTA8Q/pexels-danielcosma-34702982.jpg",
     "data": "2026-12-06T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "De escravizada a dona de fortuna: conheça a história de Plácida de Passos",
-    "resumo": "Conheça Plácida de Passos, que foi escravizada e construiu patrimônio após ser libertada Após ser liberta das amarras da escravidão no início do século XIX, Plácida Passos conseguiu construir sua independência financeira, adquirindo ouro e casas, e prestígio por meio do próprio trabalho na região de Anicuns, no sertão de Goiás, durante o ",
-    "link": "https://g1.globo.com/go/goias/noticia/2026/12/06/de-escravizada-a-dona-de-fortuna-conheca-a-historia-de-placida-de-passos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/osdgQ-k3SbERpHFMn0wMHrU5we0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/N/4lABpuStGxYugX1hQs5w/imagens-g1-33-.png",
-    "data": "2026-12-06T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Fundação Casa: internações de adolescentes caem 50% em 10 anos",
-    "resumo": "Meninos atendidos pela Fundação Casa em Sorocaba (SP) assistindo televisão Fabrício Rocha/g1 O número de entradas na Fundação Casa em São Paulo caiu 51,2% entre 2016 e 2025. Há dez anos, a instituição registrou 21.294 ingressos de adolescentes. Em 2025, foram 10.389. Os dados fazem parte de um levantamento realizado pelo g1 com informaçõe",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/fundacao-casa-internacoes-de-adolescentes-caem-50percent-em-10-anos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/e_Ob6KpnbmxXY1a2ueEuGVZ1-AY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/6/i4rwd4RliqKssIHiKvoQ/lucas-arone-2026-01-29t095217.637.png",
-    "data": "2026-12-06T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Como nasce um navio? Rotina inclui mais de 500 trabalhadores no RS e tem prazo de até cinco anos",
-    "resumo": "Como é a rotina de 500 trabalhadores para construir 13 navios em Rio Grande No Sul do Rio Grande do Sul, mais de 500 trabalhadores atuam na construção de 13 navios no Estaleiro Rio Grande. As embarcações foram contratadas pela Transpetro e têm prazo de conclusão de até cinco anos. A rotina no local exige protocolos rígidos de segurança. P",
-    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/06/como-nasce-um-navio-rotina-inclui-mais-de-500-trabalhadores-no-rs-e-tem-prazo-de-ate-cinco-anos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Hdmih9m9ddZQIErypKR6IQEkW3Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/E/zgAImsTymtZDQdKpjWww/g1-2026-12-03t201421.074.jpg",
-    "data": "2026-12-06T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Brasília (DF): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-    "resumo": "Previsão do tempo hoje em Brasília g1 A previsão do tempo para este domingo (6) para Brasília (DF) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 29ºC e as mínimas de 20ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol, pancadas de chu",
-    "link": "https://g1.globo.com/df/distrito-federal/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-brasilia-df-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/q_TmbU0kGb3NBqTl7Vo0bEtJdZk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/x/Z2XCrjSKSDpUENdbzNDg/previsao-tempo-bras-lia-20261206-011755.jpeg",
-    "data": "2026-12-06T04:18:11.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Goiânia (GO): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "resumo": "Previsão do tempo hoje em Goiânia g1 A previsão do tempo para este domingo (6) para Goiânia (GO) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 29ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tarde, sol, pancadas de chuva e trovo",
-    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-goiania-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/vFSFEWCFZyHBySqx-Joq1un3gQk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/u/RKniUkTzK9FYObAf33Sw/previsao-tempo-goi-nia-20261206-011724.jpeg",
-    "data": "2026-12-06T04:17:50.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Aparecida de Goiânia (GO): sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-    "resumo": "Previsão do tempo hoje em Aparecida de Goiânia g1 A previsão do tempo para este domingo (6) para Aparecida de Goiânia (GO) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 30ºC e as mínimas de 21ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovo",
-    "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-aparecida-de-goiania-go-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zIP0AROcvFrIop9638AVXeqH0G4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/A/xPTwULRXGAahV8aiAwNA/previsao-tempo-aparecida-de-goi-nia-20261206-011708.jpeg",
-    "data": "2026-12-06T04:17:18.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Cuiabá (MT): sol com algumas nuvens; chove rápido durante o dia e à noite",
-    "resumo": "Previsão do tempo hoje em Cuiabá g1 A previsão do tempo para este domingo (6) para Cuiabá (MT) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 34ºC e as mínimas de 24ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No período da tarde, sol, panc",
-    "link": "https://g1.globo.com/mt/mato-grosso/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-cuiaba-mt-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/XrKjpZbs49TsEbZ7sDj_WP-zqWI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/r/LTmW7gQqyW71WnpiNHfw/previsao-tempo-cuiab-20261206-011642.jpeg",
-    "data": "2026-12-06T04:17:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -297,15 +324,6 @@
     "data": "2026-12-06T00:28:49.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Cars swept away as floods devastate Portugal’s Azores",
-    "resumo": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T00:21:19.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
@@ -315,15 +333,6 @@
     "data": "2026-12-06T00:04:45.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
-    "resumo": "Top diplomats from six countries meet in Doha and call for intensified diplomacy to de-escalate tensions, Riyadh says.",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T00:00:00.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
@@ -331,15 +340,6 @@
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
     "imagem": null,
     "data": "2026-12-05T23:54:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
-    "resumo": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T23:47:47.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -747,6 +747,15 @@
     "data": "2026-12-05T14:10:00.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials",
+    "resumo": "Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project and took dozens of hostages, including foreign nationals, authorities said on Saturday. It's the latest setback to the South Asian nation's efforts to seek international investments in the volatile region.",
+    "link": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/16b63aff-3cfd-4e88-9b8b-75fb20c64b2b,1796480065897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C1480%2C832%29%3B",
+    "data": "2026-12-05T14:01:18.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Por que o incêndio em centro nuclear russo preocupa especialistas",
@@ -808,15 +817,6 @@
     "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F39%2Fd0d90aac4db09cd8eea4359bb512%2Fsimbarashe-steyn-kundizeza-credit-seth-avusuglo-2.JPG",
     "data": "2026-12-05T12:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "A year into Alberta limiting transgender athletes, there have been no eligibility challenges",
-    "resumo": "Alberta’s new rules prohibit the participation of transgender women and girls older than 12 in women’s amateur sports divisions. To fans of the law, the absence of complaints means the rules are working. But to some athletes, the loss of community has been devastating.",
-    "link": "https://www.cbc.ca/news/canada/calgary/alberta-law-limiting-transgender-athletes-9.7445128?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/f7cf77f0-7288-4cf3-a414-5adecdcf7463,1796326716135/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-05T11:00:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -916,6 +916,15 @@
     "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
     "data": "2026-12-05T06:05:38.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/f3e0de07-1eab-4e53-99de-154c13d2e3ee,1796423364759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C35%2C1000%2C562%29%3B",
+    "data": "2026-12-05T06:02:12.000Z"
   },
   {
     "categoria": "Ciência",
@@ -1186,15 +1195,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
     "imagem": null,
     "data": "2026-12-01T12:56:20.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Why more businesses are offering seniors' deals to people aged 50-plus",
-    "resumo": "Seems like seniors' discounts and specials are everywhere these days. But you may have noticed a change in who exactly they are targeting. When did 50 become a senior?",
-    "link": "https://www.cbc.ca/news/canada/seniors-discounts-offers-marketing-9.7442190?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/2e884c04-68ae-4b49-b709-c9432e5f741a,1796066653787/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C378%2C4032%2C2268%29%3B",
-    "data": "2026-12-01T09:00:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
