@@ -1,12 +1,210 @@
 [
   {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Here’s the latest.",
+    "resumo": "His planned departure will end nearly half a century in Congress and clear the way for a major contest for a rare open Senate seat in New York.",
+    "link": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
+    "imagem": null,
+    "data": "2026-12-06T17:16:14.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "A skyscraper in Saudi Arabia&apos;s capital is hit in attack claimed by Iran-backed Houthis",
+    "resumo": "A skyscraper in Saudi Arabia&apos;s capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
+    "data": "2026-12-06T17:13:38.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Trepadeiras transformam muros e quintais; veja como escolher e cuidar das plantas",
-    "resumo": "Especialista ensina dicas para cultivar e cuidar de plantas trepadeiras no jardim 🌺Elas sobem por muros, cobrem pergolados e dão cor a quintais e varandas. As trepadeiras ornamentais têm conquistado espaço em casas que buscam um ambiente mais verde. E não é preciso ter um jardim amplo para cultivar uma dessas plantas, conforme explica um",
-    "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/06/trepadeiras-transformam-muros-e-quintais-veja-como-escolher-e-cuidar-das-plantas.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zWrFGCnTsb4glN3raFTC1jOi2D4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/p/Gx2wu4TBCHQLHHCfVdQg/whatsapp-image-2026-11-27-at-20.38.48.jpeg",
-    "data": "2026-12-06T16:22:39.000Z"
+    "titulo": "Carro pega fogo após batida com moto e deixa dois feridos em Santa Isabel",
+    "resumo": "Mulher e criança ficam feridas após batida entre dois carros em Itaquaquecetuba Um carro pegou fogo após uma batida frontal com uma motocicleta na Rodovia Vereador Albino Rodrigues Neves, em Santa Isabel, neste sábado (5). O motociclista sofreu fraturas nas pernas e ferimentos na cabeça. Imagens registradas no local mostram o automóvel to",
+    "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/06/carro-pega-fogo-apos-batida-com-moto-e-deixa-dois-feridos-em-santa-isabel.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/wv6ixaeqRUtld6JRyslU7Edt3io=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/n/Y36FiNTseSOttTQlUcWw/marli-dos-reis-2-.jpeg",
+    "data": "2026-12-06T17:09:10.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ataque a tiros em praça deixa um homem morto e três feridos na Zona Norte de SP",
+    "resumo": "Um homem de 22 anos morreu e outras três pessoas ficaram feridas após um ataque a tiros na madrugada deste sábado (5), na Rua Urupeva, na Vila Penteado, Zona Norte de São Paulo. Segundo o boletim de ocorrência, as vítimas estavam em uma praça quando foram baleadas pelo garupa de uma motocicleta. Policiais militares foram acionados para at",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/ataque-a-tiros-em-praca-deixa-um-homem-morto-e-tres-feridos-na-zona-norte-de-sp.ghtml",
+    "imagem": null,
+    "data": "2026-12-06T17:08:29.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Homem é preso suspeito de perseguir, bater em moto e tentar atropelar ex-companheira em Manaus",
+    "resumo": "Delegacia da mulher da Zona Norte de Manaus Divulgação Um homem, de 44 anos, foi preso suspeito de tentar matar a ex-companheira, de 42 anos, por feminicídio em Manaus, no sábado (5). A ordem de prisão preventiva foi cumprida pela Polícia Civil, por meio da Delegacia Especializada em Crimes contra a Mulher (DECCM), no bairro Flores, na Zo",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/06/homem-e-preso-suspeito-de-perseguir-bater-em-moto-e-tentar-atropelar-ex-companheira-em-manaus.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/LUCKTcCmm87ln3KDmRdCh64l3dA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/U/PoRjBsS1ydQTBljpaFWA/design-sem-nome-34-.png",
+    "data": "2026-12-06T17:08:22.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cheia no Pantanal de MS transforma estrada em rio e obriga ribeirinhos a trocar carros por barcos",
+    "resumo": "Cheia no Pantanal de MS transforma estrada em rio e obriga ribeirinhos a trocar carros por A cheia do Rio Miranda transformou estradas em rios no povoado de Salobra, no Pantanal de Mato Grosso do Sul. Com o nível do rio acima de 7 metros, ribeirinhos precisaram mudar a rotina e passaram a usar barcos para chegar às próprias casas. Neste s",
+    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/cheia-no-pantanal-de-ms-transforma-estrada-em-rio-e-obriga-ribeirinhos-a-trocar-carros-por-barcos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/sAIz-We4SjzGjVuFW9vTEkL1E3Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/V/KM1sUkQPuhuSGw66f0sg/design-sem-nome-2026-12-06t130046.749.jpg",
+    "data": "2026-12-06T17:06:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Assistir a filhotes por horas ao vivo pode acalmar o cérebro",
+    "resumo": "Transmissões monótonas na internet viram uma febre. Segundo neurologista, esta pode ser uma ferramenta contra estresse e depressão, em oposição aos vídeos curtos no TikTok.",
+    "link": "https://www.dw.com/pt-br/assistir-a-filhotes-por-horas-ao-vivo-pode-acalmar-o-cérebro/a-80153604?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-06T17:05:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Três motociclistas morrem após acidentes de trânsito em Sergipe",
+    "resumo": "Viatura do IML de Sergipe g1 Três motociclistas morreram após acidentes de trânsito em Nossa Senhora do Socorro, Poço Redondo e Nossa Senhora Aparecida, na noite deste sábado (5). Em Socorro, o motociclista morreu após colidir na traseira de uma carreta parada na Avenida Panamá, no conjunto Parque dos Faróis. Segundo a Polícia Militar, o ",
+    "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/06/acidentes-de-transito-em-sergipe-fim-de-semana.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/JOzU6QX8ZIImqyXj_BJZKOITF-M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/B/n/AFOu8pQW2zNJNEM5d2bw/whatsapp-image-2023-09-11-at-17.06.44.jpeg",
+    "data": "2026-12-06T17:04:44.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Dois morrem e pelo menos quatro ficam feridos em tiroteio durante festa em Antas; prefeitura cancela programação e decreta luto",
+    "resumo": "Festa de Dezembro, em Antas, na Bahia Redes Sociais Duas pessoas morreram e pelo menos quatro pessoas ficaram feridas após um tiroteio registrado na madrugada deste domingo (6), durante a tradicional Festa de Dezembro de Antas, no nordeste da Bahia. Os mortos foram identificadas como Marcos Iure Santana Oliveira, de 20 anos, e Douglas Alv",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/06/dois-morrem-e-pelo-menos-quatro-ficam-feridos-em-tiroteio-durante-festa-em-antas-prefeitura-cancela-programacao-e-decreta-luto.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/6vWPAemGW-9BX3l4bKuoA1qAoZ0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/D/y6rFTvQLCEjpePFvdpjA/imagem-1200x800-melhorada-2-1-.jpg",
+    "data": "2026-12-06T17:03:53.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "O que se sabe sobre o caso do homem que quebrou as pernas e se arrastou com faca atrás da ex em Barrinha, SP",
+    "resumo": "Mulher registrou 15 boletins contra ex flagrado ao tentar matá-la dentro de casa em SP O homem que invadiu a casa da ex-mulher e a ameaçou com uma faca em Barrinha (SP), na região de Ribeirão Preto, tinha saído da cadeia quatro dias antes e estava proibido de se aproximar dela por uma medida protetiva. Valdemir Alex Bahr, de 45 anos, foi ",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/06/o-que-se-sabe-sobre-o-caso-do-homem-que-quebrou-as-pernas-e-se-arrastou-com-faca-atras-da-ex-em-barrinha-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/LsqjD4hmao5TbXH00obOdeAjw7g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/H/DYZgweR6G963nW9MEmyg/design-sem-nome.png",
+    "data": "2026-12-06T17:01:24.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Motociclista morre em acidente com carro na BR-010",
+    "resumo": "Motociclista bate e morre na BR-010 Matheus Dias/TV Anhanguera Um motociclista morreu e três pessoas ficaram feridas em um acidente de trânsito na manhã deste domingo (6), na BR-010, entre Porto Nacional e Palmas, na região central do Tocantins. 📱 Clique aqui para seguir o canal do g1 TO no WhatsApp A reportagem da TV Anhanguera esteve n",
+    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/motociclista-morre-em-acidente-com-carro-na-br-010.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/dewZBZTdnMes2NKszgvLP8MKnSM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/p/cAXvYdRpKFEuOuGuYTAQ/foto-e-montagem-vertical-2026-12-06t134923.911.jpg",
+    "data": "2026-12-06T16:55:35.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Polícia investiga denúncia de estupro em corrida por aplicativo em João Pessoa; vítima foi encontrada morta",
+    "resumo": "Deam João Pessoa Reprodução/Secom-PB A Polícia Civil da Paraíba investiga uma denúncia de estupro contra uma jovem de 19 anos durante uma corrida por aplicativo, em João Pessoa. Segundo a polícia, a jovem relatou ter sido violentada pelo motorista do veículo na madrugada do dia 22 de novembro. Ela foi encontrada morta na manhã deste domin",
+    "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/06/policia-investiga-denuncia-de-estupro-em-corrida-por-aplicativo-em-joao-pessoa-vitima-foi-encontrada-morta.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/09Nba4rb_ZV2NlS7sAiyAISnnN8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/v/7BrN7ES0eoAUKmhyr4WQ/delegacia-da-mulher-joao-pessoa-1-3.webp",
+    "data": "2026-12-06T16:54:51.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "ABC do Glória celebrará Natal com 400 pessoas em Uberlândia; veja como doar",
+    "resumo": "Ao menos 400 pessoas devem particpar dessa edição de Natal ABC do Glória/Divulgação O Natal está próximo e a instituição do ABC Glória celebrará uma festa com aproximadamente 400 pessoas em 12 de dezembro, no bairro Élisson Prieto, antigo Glória, em Uberlândia. O evento terá apresentações culturais, brincadeiras, alimentação e distribuiçã",
+    "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/06/abc-do-gloria-celebrara-natal-com-400-pessoas-em-uberlandia-veja-como-doar.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/0encY7XVzLgW1Ywu8rC7RTRS1C4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/u/t6zikGSASKfovJfG6vuA/jl-midia-26-.png",
+    "data": "2026-12-06T16:51:40.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US Senator Chuck Schumer announces his retirement in 2029",
+    "resumo": "The Democrat from New York was elected as majority leader last week despite a challenge from the progressive wing.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T16:49:47.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Homem é preso suspeito de usar terreno baldio para espiar mulheres em banheiros de casas em Campo Grande",
+    "resumo": "Homem foi preso carregando um canivete e preservativos Reprodução Um homem de 52 anos, suspeito de usar um terreno baldio para espiar mulheres nos banheiros de casas vizinhas, foi preso na noite deste sábado (5), no bairro Nova Lima, em Campo Grande. O caso veio à tona após uma moradora denunciar uma tentativa de violência sexual. Segundo",
+    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/06/homem-e-preso-suspeito-de-usar-terreno-baldio-para-espiar-mulheres-em-banheiros-de-casas-em-campo-grande.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/DqYkzTeQ9fJNmW530aPwE1dOMaQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/f/rn16IzSamNOvezAaRaFQ/gcm.png",
+    "data": "2026-12-06T16:49:31.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Iran says women can ride motorcycles - but only if they wear a hijab",
+    "resumo": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+    "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg",
+    "data": "2026-12-06T16:45:42.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "resumo": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg",
+    "data": "2026-12-06T16:45:33.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Rio Claro abre processo seletivo com salários de até R$ 3,1 mil",
+    "resumo": "A Prefeitura de Rio Claro (RJ) abriu processo seletivo simplificado para formar cadastro reserva em cargos de níveis médio, técnico e superior. Os salários iniciais variam de R$ 2.178,91 a R$ 3.170,03, com jornadas de 18 a 40 horas semanais. Segundo o edital, as oportunidades de níveis médio e técnico são para auxiliar administrativo, sec",
+    "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/06/rio-claro-abre-processo-seletivo-com-salarios-de-ate-r-31-mil.ghtml",
+    "imagem": null,
+    "data": "2026-12-06T16:43:39.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Commission says Manchester City officials misled inquiry into club finances",
+    "resumo": "Premier League releases commission&#039;s full decision weeks after club found guilty of 114 breaches of financial rules.",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T16:43:23.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
+    "resumo": "With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”",
+    "link": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-lutnick-01-tbmc/06dc-lutnick-01-tbmc-mediumSquareAt3X.jpg",
+    "data": "2026-12-06T16:41:43.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran’s ski resort where you can hit the slopes before work",
+    "resumo": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T16:40:45.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+    "resumo": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T16:35:09.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "One killed, 28 wounded in Somalia clashes",
+    "resumo": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+    "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T16:31:45.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -16,24 +214,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-12-06T16:21:15.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mulher trans esfaqueia maqueiro durante tentativa de roubo e é presa em Boa Vista",
-    "resumo": "Caso foi registrado no 5º DP, onde funciona a Central de Flagrantes da Polícia Civil de Roraima Samantha Rufino/g1 RR/Arquivo Uma mulher trans, de 38 anos foi presa após esfaquear um maqueiro, de 33 anos, no rosto e na cabeça durante uma tentativa de roubo neste domingo (6). O crime aconteceu no bairro Senador Hélio Campos, na zona Oeste ",
-    "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/06/mulher-trans-esfaqueia-maqueiro-durante-tentativa-de-roubo-e-e-presa-em-boa-vista.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/JM-Gtdg_ySOhn6fnniHMWE6Zh68=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/N/0/3vBcAIRqaRyck18BP4dg/5dp-rr.jpeg",
-    "data": "2026-12-06T16:19:32.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Barbeiro é morto a tiros em praça da Serra",
-    "resumo": "Lucas Venturini Soares, de 26 anos, foi morto a tiros na praça do bairro Parque Residencial Nova Almeida, na Serra, Espírito Santo Reprodução/Rede social Um barbeiro de 26 anos foi morto a tiros em uma praça do bairro Parque Residencial Nova Almeida, na Serra, na Grande Vitória, na tarde deste sábado (5). Segundo testemunhas, Lucas Ventur",
-    "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/06/barbeiro-e-morto-a-tiros-em-praca-da-serra.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/iYDiBI3Cuyaq9K4xAm7MulbETnY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/Z/cghgv4T060M0X1Yhy05A/thumb-fotos-2026-12-06t131132.072.jpg",
-    "data": "2026-12-06T16:18:27.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -54,58 +234,22 @@
     "data": "2026-12-06T16:17:30.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Casal denuncia agressão e homofobia durante show de Lauana Prado em BH",
-    "resumo": "Casal denuncia ter sido vítimas de agressões físicas e homofobia durante show de Lauana Prado, em Belo Horizonte Imagens cedidas ao g1 O influenciador digital Adriano Lemos e o companheiro, Ramon Romeiro, denunciam ter sido vítimas de agressões físicas e homofobia durante um show da cantora Lauana Prado, na Casa Vereda, em Belo Horizonte.",
-    "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/06/casal-denuncia-agressao-e-homofobia-durante-show-de-lauana-prado-em-bh.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/quF6-pkkxoKdOLkDk1fxXJ8ArOk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/o/iBVEHDSjWoS7r2uK59HA/homofobia-lauana-prado.jpg",
-    "data": "2026-12-06T16:13:36.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Homem de 46 anos é morto a facadas em frente a hotel no Acre",
-    "resumo": "Homem de 46 anos é morto a facadas em frente a hotel em Rio Branco Reprodução/Google Street View Um homem identificado como Odenilson da Silva Lima, de 46 anos, foi morto a facadas na madrugada deste domingo (6), em frente a um hotel na rua Floriano Peixoto, no Centro de Rio Branco. Segundo informações da Polícia Militar (PM-AC), em uma a",
-    "link": "https://g1.globo.com/ac/acre/noticia/2026/12/06/homem-de-46-anos-e-morto-a-facadas-em-frente-a-hotel-no-acre.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/at3jVobKpTbFZFWVXX3iFieo5xo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/E/i55frARdmzxt5ePYEfoA/midia-de-distribuicao-g1-2026-12-06t105713.266.png",
-    "data": "2026-12-06T16:09:11.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mega-Sena 3095: Quatro apostas de SC acertam a quina; veja valores",
-    "resumo": "Aposta do interior do Ceará ganha R$ 128 milhões na Mega-Sena Quatro apostas de Santa Catarina bateram na trave e acertaram cinco dos seis números sorteados no concurso 3095 da Mega-Sena realizado na manhã deste domingo (6). Os sortudos são das cidades de Aurora, Indaial, Mafra e São Bento do Sul. No estado, o maior prêmio foi para um bol",
-    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/06/mega-sena-3095-apostas-sc-acertam-veja-valores.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Wbem02m4t7a0h7eP9rLMqlht3qM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/E/u9w4EuSDqZaBVrANdUXA/g1-minimo-1421x850.jpg",
-    "data": "2026-12-06T16:07:51.000Z"
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "resumo": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4233/live/053047a0-f194-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-12-06T16:08:49.000Z"
   },
   {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
-    "titulo": "Renaming Santiago Peak and San Bernardino Forest a ‘Waste of Time’, Some Californians Say",
+    "titulo": "Trump’s Renaming of California Landmarks for John Wayne Is a ‘Waste of Time,’ Some Say",
     "resumo": "President Trump announced plans to rename two California landmarks for the actor after local officials voted to remove his name from an airport.",
     "link": "https://www.nytimes.com/2026/12/06/us/california-trump-john-wayne-renaming.html",
     "imagem": "https://static01.nyt.com/images/2023/07/18/multimedia/05nat-john-wayne/05nat-john-wayne-mediumSquareAt3X.jpg",
-    "data": "2026-12-06T16:07:29.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Lotofácil: 13 apostas do Paraná ficam a um número de ganhar prêmio milionário",
-    "resumo": "Lotofácil Millena Sartori/g1 13 apostas do Paraná ficaram a um número de ganhar o prêmio principal da Lotofácil sorteado neste domingo (6), no concurso 3847. Apenas um jogo brasileiro acertou os 15 números; feito em Vila Velha (ES), ele levou R$ 1.862.078,15. No Paraná, os apostadores acertaram apenas 14 das 15 dezenas sorteadas, e recebe",
-    "link": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/06/lotofacil-13-apostas-do-parana-ficam-a-um-numero-de-ganhar-premio-milionario.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/fPvta-58LbpHHNeXgycbePCBMBM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/j/EcF9kxQKqZYGbQu7ATgA/g1.jpg",
-    "data": "2026-12-06T16:07:14.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: NE2 de sábado, 5 de dezembro de 2025",
-    "resumo": "Assista aos vídeos do telejornal com as notícias de Pernambuco.",
-    "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-5-de-dezembro-de-2025.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/AeLBtHpPpnwkqTsaJ62DdMmK3tw=/s01.video.glbimg.com/deo/vi/04/19/15311904",
-    "data": "2026-12-06T16:07:04.000Z"
+    "data": "2026-12-06T16:07:30.000Z"
   },
   {
     "categoria": "Internacional",
@@ -117,40 +261,13 @@
     "data": "2026-12-06T16:06:46.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Here’s the latest.",
-    "resumo": "His planned departure will end nearly half a century in Congress and clear the way for a major contest for a rare open Senate seat in New York.",
-    "link": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Recordar TV resgata apresentação histórica de Belchior",
+    "resumo": "<p><strong>Um dos grandes nomes da música popular brasileira, o <a href=\"https://agenciabrasil.ebc.com.br/tags/belchior\" target=\"_blank\">cantor e compositor Belchior </a>é destaque da edição inédita do Recordar TV que a <a href=\"https://tvbrasil.ebc.com.br/\" target=\"_blank\">TV Brasil</a> exibe neste domingo (6), às 19h.</strong><img src=\"",
+    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-resgata-apresentacao-historica-de-belchior",
     "imagem": null,
-    "data": "2026-12-06T16:06:32.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
-    "resumo": "Jango (foto) assumiu a Presidência em meio a uma crise política, depois da renúncia de Jânio Quadros. Arquivo nacional via BBC Último presidente civil antes da ditadura que vigorou no Brasil entre 1964 e 1985, João Belchior Marques Goulart (1919-1976), o Jango, morreu há exatos 50 anos. Oficialmente, de infarto agudo do miocárdio. Para mu",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/f1ILxtgKj7Cm3ar1cPHm5Ysuab4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/w/OAJUJ7TueAY7vwBoOa4A/design-sem-nome-2026-12-06t125753.938.jpg",
-    "data": "2026-12-06T15:58:38.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Dos louvores na infância ao hip-hop, Afreekassia canta sobre identidade negra e recomeços",
-    "resumo": "A cantora e compositora Afreekassia começou sua carreira como DJ em Santos (SP) Divulgação A cantora e compositora Afreekassia, nome artístico de Cássia Sabino, começou sua relação com a música a partir de referências da cultura negra e de artistas como Erykah Badu, Jill Scott e Bahamadia. Após iniciar sua trajetória como DJ em Santos, no",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/06/dos-louvores-na-infancia-ao-hip-hop-afreekassia-canta-sobre-identidade-negra-e-recomecos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/fzUMrji-dlmV6nmRih5rDcUM6fk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/X/tNbIldRWKholfAbs2rKQ/afreekassia.jpg",
-    "data": "2026-12-06T15:58:17.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Homem é baleado pela Guarda Municipal após ameaçar clientes de bar com réplica de arma em Indaiatuba",
-    "resumo": "Homem é baleado pela Guarda Municipal após ameaçar clientes de bar com réplica de arma em Indaiatuba Comando Notícia Um homem foi baleado por agentes da Guarda Municipal na noite deste sábado (5), em Indaiatuba (SP), depois de ameaçar clientes de um bar com uma réplica de arma no Jardim Morada do Sol. A Guarda Municipal informou que receb",
-    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/homem-e-baleado-pela-guarda-municipal-apos-ameacar-clientes-de-bar-com-replica-de-arma-em-indaiatuba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/s8pOdsqyxH6Wx6iiHGRfAq5f1eg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/R/Sv6OGBQmSIEBY1IKXiuA/design-sem-nome-6-.png",
-    "data": "2026-12-06T15:56:01.000Z"
+    "data": "2026-12-06T16:01:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -160,15 +277,6 @@
     "link": "https://www.dw.com/pt-br/arqueóloga-diz-ter-encontrado-tumba-de-alexandre-o-grande/a-80153447?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-06T15:55:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Acidente entre motocicletas e animal na pista deixa três mortos e uma mulher gravemente ferida no Ceará",
-    "resumo": "Acidente entre motos deixa três mortos e uma pessoa ferida no Ceará Um acidente de trânsito envolvendo duas motocicletas e um animal que estava na pista deixou três pessoas mortas e uma mulher gravemente ferida na madrugada deste domingo (6), em Camocim, no litoral oeste do Ceará. Entre as vítimas está o policial militar Francisco Welling",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/acidente-entre-motocicletas-e-animal-na-pista-deixa-tres-mortos-e-uma-mulher-gravemente-ferida-no-ceara.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/SoExnpWS-tne7M9egoph-FKX3WU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/h/8GrVG1QvSlPcWB1by03w/acidente-camocim.jpg",
-    "data": "2026-12-06T15:54:05.000Z"
   },
   {
     "categoria": "Internacional",
@@ -298,21 +406,21 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "UK protesters demand more AI oversight",
-    "resumo": "Protesters in London have voiced concerns over how AI may be erasing jobs and eroding quality of life.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T14:12:52.000Z"
+    "fonte": "BBC News",
+    "titulo": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "resumo": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+    "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-06T14:08:35.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Former envoy to Yemen says US should be more involved",
-    "resumo": "Former US envoy to Yemen says the US should ‘play a more vigorous role’ in resolving the crisis.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T14:03:59.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Surprise marmot colony discovered on Vancouver Island",
+    "resumo": "Researchers were delighted to find an unexpected marmot colony, consisting of nine marmots, in the Strathcona region of Vancouver Island.",
+    "link": "https://www.cbc.ca/news/canada/british-columbia/marmot-vancouver-island-colony-9.7448407?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/7b995e70-293f-4be7-b9dc-fa41cc45cb3a,1796430159142/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C432%2C4608%2C2592%29%3B",
+    "data": "2026-12-06T14:00:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -325,39 +433,12 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Le Pen to meet Meloni: Can Europe’s far right unite?",
-    "resumo": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T13:56:54.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-    "resumo": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T13:40:49.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Ataque israelense mata chefe militar do Hamas em Gaza",
     "resumo": "Nafez Sabih, chefe das Brigadas Al-Qassam, é morto em ataque aéreo que atingiu prédio de apartamentos na cidade de Gaza.",
     "link": "https://www.dw.com/pt-br/ataque-israelense-mata-chefe-militar-do-hamas-em-gaza/a-80152855?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-06T13:32:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Tottenham Hotspur vs Arsenal LIVE – Premier League",
-    "resumo": "Follow updates from the north London derby, including the build-up, analysis and live text commentary of the game.",
-    "link": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T13:30:00.000Z"
   },
   {
     "categoria": "Canadá",
@@ -443,10 +524,10 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
-    "titulo": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-    "resumo": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
+    "titulo": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+    "resumo": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation.",
     "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6888x4592+0+0/resize/6888x4592!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2Ff7%2F23e6f1494600b62e8bd886b9684a%2Fap26335610087982.jpg",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4766x3179+0+0/resize/4766x3179!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F5a%2Ff09e6b79425ea2a72d5a1a796034%2Fgettyimages-2308548604.jpg",
     "data": "2026-12-06T12:25:35.000Z"
   },
   {
@@ -504,6 +585,15 @@
     "data": "2026-12-06T11:04:08.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites",
+    "resumo": "Researchers from multiple provinces are again raising concerns about the accuracy and integrity of a study published by the Canadian Centre of Recovery Excellence, which was used to justify closing supervised consumption sites in Alberta and Ontario.",
+    "link": "https://www.cbc.ca/news/canada/calgary/alberta-addictions-safe-consumption-sites-9.7447302?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/9b75d3eb-d644-49ef-87f4-b1bccc79fe43,1775691126641/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C941%2C5712%2C3213%29%3B",
+    "data": "2026-12-06T11:00:00.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
@@ -511,6 +601,15 @@
     "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
     "data": "2026-12-06T10:51:18.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "British runner 'stable' after Colombia crash",
+    "resumo": "Humphreys' team say he is \"sedated and intubated\" and being \"well cared for in hospital\".",
+    "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f439/live/4fdc82a0-f15d-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-06T10:48:06.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -561,18 +660,9 @@
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "It&apos;s called &apos;23/5&apos; -- and it marks a big change for stocks in the US",
-    "resumo": "It&apos;s called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled.",
+    "resumo": "It&apos;s called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
     "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F28%2Fe1%2F5c5216b54971a449a4c49ad78bfc%2Fgettyimages-2165010509.jpg",
-    "data": "2026-12-06T10:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "'A dreadful thing': Rare audio tells of horrors witnessed in Halifax Explosion",
-    "resumo": "Minnie Augusta Tupper Leitch was lecturing to a classroom in 1964 about her Nova Scotia upbringing when she deviated to talking about the Halifax Explosion. For the next 10 minutes, the 85-year-old described her family's experiences and seeing injured loved ones and the recovery of dead bodies.",
-    "link": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-eyewitness-minnie-augusta-tupper-leitch-audio-9.7444742?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/22d63f3d-ffcc-4081-918b-ea90dd518a4e,1796419051147/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C41%2C524%2C294%29%3B",
     "data": "2026-12-06T10:00:00.000Z"
   },
   {
@@ -708,7 +798,7 @@
     "resumo": "A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.",
     "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
     "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
-    "data": "2026-12-06T01:00:05.000Z"
+    "data": "2026-12-06T01:00:06.000Z"
   },
   {
     "categoria": "Economia",
@@ -735,7 +825,7 @@
     "resumo": "Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.",
     "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
     "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
-    "data": "2026-12-06T00:43:39.000Z"
+    "data": "2026-12-06T00:43:40.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -756,33 +846,6 @@
     "data": "2026-12-05T23:54:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
-    "resumo": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
-    "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T23:47:23.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
-    "imagem": null,
-    "data": "2026-12-05T23:33:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Young Nigerians going off campus and getting online as social media industry booms",
-    "resumo": "As Nigeria&apos;s creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6035811",
-    "data": "2026-12-05T22:48:43.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -790,24 +853,6 @@
     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-12-05T22:46:47.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "'It's surreal': B.C. man survives crocodile attack in Mexico",
-    "resumo": "Roland Marcotte, 69, of Peachland, B.C., survived a crocodile attack in Mexico in early December. \"I don't wish that on anybody,\" he tells CBC News from a hospital in Cozumel where he is awaiting surgery for injuries to his hand.",
-    "link": "https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1f53b943-5547-40fc-b773-ea970f475358,1796505498567/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C580%2C1536%2C864%29%3B",
-    "data": "2026-12-05T22:40:23.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "US military executes Fort Hood attacker by firing squad",
-    "resumo": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-    "data": "2026-12-05T21:48:29.000Z"
   },
   {
     "categoria": "Ciência",
@@ -883,24 +928,6 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "resumo": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-    "data": "2026-12-05T19:04:15.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Hezbollah says it is launching political campaign to defend its existence",
-    "resumo": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-    "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-12-05T18:55:01.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Música pop saudita floresce sob tutela de regime autoritário",
     "resumo": "Apoio à indústria faz parte de projeto político para reduzir dependência do petróleo. Artistas se dividem entre agarrar oportunidade de crescimento e recusar cooptação pelo Estado.",
@@ -918,15 +945,6 @@
     "data": "2026-12-05T17:50:11.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Trump renames California forest after film star John Wayne",
-    "resumo": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
-    "data": "2026-12-05T16:59:38.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
@@ -934,15 +952,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
     "imagem": null,
     "data": "2026-12-05T16:49:51.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Cientistas recriam ritual de evocar mortos para estudar paranormais",
-    "resumo": "Em sala à meia-luz, 30 pessoas olharam para espelho por 45 minutos, enquanto aparelhos mediam sua pulsação e campos eletromagnéticos. Ao saírem, 24 disseram ter sentido que não estavam a sós.",
-    "link": "https://www.dw.com/pt-br/cientistas-recriam-ritual-de-evocar-mortos-para-estudar-paranormais/a-80150869?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-05T16:40:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -990,15 +999,6 @@
     "data": "2026-12-05T10:59:40.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-    "resumo": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
-    "data": "2026-12-05T10:04:08.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "BBC Technology",
     "titulo": "Anthropic investor warns of 'human extinction' threat from AI",
@@ -1010,10 +1010,10 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Ex-Porter flight attendant ‘ashamed’ after posing as a pilot for 245 free flights",
-    "resumo": "A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors have told a judge. Dallas Pokornik, from Toronto, is set to be sentenced in federal court in Honolulu after pleading guilty to wire fraud.",
-    "link": "https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/a3868120-0d5e-41fe-9ba2-7401a7f3b3fc,1796418734758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "titulo": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
+    "resumo": "Some of Canada's biggest banks are attempting to reassure clients amid a wave of hacking attacks on governments and companies by touting their strong cybersecurity defences.",
+    "link": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/b3ad18fa-ed65-4a3a-a184-c9ac900ebda1,1796407099217/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
     "data": "2026-12-05T09:00:00.000Z"
   },
   {
