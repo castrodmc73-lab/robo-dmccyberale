@@ -1,5 +1,158 @@
 [
   {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Protesters Call for Change After Latest ICE Shooting in Texas",
+    "resumo": "An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.",
+    "link": "https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-ice-protest-tgjk/05nat-ice-protest-tgjk-mediumSquareAt3X.jpg",
+    "data": "2026-12-06T01:11:09.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Anatel cria regra que permite usar sinal de outra operadora em áreas sem cobertura",
+    "resumo": "Pelas novas regras da Anatel, se a rede contratada não estiver disponível, o celular poderá se conectar à de outra operadora com sinal. Reprodução / Jornal Nacional Uma novidade promete reduzir as áreas sem sinal de celular no Brasil. O bairro das Posses, na zona rural de Extrema, sul de Minas, tem 500 moradores e todos convivem com a fal",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/anatel-celular-sinal.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/AKiw6ajj_UGWgJ1qb7WaqiWDrWA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/e/yoorwBTS2lPSE5zLeOng/celular-sem-cobertura-01.png",
+    "data": "2026-12-06T01:09:38.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEO: Ônibus desgovernado invade e destrói casa no interior do RS",
+    "resumo": "Ônibus desgovernado invade e destrói casa no interior do RS Um ônibus de turismo invadiu uma casa em Quinze de Novembro, no Noroeste do Rio Grande do Sul, na noite deste sábado (5). Não há informações sobre vítimas ou feridos. 📲 Acesse o canal do g1 RS no WhatsApp Vídeos de câmeras de segurança no entorno do local mostram que o veículo e",
+    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/onibus-quinze-novembro-casa.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/oyuBRWpcluqtGLM-7-QQSt4gNOY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/a/whzcPAQ9SxMwSNBoC8OQ/g1-2026-12-05t220146.254.jpg",
+    "data": "2026-12-06T01:05:06.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "The Firing Squad Execution of the Fort Hood Killer",
+    "resumo": "A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.",
+    "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+    "data": "2026-12-06T01:00:05.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+    "resumo": "A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
+    "data": "2026-12-06T00:56:38.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "China Tested a Space-Based Weapon, U.S. Official Says",
+    "resumo": "Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
+    "data": "2026-12-06T00:43:39.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "Hits, misses and hidden gems - the games that made 2026",
+    "resumo": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
+    "data": "2026-12-06T00:37:46.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Pix vai ter novas ferramentas de segurança e facilitar a devolução de dinheiro",
+    "resumo": "Pix vai ter novas ferramentas de segurança. Reprodução / Jornal Nacional O Pix vai ganhar ferramentas novas de segurança e recursos para facilitar a devolução de dinheiro enviado por engano. A Rosa Silva, faxineira, errou ao fazer um Pix e contou com a honestidade para ter o dinheiro de volta. \"Por causa do número do telefone, que no fina",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/pix-novas-ferramentas-de-seguranca.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/De1eMffiPDhGRuLfv8Y-GgHI8xY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/B/GGhlZ8TsOFmpaEct5Beg/novas-regras-pix-02.png",
+    "data": "2026-12-06T00:36:10.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+    "resumo": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+    "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+    "data": "2026-12-06T00:31:13.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+    "resumo": "President Trump called the decision to remove the movie&apos;s star name from the Orange County airport \"terrible.\"",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg",
+    "data": "2026-12-06T00:28:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: JA 2ª Edição - TO de sábado, 5 de dezembro de 2026",
+    "resumo": "Confira os destaques desta edição.",
+    "link": "https://g1.globo.com/to/tocantins/playlist/videos-ja-2-edicao-to-de-sabado-5-de-dezembro-de-2026.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/dkIIhMMXe2CWuNl_qpvdTyLHhxg=/s01.video.glbimg.com/deo/vi/29/22/15312229",
+    "data": "2026-12-06T00:26:12.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Cars swept away as floods devastate Portugal’s Azores",
+    "resumo": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T00:21:19.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Influenciadora revela que fez cirurgia no nariz por causa de bullying: 'Sofri até agressão física por conta da aparência'",
+    "resumo": "Influenciadora revela que fez cirurgia plástica no nariz por causa do bullying que sofria A influenciadora Heloísa de Moura Oliveira, de 18 anos, revelou que fez uma cirurgia plástica no nariz por causa do bullying que sofria e que chegou a ser agredida na infância por conta de sua aparência (veja o vídeo acima). Ao g1, ela contou que os ",
+    "link": "https://g1.globo.com/go/goias/noticia/2026/12/05/influenciadora-revela-que-fez-cirurgia-no-nariz-por-causa-de-bullying-sofri-ate-agressao-fisica-por-conta-da-aparencia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/xo00_cPNM5-EYdHoMYg0eaJEeWk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/O/cNOlUWQgedZEg23W1Aaw/padrao-foto-texto-g1-10-.jpg",
+    "data": "2026-12-06T00:13:52.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "CNJ determina novas regras para registro de mortes em ações policiais",
+    "resumo": "CNJ mudou a forma de registrar mortes em ações policiais no Brasil. Reprodução / Jornal Nacional Uma nova resolução do Conselho Nacional de Justiça mudou a forma de registrar mortes em ações policiais no Brasil. Nos casos de mortes em ações policiais, a certidão de óbito informa a causa médica da morte, como um ferimento provocado por dis",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/cnj-registro-de-mortes-em-acoes-policiais.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/mUVRIaQM0CW0oIlGKp1jLaWSKv8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/L/SkqGwTQsASB4kZAr7eOQ/certidao-de-obito-002.png",
+    "data": "2026-12-06T00:13:20.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Sul de Minas tem alerta de perigo extremo para tempestades neste domingo; veja a previsão",
+    "resumo": "Veja a previsão do tempo para o domingo (6) no Sul de Minas O Sul de Minas está sob alerta de perigo para tempestades mais uma vez. Neste domingo (6), de acordo com aviso emitido pelo Instituto Nacional de Meteorologia (Inmet), poderá ocorrer chuva intensa, ventos fortes e possibilidade de queda de granizo em cidades da região. 📲 Siga a ",
+    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/05/sul-de-minas-tem-alerta-de-perigo-extremo-para-mais-tempestades-neste-domingo-veja-a-previsao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/vPiQ16NcjEs7vWk8oA3SwUin_KY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/C/UdhpKCQdKqCjjfvoxwLw/tempestade-aviso.jpg",
+    "data": "2026-12-06T00:11:47.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
+    "resumo": "For each of Hockey Night’s eight PWHL broadcasts this season, the opening anthem will feature global country music superstar and Timmins, Ont., native Shania Twain singing her 1991 hit single Man! I Feel Like A Woman!",
+    "link": "https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/d33b1518-0add-4e2a-b7f1-33493c2041e4,1796513660753/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-06T00:04:45.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+    "resumo": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country&#039;s highest court.",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T00:00:00.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "Queimadas no Pará: Santarém registra 434 atendimentos por intoxicação pela fumaça",
@@ -25,15 +178,6 @@
     "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/05/pesquisa-identifica-mais-de-500-pinturas-rupestres-em-sitios-arqueologicos-no-sertao-da-paraiba.ghtml",
     "imagem": "https://s2-g1.glbimg.com/IdgIAg9OKpagH2YDT7OL2vI9xC8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/Z/eHzKPzToq0hRFOfhEQ7g/design-sem-nome-4-.jpg",
     "data": "2026-12-05T23:53:11.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-    "resumo": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
-    "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T23:50:47.000Z"
   },
   {
     "categoria": "Internacional",
@@ -99,51 +243,6 @@
     "data": "2026-12-05T23:29:48.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Candidata a miss é achada morta em apartamento em Fortaleza",
-    "resumo": "Candidata a miss é achada morta em apartamento em Fortaleza A candidata a miss Thamires Nogueira, de 26 anos, foi encontrada morta dentro de um apartamento em Fortaleza na manhã deste sábado (5). Em entrevista, a família da jovem informou que aguarda laudo da perícia para saber a causa da morte. O g1 solicitou mais informações para a Secr",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/05/candidata-a-miss-e-achada-morta-em-fortaleza.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/_4pD9fb9qVYYbGc_EPFnGCywttk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/0/dTJiFCTASe0jLgosAp9w/ao-g1-a-familia-da-jovem-de-26-anos-informou-que-aguarda-laudo-da-pericia-para-saber-a-causa-da-mor.jpg",
-    "data": "2026-12-05T23:27:15.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Homem suspeito de matar motociclista na frente da esposa e do filho de três meses é preso no Agreste da Paraíba",
-    "resumo": "Homem suspeito de matar motociclista na frente da esposa e do filho de três meses é preso no Agreste da Paraíba Divulgação/Polícia Civil da Paraíba Um homem de 24 anos, que não teve a identidade divulgada, foi preso em flagrante suspeito de matar um motociclista na frente da companheira e do filho do casal, de apenas três meses, em Aroeir",
-    "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/05/homem-suspeito-de-matar-motociclista-na-frente-da-esposa-e-do-filho-de-tres-meses-e-preso-no-agreste-da-paraiba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/en3AiLjfCoVtxBqjIozBBuxZ-sk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/z/2c3W32Sy6ApzP4hb1hgQ/copia-de-bgs-g1-pb-e-jp.jpg",
-    "data": "2026-12-05T23:26:16.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Cuiabá terá ônibus especial para programação de Natal; veja horários",
-    "resumo": "Cuiabá terá ônibus especial para programação de Natal; veja horários Erlan Aquino Moradores de Cuiabá terão uma linha especial de ônibus para chegar ao Parque Novo Mato Grosso durante a programação de Natal. Os veículos sairão do ponto do Pantanal Shopping a cada 30 minutos, a partir das 17h30 deste sábado (5), segundo a prefeitura. Neste",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/05/cuiaba-tera-onibus-especial-para-programacao-de-natal-veja-horarios.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/K1z-3v5VXuWyyxYstRlhP5tNN5c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/I/4Qcmy9TAmJ5IfujMMwag/enem-14-.png",
-    "data": "2026-12-05T23:19:49.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'O que vai ser de mim?', lamenta mãe de homem morto em colisão com motorista embriagado em Gramado; vítimas eram pais de quatro crianças",
-    "resumo": "'O que vai ser de mim?', lamenta mãe de homem morto em colisão com motorista embriagado O casal que morreu em um acidente na RS-115, em Gramado, na Serra Gaúcha, na sexta-feira (4), foi sepultado neste sábado em Viamão, na Região Metropolitana de Porto Alegre. Maria Eduarda de Oliveira Bechara Borges, de 30 anos, e Matheus Cardoso Borges,",
-    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/mae-homem-morto-acidente-gramado-quatro-filhos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/jOdPPKKG1wjeB6Ra2nqZrh7hGXk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/Z/cUAve3Sj2qNU8Nwp7TTw/mortes-acidentes-rs-0512-0042.mov-frame-1484.jpg",
-    "data": "2026-12-05T23:18:32.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: EPTV 2 Sul de Minas de sábado, 5 de dezembro de 2026",
-    "resumo": "Vídeos do jornal EPTV 2 Sul de Minas de sábado, 5 de dezembro de 2026.",
-    "link": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/05/videos-eptv-2-sul-de-minas-de-sabado-5-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/PSQgVbnmlHMUZBvzO37859B9rOc=/s01.video.glbimg.com/deo/vi/98/20/15312098",
-    "data": "2026-12-05T23:16:46.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Army Set to Execute Nidal Hasan by Firing Squad",
@@ -162,27 +261,9 @@
     "data": "2026-12-05T23:09:51.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Justiça mantém prisão de grupo suspeito de lavagem de dinheiro para o crime organizado",
-    "resumo": "Justiça mantém prisão de 21 suspeitos de lavagem de dinheiro A Justiça manteve presos neste sábado (5) todos os 21 investigados num esquema de lavagem de dinheiro para o tráfico de drogas, na região de Araçatuba. Um dos presos trabalhava para o Comando Vermelho, no Rio de Janeiro. O esquema milionário foi alvo de duas operações na manhã d",
-    "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/05/justica-mantem-prisao-de-grupo-suspeito-de-lavagem-de-dinheiro-para-o-crime-organizado-em-aracatuba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/-zCiIFI9V169AmrOSAwjHjJShI8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/k/DHRdLeQvePh4yiu0TJig/rede-tn2-051226-frame-39859.jpeg",
-    "data": "2026-12-05T23:03:15.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Artista usa duas canetas e técnica de rabiscos para recriar pintura A Última Ceia no TO; VÍDEO",
-    "resumo": "Artista usa técnica de rabiscos para recriar quadro da Santa Ceia no TO Com movimentos rápidos e precisos, o advogado, escritor e artista João Pedro Dornelles Claret, de 32 anos, chamou atenção nas redes sociais em um vídeo em que aparece recriando o quadro A Última Ceia, usando duas canetas ao mesmo tempo. Para dar forma à cena, ele util",
-    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/05/artista-usa-duas-canetas-e-tecnica-de-rabiscos-para-recriar-pintura-a-ultima-ceia-no-to-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/SmndBKw7YZO2iiyX6SMdboYkIJY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/B/Tz82A4RUSHv0rScAUVXA/copia-de-modelo-foto-fundo-borrado-13-.png",
-    "data": "2026-12-05T23:02:49.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Watch the Hamilton Havoc vs. Montréal Victoire on Hockey Night in Canada",
+    "titulo": "Watch: Hamilton Havoc, Montréal Victoire scoreless after 1st period",
     "resumo": "",
     "link": "https://www.cbc.ca/sports/hockey/pwhl/livestory/hockey-night-in-canada-victoire-havoc-dec3-9.7446852?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/d1878048-5f32-4fc7-bd38-adcb1dd070e9,1796138401411/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
@@ -216,6 +297,15 @@
     "data": "2026-12-05T22:44:14.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "'It's surreal': B.C. man survives crocodile attack in Mexico",
+    "resumo": "Roland Marcotte, 69, of Peachland, B.C., survived a crocodile attack in Mexico in early December. \"I don't wish that on anybody,\" he tells CBC News from a hospital in Cozumel where he is awaiting surgery for injuries to his hand.",
+    "link": "https://www.cbc.ca/news/canada/bc-man-crocodile-attack-mexico-9.7449700?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/1f53b943-5547-40fc-b773-ea970f475358,1796505498567/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C580%2C1536%2C864%29%3B",
+    "data": "2026-12-05T22:40:23.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "How Google Maps is failing Palestinians",
@@ -223,24 +313,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-05T22:38:26.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Protesters Call for Change After Latest ICE Shooting in Texas",
-    "resumo": "An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.",
-    "link": "https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-ICE-sanantonio-sub-glbj/04nat-ICE-sanantonio-sub-glbj-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T22:26:05.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-    "resumo": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
-    "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T22:19:08.000Z"
   },
   {
     "categoria": "Internacional",
@@ -398,29 +470,11 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "titulo": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
     "resumo": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
     "data": "2026-12-05T20:46:13.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-    "resumo": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T20:34:40.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-    "resumo": "Protesters marched in London against UK immigration reforms due to take effect in January.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-05T20:34:22.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -684,15 +738,6 @@
     "data": "2026-12-05T14:01:18.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "‘What equity looks like’: Toronto program teaches ICU staff to care for textured hair",
-    "resumo": "Dannah Shillingford started an inclusive hair-care initiative out of Toronto General Hospital, teaching ICU staff how to care for textured hair after finding no suitable supplies to help a Black patient. Along with similar projects growing in other hospital networks, experts say it’s a way to improve equity in health care.",
-    "link": "https://www.cbc.ca/news/health/inclusive-hair-care-black-health-icu-9.7447334?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/b401666d-4137-4a81-9b39-b22694608b28,1796338415527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C188%2C1170%2C658%29%3B",
-    "data": "2026-12-05T13:37:21.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Por que o incêndio em centro nuclear russo preocupa especialistas",
@@ -820,39 +865,12 @@
   },
   {
     "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
-    "resumo": "The congresswoman, defying calls for generational change, wants a final opportunity to chair a key House committee.",
-    "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/04/multimedia/dc-waters-1-pkmz/dc-waters-1-pkmz-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T10:02:09.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "What an expert in good neighboring wishes you&apos;d do for the folks next door",
     "resumo": "David Burton started a program to help people become better neighbors. His hot take? We don&apos;t need more \"good\" neighbors. We need engaged ones.",
     "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x674+0+0/resize/1200x674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fd9%2F2e6bc0934b27867575a4afadf6a3%2F120426-quilt-gif-128.gif",
     "data": "2026-12-05T10:02:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
-    "resumo": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
-    "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/05/us/05pol-gop-clash/05pol-gop-clash-mediumSquareAt3X.jpg",
-    "data": "2026-12-05T10:01:59.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-    "resumo": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration&apos;s rapid deportation of migrants to countries where they have no ties.",
-    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Ffb%2Fa417cafc4df09c52863cd847638b%2Fap26241829259454.jpg",
-    "data": "2026-12-05T10:00:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -870,15 +888,6 @@
     "resumo": "A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors have told a judge. Dallas Pokornik, from Toronto, is set to be sentenced in federal court in Honolulu after pleading guilty to wire fraud.",
     "link": "https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/a3868120-0d5e-41fe-9ba2-7401a7f3b3fc,1796418734758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-05T09:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Hallmark holiday movie report card: Rating 2026's festive rom-coms",
-    "resumo": "Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations.",
-    "link": "https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/5056a1a2-e6bb-41af-b41e-27ec8e99d808,1796325662439/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1600%2C900%29%3B",
     "data": "2026-12-05T09:00:00.000Z"
   },
   {
@@ -1159,15 +1168,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
     "imagem": null,
     "data": "2026-12-03T19:37:21.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "China seeks to regulate relationships between humans and robots",
-    "resumo": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-    "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
-    "data": "2026-12-03T18:53:03.000Z"
   },
   {
     "categoria": "Ciência",
