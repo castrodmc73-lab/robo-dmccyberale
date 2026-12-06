@@ -1,5 +1,194 @@
 [
   {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Fire breaks out in Chinese traffic tunnel, killing 26",
+    "resumo": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg",
+    "data": "2026-12-06T09:20:25.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "resumo": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg",
+    "data": "2026-12-06T09:12:23.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "resumo": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+    "data": "2026-12-06T09:08:08.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+    "resumo": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a &#039;surreal&#039; near-silent event.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T09:03:59.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Entenda como projeto milionário pode salvar muriquis-do-norte da extinção em MG",
+    "resumo": "Entenda como projeto milionário pode salvar muriquis-do-norte da extinção em MG Igualitários, pacíficos e carismáticos: essas são algumas das características dos muriquis-do-norte, uma espécie de primata brasileira ameaçada de extinção. Mas, no que depender dos esforços de pesquisadores liderados por Karen Strier, Fabiano de Melo e Leandr",
+    "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/06/entenda-como-projeto-milionario-pode-salvar-muriquis-do-norte-da-extincao-em-mg.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/XzdF0zqc2bl-3r7WgC7eNuPQp0s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/8/yhxmrXTaaWHMNmMJnvJA/whatsapp-image-2026-11-26-at-11.02.17.jpg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Nove meses de preparação e a mesma roupa há 16 anos: os bastidores de ser Papai Noel em MG",
+    "resumo": "Nove meses de preparação e a mesma roupa há 16 anos: os bastidores de ser Papai Noel em MG Para Libério, os preparativos para o Natal começam em março. Luiz tem uma rotina de cuidados com a barba que inclui óleo de coco, shampoo e creme. Mário deixa o bigode crescer para enrolar as pontas, enquanto José guarda com carinho a mesma roupa ve",
+    "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/06/nove-meses-de-preparacao-e-a-mesma-roupa-ha-16-anos-os-bastidores-de-ser-papai-noel-em-mg.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/o1mFYa2fNKzhvG35B12qbY968SQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/h/sP7eQaRa6Ssz3zrNWXig/da-esquerda-para-a-direita-jose-lucio-ferreira-liberio-eustaquio-de-souza-luiz-laporaes-e-mario-lucio-de-oliveira-que-dao-vida-ao-papai-noel-em-divinopolis.png",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "De Curitiba para Vice City: brasileiro emplaca música no GTA 6 e leva a capoeira para o universo do jogo",
+    "resumo": "De Curitiba para Vice City: brasileiro emplaca música no GTA 6 O músico Eduardo Machado, conhecido como \"Fejão\", saiu da Vila Nossa Senhora da Luz, no bairro Cidade Industrial de Curitiba (CIC), no Paraná, para conquistar, por meio da arte, o universo do Grand Theft Auto (GTA). No novo jogo da franquia, o GTA 6, a música \"Brasil da Capoei",
+    "link": "https://g1.globo.com/pr/parana/noticia/2026/12/06/de-curitiba-para-vice-city-brasileiro-emplaca-musica-no-gta-6-e-leva-a-capoeira-para-o-universo-do-jogo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/m6QiPmF5drI0eDLFBOJaIb2QJmk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/U/E7dPF5R0OiGjqezU712Q/novo-projeto-67-.png",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Desumanização e contexto histórico: entenda por que comentários sobre cabelo crespo de repórter do interior de SP são racistas",
+    "resumo": "Entenda o racismo em comentários sobre cabelo crespo de repórter em SP \"Juba\", \"petróleo jorrando\" e \"cabelo para voar\". Há quem justifique esses comentários pejorativos como \"brincadeiras\" ou apontamentos comuns, mas para quem desafia diariamente o preconceito ou para quem estuda a fundo a origem desses termos no Brasil, as palavras usad",
+    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/06/entenda-por-que-comentarios-cabelo-crespo-reporter-interior-sp-sao-racistas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/tLsId64DpNFthcd2ju-Jfrl3Nl4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/C/aZNQhQSkyMMgAkviTJTQ/greg.png",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Crise nas contas públicas leva prefeituras do Tocantins a exonerar servidores para cortar gastos",
+    "resumo": "Prefeituras no Tocantins exoneram servidores para cortar gastos Arte g1 A Prefeitura de Paraíso do Tocantins, na região central do estado, anunciou a exoneração de servidores comissionados, o encerramento de contratos temporários e a redução de remunerações. Segundo o município, as medidas foram adotadas devido à queda na arrecadação. A s",
+    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/crise-nas-contas-publicas-leva-prefeituras-do-tocantins-a-exonerar-servidores-para-cortar-gastos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/EWT14ZHdZ_GkINDqGQhXeUrCu-M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/7/pfr0PdRI26qoPviEcMmA/foto-e-montagem-vertical-2026-12-04t154740.866.png",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Nova corrida espacial: por que países estão posicionando armas em órbita e como isso representa um risco para o mundo",
+    "resumo": "EUA dizem ter colocado uma arma espacial em órbita China, Estados Unidos e Rússia estão testando ou já posicionaram armas no espaço, de acordo com informações de autoridades publicadas pela imprensa internacional na última semana. Os relatos elevaram o alerta na comunidade internacional e evidenciaram uma nova corrida espacial. Desta vez,",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/06/nova-corrida-espacial-por-que-paises-estao-posicionando-armas-em-orbita-e-como-isso-representa-um-risco-para-o-mundo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/-s4wLAJ_6p0apfAgwvUxd90gC4U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/Q/3/yAjb9ERmi2iz1dyOEgtw/iss059e006521.jpg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Macaco Tião: há 30 anos morria o chimpanzé que recebeu 400 mil votos para prefeito do Rio",
+    "resumo": "Macaco Tião: o chimpanzé que virou candidato a prefeito do Rio No mês de dezembro, o Rio de Janeiro completa 30 anos sem um de seus personagens mais divertidos e improváveis. Na madrugada de 23 de dezembro de 1996, morria Macaco Tião, o chimpanzé que conquistou a fama muito além dos limites do zoológico da Quinta da Boa Vista. Ele tinha 3",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/macaco-tiao-o-chimpanze-que-recebeu-400-mil-votos-para-prefeito-do-rio.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/NpxoPx-L6obAN6JqJ9PmeYBaHw8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/i/SrKar7QbeGDnSxVrm2YA/imagem-cortada-2026-12-04t220105.818.jpg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Criação de cavalos de raça típica do Sul do país se adapta ao clima de Roraima em fazenda no interior",
+    "resumo": "Cavalo da raça crioula em propriedade em Alto Alegre, no interior de Roraima Naamã Mourão/Divulgação A criação de cavalos da raça crioula, tradicional dos pampas do Rio Grande do Sul, ganhou espaço no interior de Roraima. Em uma fazenda em Alto Alegre, a agropecuarista Selma Mulinari adaptou o manejo reprodutivo dos animais às condições c",
+    "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/06/criacao-de-cavalos-de-raca-tipica-do-sul-do-pais-se-adapta-ao-clima-de-roraima-em-fazenda-no-interior.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/pGxWLwV-2rexfmbJIk7mT0S9GIo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/o/cOLZQ8T9iWJ0v4iuvvwg/cavalos-1-.jpg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Debaixo do asfalto, calçamento antigo reaparece durante obras no entorno da Escadaria Selarón, na Lapa",
+    "resumo": "Pedras costaneiras escondidas foram encontradas durante as obras na Lapa Jéssica Evelin Araújo /g1 Durante as obras de requalificação no entorno da Escadaria Selarón, na Lapa, camadas de cimento e asfalto deram lugar a um achado que estava escondido sob a pavimentação: pedras costaneiras, utilizadas nas antigas calçadas, e paralelepípedos",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/debaixo-do-asfalto-calcamento-antigo-reaparece-durante-obras-no-entorno-da-escadaria-selaron-na-lapa.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/EAhTPGgcabvKjK7EkzeQ-ei2lCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/x/IZyKj8QBKAg2yXPcuSjA/imagem-cortada-2026-12-04t181807.611.jpg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mais de 18 mil candidatos fazem prova do concurso da ManausPrev neste domingo (6)",
+    "resumo": "Mais de 18 mil candidatos fazem prova do concurso da ManausPrev neste domingo (6) Foto: Divulgação/Semcom O concurso público da Manaus Previdência (ManausPrev) terá provas objetivas neste domingo (6), em Manaus. Ao todo, 18.904 candidatos disputam 17 vagas imediatas para os cargos de analista e técnico previdenciário, além de oportunidade",
+    "link": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/06/mais-de-18-mil-candidatos-fazem-prova-do-concurso-da-manausprev-neste-domingo-6.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/sMFDMnPgcw-l2t3TU_2XfC8S640=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/a/1b3nbiTDuSo1Wl5IPGAA/manauprevidencia.jpg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEO: Gatinhos participam de ensaio fotográfico de Natal para incentivar adoção no Acre",
+    "resumo": "Gatinhos fazem ensaio fotográfico de Natal para incentivar adoção no Acre 🐈🎅Oito gatinhos resgatados em situações de abandono participaram de um fofo ensaio fotográfico de Natal em Rio Branco para incentivar a adoção. A campanha é organizada pela ativista Fernanda Evelyn Leite de Oliveira, que atua na divulgação de casos de abandono e m",
+    "link": "https://g1.globo.com/ac/acre/noticia/2026/12/06/video-gatinhos-participam-de-ensaio-fotografico-de-natal-para-incentivar-adocao-no-acre.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/fHk70-ztQkmh0yk-qlqo8GJypX4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/J/KOjEgATd2ok7YTbx8WdQ/midia-de-distribuicao-g1-2026-12-04t191956.565.jpg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Rio registra alta de 75% nas corridas de rua em dois anos; provas viram espaço de socialização e lazer com shows de famosos e torcidas de time",
+    "resumo": "Maratona do Rio Reprodução: Prefeitura do Rio O número de corridas de rua realizadas na cidade do Rio de Janeiro cresceu 75% em dois anos. Foram 173 provas em 2024, 209 em 2025 e 303 em 2026, segundo dados da Secretaria Municipal de Esportes e Lazer (SMEL). A expansão deve continuar: a prefeitura já recebeu, até o momento, 225 solicitaçõe",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/rio-registra-alta-de-75percent-nas-corridas-de-rua-em-dois-anos-provas-viram-espaco-de-socializacao-e-lazer-com-shows-de-famosos-e-torcidas-de-time.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/yjj5cflto5D5rS6oCYRkuTLu-j8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/Z/qabpzoR8OEVCDJhTMuiA/whatsapp-image-2026-12-04-at-18.49.20.jpeg",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Allowing SpaceX to put 1 million satellites in orbit threatens our environment and our safety, experts say",
+    "resumo": "The U.S. Federal Communications Commission recently cleared the path for SpaceX to put up one million satellite data centres in orbit, in addition to its roughly 10,000 already around Earth. Many experts say this isn't feasible. Not only will it threaten professional observatories, but it also raises the chances of collisions in space, an",
+    "link": "https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/1.7483645,1741975899000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C252%2C3508%2C1973%29%3B",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Could tear gas be harming women's reproductive health?",
+    "resumo": "French police use CS gas to disperse demonstrations, releasing an aerosol that can spread over large areas. Typical symptoms of exposure to CS gas include irritated eyes, nose and throat and often, breathing difficulties. But as student protests that began in September gave way to nationwide cost-of-living protests, reports are arising of",
+    "link": "https://www.cbc.ca/news/world/tear-gas-reproductive-health-issues-france-protests-9.7442630?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/f613453d-31d4-47d4-898f-eba7fda8e67b,1796330644474/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C142%2C2736%2C1539%29%3B",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "How Jesse McKeown's love for Newfoundland turned Below into a monster success",
+    "resumo": "CBC News talks to Below creator Jesse McKeown about how falling in love with a girl from Newfoundland and the province she grew up in led to creating one of the most successful Netflix series in years.",
+    "link": "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/69a1d2ac-d5fe-44ae-85d6-221788e08fb5,1796429807998/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C3600%2C2025%29%3B",
+    "data": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Canada&apos;s Barrick suspends Pakistan mining operations after militants kill 8",
+    "resumo": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg",
+    "data": "2026-12-06T08:53:14.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
+    "resumo": "The racist depiction of St Nicholas&#039;s aide has long been a Dutch staple. That is now changing.",
+    "link": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T08:28:15.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
@@ -10,129 +199,12 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Hamas military chief killed in overnight Gaza strike, says IDF",
-    "resumo": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
-    "data": "2026-12-06T08:13:55.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
     "resumo": "Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-06T08:08:14.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Estudo mostra que batatas podem crescer em solo parecido com o da Lua",
-    "resumo": "Batatas cultivadas na Universidade Estadual do Oregon em solo que simula as condições encontradas na Lua. Sean Nealon/Oregon State University Batatas podem conseguir crescer em um solo parecido com o encontrado na Lua desde que recebam matéria orgânica e os nutrientes necessários, aponta um estudo da Universidade Estadual do Oregon, nos E",
-    "link": "https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/DplCTm9qXG8j3dtUqwXwjlvNotI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/s/QxmQn5Qfa9vBdaf3iDqA/55258362670-c622580086-k.jpg",
-    "data": "2026-12-06T08:00:02.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Semaglutida ganha nova indicação como remédio contra gordura grave no fígado; veja cenário no SUS e no NHS",
-    "resumo": "Freepik Uma doença capaz de ferir o fígado durante anos sem dar sinais acaba de ganhar um tratamento recomendado para a rede pública da Inglaterra. Nesta quinta-feira (3), o Instituto Nacional de Excelência em Saúde e Cuidados (Nice, na sigla em inglês), que avalia quais terapias o país deve oferecer, indicou a semaglutida para adultos qu",
-    "link": "https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/qxayJTqTlnTdRgUCbrAmlJy5p5k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/F/Ia5cqbQ16KWzyA6wE9XA/diabetic-patient-using-insulin-pen-making-insulin-injection-home-young-woman-control-diabetes-diabetic-lifestyle.jpg",
-    "data": "2026-12-06T08:00:02.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'Remigração': o que a nova exigência da direita radical significa para os brasileiros que vivem na Espanha",
-    "resumo": "Apoiadores do líder do Partido Popular (PP), Alberto Núñez Feijóo, da oposição espanhola, reagem às pesquisas de boca de urna em frente à sede do partido, no dia da eleição geral em Madri, Espanha, em 29 de novembro de 2026. REUTERS/Juan Medina No dia seguinte às eleições gerais de 29 de novembro, Santiago Abascal, líder do partido de ult",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/06/remigracao-o-que-a-nova-exigencia-da-direita-radical-significa-para-os-brasileiros-que-vivem-na-espanha.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/9_cA_F5O3RR9TZ_5fSQAsIm6ANY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/X/ysQksURxSjBv15sNEfoA/2026-11-29t212645z-1399694094-rc2xxoaaa4sk-rtrmadp-3-spain-election.jpg",
-    "data": "2026-12-06T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Citada por prefeitura de Nova York como referência no transporte público, Curitiba já levou ônibus e estações-tubo para Manhattan nos anos 90",
-    "resumo": "Nova York cita Curitiba em plano de transporte; relembre estações-tubo em Manhattan Em 1992, ônibus conhecidos como \"Ligeirinhos\" e estações-tubo – pontos de ônibus característicos de Curitiba – foram enviados a Nova York para uma demonstração do sistema de embarque rápido da capital paranaense em Manhattan. Mais de três décadas depois, a",
-    "link": "https://g1.globo.com/pr/parana/noticia/2026/12/06/prefeitura-de-nova-york-transporte-publico-curitiba-onibus-e-estacoes-tubo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/CBVfCDSjOyGzx1kNNckkEC312JM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/v/OBuHoWSzetqsdZ7T17cg/fundo-vermelho-g1-8-.png",
-    "data": "2026-12-06T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Influenciador perde 65 kg no Acre após chegar aos 180 kg e não conseguir brincar com a filha",
-    "resumo": "Após não conseguir brincar com a filha, homem perde 65 kg no Acre A brincadeira de pega-pega com a filha, Cecília de 4 anos, fez o influenciador digital Igor Rezende, de 34 anos, de Cruzeiro do Sul, interior do Acre, perceber que precisava mudar os hábitos e cuidar da saúde para acompanhar o crescimento da menina. É que durante a brincade",
-    "link": "https://g1.globo.com/ac/acre/noticia/2026/12/06/influenciador-perde-65-kg-no-acre-apos-chegar-aos-180-kg-e-nao-conseguir-brincar-com-a-filha.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/xwvHsne-DVRbC3Q2_pPsBKe1Fbk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/2/ifMMR4Rp2QrwdWs0EO5Q/midia-de-distribuicao-g1-66-.png",
-    "data": "2026-12-06T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
-    "resumo": "Caso Ueno Bank: Polícia tenta abrir porta blindada escondida em casa de Santiago Peña Quando se mudou para o Paraguai, em 2005, a enfermeira e empresária Grecyane de Souza buscava melhores condições de vida para a família e para os negócios. Hoje, mora em Ciudad del Este, onde tem uma fábrica de sorvetes. Mesmo diante da crise do Ueno Ban",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/1AxfXhiSxuccUSK-KGno_MbqTis=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/s/bZo6vIR4KAYYMGhtWsNQ/80134394-906-1-.jpg",
-    "data": "2026-12-06T08:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Emílio Santiago, que faria 80 anos, está imortalizado como um dos maiores cantores brasileiros de todos os tempos",
-    "resumo": "Emílio Santiago (1946 – 2013) faria 80 anos neste domingo, 6 de dezembro Divulgação ♫ MEMÓRIA ♬ Diz a lenda que o Brasil sempre foi um país de cantoras desde o reinado pioneiro de Carmen Miranda (1909 – 1955) na década de 1930, por mais que o último balanço anual do Spotify tenha revelado que, no país, eles são mais ouvidos do que elas na",
-    "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/06/emilio-santiago-que-faria-80-anos-esta-imortalizado-como-um-dos-maiores-cantores-brasileiros-de-todos-os-tempos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/j9Rv9AZbtSDSfzM_JxwQFfikX1g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/B/3jwGBdRnykSqcRdwB7DA/emilio80anos.jpg",
-    "data": "2026-12-06T08:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Isopor e palitos de picolé: família cria vila de Natal com materiais recicláveis em MG; veja vídeo",
-    "resumo": "Família cria vila encantada de Natal com materiais recicláveis no interior de MG Em Divinópolis, no Centro-Oeste de Minas, a magia do Natal ganhou forma em uma vila cheia de cores, luzes e detalhes. Com materiais recicláveis, uma família se uniu para tirar um sonho antigo do papel e criar um cenário que vai muito além da decoração: repres",
-    "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/06/isopor-e-palitos-de-picole-familia-cria-vila-de-natal-com-materiais-reciclaveis-em-mg-veja-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/6mr1v00Svjqrvyg5XtKH5YwzB64=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/s/jmN0bURBy5I7v50nOXvg/whatsapp-image-2026-12-04-at-11.43.37.jpeg",
-    "data": "2026-12-06T08:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Lutador preso por suspeita de torturar atriz em SP exigiu Pix sob ameaça de agressão: 'Você tem uma contagem regressiva'",
-    "resumo": "Atriz relata 7 horas de agressões de ex-namorado lutador de jiu-jítsu em SP O advogado e lutador de jiu-jítsu Vander Gaeta, de 47 anos, preso por suspeita de torturar a atriz Camila Jeronymo, de 36, fez uma contagem regressiva exigindo dinheiro sob ameaça de agredi-la em seu próprio apartamento, relatou vítima. Segundo a atriz, o então na",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/lutador-preso-por-suspeita-de-torturar-atriz-em-sp-exigiu-pix-sob-ameaca-de-agressao-voce-tem-uma-contagem-regressiva.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/H4H4RncRzxsiXyaslmWB57srKDw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/U/9CxpD8Tq6VBYm3JF9wQQ/fotojet-93-.jpg",
-    "data": "2026-12-06T08:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Pai com três mandados de prisão por dívida de pensão alimentícia é preso em boate em MG",
-    "resumo": "Homem foi preso pela PM em boate G1 Um homem de 39 anos, procurado por três mandados de prisão por dívida de pensão alimentícia, foi preso na madrugada de sexta-feira (4), em uma boate de Patos de Minas, no Alto Paranaíba. Segundo a Polícia Militar (PM), os débitos que motivaram as ordens judiciais ultrapassam R$ 15 mil. A prisão acontece",
-    "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/06/pai-com-tres-mandados-de-prisao-por-divida-de-pensao-alimenticia-e-preso-em-boate-em-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/p-VMjoQLqYq9eQYdCmYhpcbQhGI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/i/d/4K2JZYRmKSFnXI6TfSSw/aaa.png",
-    "data": "2026-12-06T08:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Panetone de sushi, o 'sushi-tone', e pavê-tone: veja receitas que reinventam clássicos do Natal no Vale do Paraíba",
-    "resumo": "Sushi-tone e pavê-tone: veja receitas 'apostas' de Natal no interior de SP E se, em vez de uvas-passas, o panetone tivesse salmão? Ou que tal trocar o tradicional pavê por uma travessa de pavê-tone? No interior de São Paulo, empreendedores apostam na criatividade para reinventar clássicos do Natal e apresentar receitas diferentes para as ",
-    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/06/panetone-de-sushi-o-sushi-tone-e-pave-tone-veja-receitas-que-reinventam-classicos-do-natal-no-vale-do-paraiba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/oEKFnP6tefWcK2Pah7TNdYG1I0A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/q/KZNAY2SAWlEHeoDAq4aA/foto-g1-1-.jpg",
-    "data": "2026-12-06T08:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Réveillon em Atibaia: resort prepara festa da virada com ceia especial",
-    "resumo": "A chegada de um novo ano é uma oportunidade de renovar planos, celebrar conquistas e criar novas lembranças. Para quem deseja transformar o Réveillon em uma viagem em família, Atibaia, no interior de São Paulo, é uma opção para aproveitar os últimos dias de dezembro e começar 2027 com descanso e diversão. O Atibaia Residence Hotel & Resor",
-    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/atibaia-e-regiao-convention-e-visitors-bureau/turismo-atibaia-e-regiao/noticia/2026/12/06/reveillon-em-atibaia-resort-prepara-festa-da-virada-com-ceia-especial.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/jkoryervUcDRzwTnpgQl2qO529c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/N/XVarEvQXAYufe21l736g/turismo-atibaia-reveillon.jpg",
-    "data": "2026-12-06T08:00:00.000Z"
   },
   {
     "categoria": "Economia",
@@ -226,15 +298,6 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-    "resumo": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago&#039;s largest island.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T03:40:01.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "resumo": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
@@ -250,15 +313,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
     "data": "2026-12-06T03:04:45.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-    "resumo": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T02:51:02.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -351,15 +405,6 @@
     "data": "2026-12-06T00:28:49.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Music icon Shania Twain performing opening anthem for Hockey Night in Canada’s PWHL games",
-    "resumo": "For each of Hockey Night’s eight PWHL broadcasts this season, the opening anthem will feature global country music superstar and Timmins, Ont., native Shania Twain singing her 1991 hit single Man! I Feel Like A Woman!",
-    "link": "https://www.cbc.ca/sports/hockey/pwhl/shania-twain-hockey-night-in-canada-opening-anthem-9.7449761?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/d33b1518-0add-4e2a-b7f1-33493c2041e4,1796513660753/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-06T00:04:45.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
@@ -385,15 +430,6 @@
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
     "imagem": null,
     "data": "2026-12-05T23:33:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Eldridge scores lone goal as Victoire open title defence with win over expansion Havoc",
-    "resumo": "",
-    "link": "https://www.cbc.ca/sports/hockey/pwhl/livestory/hockey-night-in-canada-victoire-havoc-dec3-9.7446852?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/8b6241b3-6845-4b79-918b-6de997e2dc77,1796527721260/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C376%2C3872%2C2178%29%3B",
-    "data": "2026-12-05T22:57:09.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -738,15 +774,6 @@
     "data": "2026-12-05T15:58:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-    "resumo": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg",
-    "data": "2026-12-05T15:55:50.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -774,15 +801,6 @@
     "data": "2026-12-05T14:10:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials",
-    "resumo": "Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project and took dozens of hostages, including foreign nationals, authorities said on Saturday. It's the latest setback to the South Asian nation's efforts to seek international investments in the volatile region.",
-    "link": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/16b63aff-3cfd-4e88-9b8b-75fb20c64b2b,1796480065897/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C308%2C1480%2C832%29%3B",
-    "data": "2026-12-05T14:01:18.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Por que o incêndio em centro nuclear russo preocupa especialistas",
@@ -790,15 +808,6 @@
     "link": "https://www.dw.com/pt-br/por-que-o-incêndio-em-centro-nuclear-russo-preocupa-especialistas/a-80149704?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-05T13:35:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved",
-    "resumo": "Manitoba’s Wab Kinew is the most popular premier in Canada — even among Albertans. And Danielle Smith is at the bottom of the list, a new poll from Pollara suggests.",
-    "link": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/38c25596-5efe-4b7f-94c2-364b1ba08e79,1796418281353/full/max/0/default.jpg?im=Crop%2Crect%3D%281576%2C700%2C4297%2C2417%29%3B",
-    "data": "2026-12-05T13:00:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -864,15 +873,6 @@
     "data": "2026-12-05T10:55:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-    "resumo": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-    "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x792+0+0/resize/1200x792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcc%2F03%2Feccf3ad4432e80fa608e26efb1d1%2Fap26310488159492.jpg",
-    "data": "2026-12-05T10:43:08.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "\"Mercosul não vai se romper\", diz vice-chanceler do Uruguai",
@@ -889,15 +889,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
     "data": "2026-12-05T10:04:08.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "What an expert in good neighboring wishes you&apos;d do for the folks next door",
-    "resumo": "David Burton started a program to help people become better neighbors. His hot take? We don&apos;t need more \"good\" neighbors. We need engaged ones.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x674+0+0/resize/1200x674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fd9%2F2e6bc0934b27867575a4afadf6a3%2F120426-quilt-gif-128.gif",
-    "data": "2026-12-05T10:02:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -1222,5 +1213,14 @@
     "link": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
     "imagem": "https://static01.nyt.com/images/2026/11/20/multimedia/00nat-mahjong-promo-qhpv/00nat-mahjong-promo-qhpv-mediumSquareAt3X.jpg",
     "data": "2026-11-23T21:46:34.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Will AI mammogram technology replace doctors? These radiologists aren't worried",
+    "resumo": "",
+    "link": "https://www.cbc.ca/radio/whitecoat/ai-mammogram-9.7439669?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/f2f5af45-08e7-4ede-abb1-8fe7fca5c2a1,1717106639851/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
+    "data": "2026-11-21T09:01:11.000Z"
   }
 ]
