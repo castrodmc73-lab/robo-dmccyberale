@@ -1,9 +1,135 @@
 [
   {
     "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+    "resumo": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+    "data": "2026-12-06T07:26:23.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+    "resumo": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
+    "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T07:15:07.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+    "resumo": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+    "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T07:14:50.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Netanyahu’s embrace of the far right may bring his demise",
+    "resumo": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T07:00:36.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Produção de maracujá cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
+    "resumo": "Produção de maracujá ganha destaque na Grande Vitória Tradicionalmente concentrada no Norte do Espírito Santo, a produção de maracujá vem ganhando espaço também na Região Metropolitana de Vitória. Perto de grandes cidades e do mercado consumidor, agricultores têm apostado no cultivo da fruta como alternativa para diversificar a produção e",
+    "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/12/06/producao-de-maracuja-cresce-perto-de-grandes-cidades-no-es-e-vira-alternativa-de-renda-para-agricultores.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/CmjsPQXw_Br_qqsQDYfCfVGmndw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/y/Em9pjLTUqDmYJ5iEUqQQ/thumb-fotos-70-.jpg",
+    "data": "2026-12-06T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Centro de pesquisa se dedica a estudar o poder da amizade",
+    "resumo": "A Universidade da Califórnia em Los Angeles (UCLA) tem um Centro de Pesquisa sobre Amizade. Ali, professores e alunos utilizam teorias e métodos da psicologia social, neurociência social e afetiva, estudos de redes sociais, ciência da computação, biologia evolutiva, ciência cognitiva e comportamento animal para responder a perguntas do ti",
+    "link": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/06/centro-de-pesquisa-se-dedica-a-estudar-o-poder-da-amizade.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/a1POIcaUupmkuL7aU2M7Ss_bmtg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/I/QHiY2wQHOkROau6po1Kw/amizadejaimiekrems2horizontal.jpg",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fuvest, CCXP e Primavera Sound: veja como fica o trânsito e o transporte público neste domingo em SP",
+    "resumo": "Movimentação de carros na Avenida Paulista BRUNO ROCHA/FOTOARENA/ESTADÃO CONTEÚDO A cidade de São Paulo terá alterações no trânsito e na operação do transporte público neste domingo (6) em razão da realização da segunda fase da Fuvest, do último dia da CCXP e do festival Primavera Sound, além de corridas de rua. Entre as mudanças estão a ",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/fuvest-ccxp-e-primavera-sound-veja-como-fica-o-transito-e-o-transporte-publico-neste-domingo-em-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/0DSgbvabcJCiHNWHlmpeADQmoDk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/n/Y/DjtVL6Stusod5BKX6Bcg/fta20200409052.jpg",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Câmeras digitais voltaram à moda: entenda os tipos e saiba como escolher",
+    "resumo": "Geração Z prefere câmeras digitais a fotografar com o celular Pixabay/Pexels As câmeras digitais, que fizeram sucesso nos anos 2000, voltaram a despertar o interesse de quem gosta de fotografar. Na fotografia digital, a geração Z redescobriu o charme de registrar momentos sem usar o celular, e os modelos atuais também oferecem recursos pa",
+    "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/cameras-digitais-voltaram-a-moda-entenda-os-tipos-e-saiba-como-escolher.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/EwmONOtYrg0gMCW3JTIcHnXDoNE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/J/6/6xIoAiREy9pVZ1lNkYWQ/pexels-pixabay-371909.jpg",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "‘Atlântida Brasileira’: quase 40 anos após inundação de Petrolândia, igreja submersa corre risco de desabar à espera de tombamento",
+    "resumo": "'Atlântida Brasileira': conheça a história da Igreja Submersa que atrai turistas Quase quatro décadas depois de a antiga Petrolândia (PE) desaparecer sob o Lago de Itaparica para a construção de uma usina hidrelétrica, seu último grande marco visível resiste entre a memória, o turismo e a burocracia. Às vésperas de completar seis anos da ",
+    "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/06/atlantida-brasileira-quase-40-anos-apos-inundacao-de-petrolandia-igreja-submersa-corre-risco-de-desabar-a-espera-de-tombamento.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/KEc-YTLnD2sB4Ire8cAr4PQzL9o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/b/lNY4IGQyAR87gjl6xCQw/whatsapp-image-2026-11-27-at-09.37.08.jpeg",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "O gás lacrimogêneo pode ser mais perigoso para as mulheres?",
+    "resumo": "Manifestantes correm de bomba de gás lacrimogênio em Los Angeles AP Foto/Jae Hong Mais de dez mil respostas em apenas três semanas: a repercussão dos questionários do coletivo Lacrymos de sang (\"Lágrimas de Sangue\") foi enorme. O grupo francês pesquisou junto a mulheres e pessoas transgênero, como estava a saúde delas após participarem do",
+    "link": "https://g1.globo.com/saude/noticia/2026/12/06/o-gas-lacrimogeneo-pode-ser-mais-perigoso-para-as-mulheres.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/fgT1toTVmNecfQHVj8MnTTiqDAI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/w/7/ojT3NGTUydG8gZWMmi6Q/ap25159855891981.jpg",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fuvest aplica segunda fase do vestibular 2027 pela primeira vez em Fortaleza neste domingo e segunda",
+    "resumo": "Fortaleza recebe a segunda fase do vestibular 2027 da Fuvest nos próximos domingo (6) e segunda-feira (7). A abertura dos portões das escolas acontecerá às 12h, com fechamento dos portões e início da aplicação da prova às 13h. Em cada um dos dias, o vestibulando terá até 4 horas para resolver as questões propostas. Neste ano, Fortaleza re",
+    "link": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/06/fuvest-aplica-segunda-fase-do-vestibular-2027-pela-primeira-vez-em-fortaleza.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/CepKK99Bmcp4gmGaNZ4q6rO1Q0I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/0/u/zjYjraTjerKOg02b6fvw/dsc7948.jpg",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Lego de ouro esquecido em gaveta alcança quase R$ 117 mil em leilão",
+    "resumo": "Bloco de Lego feito de ouro que passou anos esquecido numa gaveta. Reprodução Um bloco de Lego feito de ouro, que passou anos esquecido numa gaveta, foi vendido por 18.927 euros (cerca de R$ 117 mil) num leilão em Hamburgo, na Alemanha, no último sábado (28). A informação é do jornal alemão \"Bild\". 📱Baixe o app do g1 para ver notícias em",
+    "link": "https://g1.globo.com/guia/guia-de-compras/lego-de-ouro-esquecido-em-gaveta-alcanca-quase-r-117-mil-em-leilao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/CtwKhyiJ86X0iTpV5ZaMrSN7W2Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/d/c9FQxjSxOG8xqlbL7A5w/ezgif.com-gif-maker-1-.gif",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Após 11 dias desaparecido na floresta amazônica, idoso com Alzheimer relata encontro com onça à família",
+    "resumo": "Idoso com Alzheimer durante resgate em área de mata fechada no Amapá Encontrado com vida após passar 11 dias desaparecido em uma área de floresta no Amapá, o idoso Janarino Ferreira dos Santos, de 74 anos, começou a revelar à família detalhes dos dias em que permaneceu sozinho na mata. Diagnosticado com Alzheimer, ele foi localizado no di",
+    "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/06/apos-11-dias-desaparecido-na-floresta-amazonica-idoso-com-alzheimer-relata-encontro-com-onca-a-familia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/HWZBZ_w94Tcgg0eTixlRf5T4erU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/k/O6HnhqStG63i0hAqUe2Q/aleixo-g1-66-.jpg",
+    "data": "2026-12-06T07:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Children in war zones cannot wait for another anniversary",
+    "resumo": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-06T06:51:17.000Z"
+  },
+  {
+    "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-    "resumo": "Source at Al-Shifa Hospital says at least four people killed in air strike on a residential building in Gaza City.",
+    "resumo": "A relative of Sabih confirmed to Al Jazeera that he was killed and said that a funeral procession would be held later.",
     "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-06T06:17:58.000Z"
@@ -36,42 +162,6 @@
     "data": "2026-12-06T06:00:01.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "China tenta proibir que pessoas se apaixonem por robôs",
-    "resumo": "'Terceirizar' a vida para a IA pode ser um problema? A China propôs novas regras para impedir que pessoas se apaixonem por robôs. De acordo com as propostas do Ministério da Indústria e Tecnologia da Informação (MIIT, na sigla em inglês), que buscam conter o que o órgão chama de \"acompanhamento emocional excessivo\", os robôs humanoides te",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/hDfkBoHahYT5k2Hzgt6CT-Qtqp4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/A/PF6yLaSLGr1XCpAGuBsg/afp-20260630-b8rq4ad-v1-highres-chinatechnologyrobotics.jpg",
-    "data": "2026-12-06T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Como funciona a lei no Ceará que proíbe ultraprocessados em escolas, similar a projeto aprovado no Senado",
-    "resumo": "Ultraprocessados nas escolas: Ceará já tem lei que proíbe a venda A Comissão de Assuntos Sociais (CAS) do Senado Federal aprovou na quarta-feira (2) um projeto de lei (PL) que proíbe a venda de alimentos ultraprocessados, como refrigerantes, salgadinhos e biscoitos recheados, nas cantinas de escolas públicas e privadas de todo o país. O C",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/06/como-funciona-a-lei-no-ceara-que-proibe-ultraprocessados-em-escolas-similar-a-projeto-aprovado-no-senado.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/xIorBfvCSrsjK0KmDx78OmT2cV0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/P/k/YEiLinRy6ZMusheIUPow/prato-comida-merenda-escolar.jpg",
-    "data": "2026-12-06T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Polícia investiga como latrocínio caso de enfermeira achada morta ao lado de carro queimado; veja o que se sabe",
-    "resumo": "Polícia investiga como latrocínio caso de enfermeira achada morta em São Joaquim da Barra A Polícia Civil de São Joaquim da Barra (SP) investiga inicialmente como latrocínio, roubo seguido de morte, o caso da enfermeira encontrada morta e com o corpo parcialmente queimado ao lado do carro esta semana em São Joaquim da Barra (SP). De acord",
-    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/06/policia-investiga-como-latrocinio-caso-de-enfermeira-achada-morta-ao-lado-de-carro-queimado-veja-o-que-se-sabe.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/2bc7S20SsXwOzd8HXjUlz4GK6Co=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/u/w4BxZYSSG2rs8ZCcU0DA/gislaina-manduruca-enfermeira.jpg",
-    "data": "2026-12-06T06:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
-    "resumo": "Nvidia anuncia volta de Jensen Huang ao comando da empresa A Nvidia é uma das empresas de tecnologia mais influentes do mundo. Ela fornece os microchips e a tecnologia de computação responsáveis pelo boom da inteligência artificial (IA). Seu CEO (diretor-executivo), Jensen Huang, passou a ser uma das figuras mais conhecidas do setor de te",
-    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/kezQz-7wC4LzsoghkEJ7vYjTlm0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/7/4/8AGdpST3uRBYQFKTfPuA/2025-10-28t100019z-1226650128-rc2z28a7uakr-rtrmadp-3-nvidia-developers.jpg",
-    "data": "2026-12-06T06:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Chavistas attack Machado convoy en route to Venezuelan shrine",
@@ -88,51 +178,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-06T05:45:29.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "DF tem a 2ª maior taxa de elucidação de homicídios do país; entenda como funciona o trabalho de investigação",
-    "resumo": "Policiais civis em cena de homicídio em Arniqueiras, no DF TV Globo/Reprodução O Distrito Federal esclareceu 94% dos homicídios registrados em 2024, segundo levantamento do Instituto Sou da Paz. O índice é quase o dobro da média nacional, de 47%, e coloca o DF na segunda posição entre as unidades da Federação avaliadas. Os dados são do es",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/df-tem-a-2a-maior-taxa-de-elucidacao-de-homicidios-do-pais-entenda-como-funciona-o-trabalho-de-investigacao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/DcmriflpUqjjjM_SwIlbQeeu_LQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/L/H/fFpFjySLKOZgCoWJj8AQ/homicidio-arniqueira-00016-frame-385.jpeg",
-    "data": "2026-12-06T05:00:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Grêmio x Palmeiras: veja como serão o transporte, a previsão do tempo e os horários do jogo neste domingo",
-    "resumo": "Estádio Mané Garrincha, em Brasília Marcelo Braga Torcedores do Grêmio e do Palmeiras poderão usar ônibus e metrô gratuitamente durante a final da Copa do Brasil de futebol masculino neste domingo (6), em Brasília. ⚽⚽⚽ Com público estimado de aproximadamente 50 mil pessoas, a abertura dos portões do Estádio Mané Garrincha aos torcedores s",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/06/gremio-x-palmeiras-veja-como-serao-o-transporte-a-previsao-do-tempo-e-os-horarios-do-jogo-neste-domingo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/J2odiPrVHF8YF2lRcCNZa2di-Vo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/9/h/agjhZCSdm3VjVe8GK7Pg/whatsapp-image-2024-09-29-at-15.03.49.jpeg",
-    "data": "2026-12-06T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Escala 5x2: como pequenos negócios podem se adaptar sem aumentar custos",
-    "resumo": "Escala 5x2: como reorganizar a empresa sem perder produtividade A discussão sobre a adoção da escala 5x2 e a redução da jornada semanal tem levado muitos empreendedores a fazer contas e rever processos. Mas a necessidade de manter a operação funcionando com menos horas de trabalho não significa, necessariamente, ampliar o quadro de funcio",
-    "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/06/escala-5x2-como-pequenos-negocios-podem-se-adaptar.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/cp_DtXsrSR1O50NDUahAvWrWKgY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/z/9dlXDfSIOIymlgCXcscA/captura-de-tela-2026-11-30-100226.png",
-    "data": "2026-12-06T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ex-morador em situação de rua de MG supera dependência química, vira fisiculturista e conquista título sul-americano",
-    "resumo": "Ex-morador em situação de rua vence dependência química e ganha título de fisiculturismo Aos 40 anos, Diego Carvalho, conhecido como Diego Bicho do Mato, tem uma trajetória marcada por grandes mudanças. Nascido em Itajubá (MG) e morador de Itapeva (MG), ele enfrentou a dependência química e o alcoolismo antes de encontrar no esporte um no",
-    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/06/ex-morador-em-situacao-de-rua-de-mg-supera-dependencia-quimica-vira-fisiculturista-e-conquista-titulo-sul-americano.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/f-FDjhDeURa2DiGKg2DQ6Mx75XY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/w/dxmhf6SiOADqbUYf3eRg/whatsapp-image-2026-12-05-at-11.24.18-4-.jpeg",
-    "data": "2026-12-06T05:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Aparador de pelos: como escolher um modelo que não machuca a pele",
-    "resumo": "Barbeiro apara cabeça de homem com máquina multiuso Daniel Cosma/Pexels Aparar os pelos do corpo, para muita gente, é uma questão estética. Então, nada como ter um aparelho que serve para diversos tipos de uso: barba, corpo ou até mesmo ajustar a virilha antes de ir para a praia ou piscina. E, como ocorre com os barbeadores elétricos, ess",
-    "link": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/cuidados/aparador-de-pelos-como-escolher-um-modelo-que-nao-machuca-a-pele.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/QkSZAJGyECBNAyaSx_uEQ8VGSmM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/Q/zdFR4qRWKBl7bRrlTA8Q/pexels-danielcosma-34702982.jpg",
-    "data": "2026-12-06T05:00:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -216,24 +261,6 @@
     "data": "2026-12-06T02:19:56.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-    "resumo": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T02:02:16.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-    "resumo": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T02:00:38.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Canada beats Jamaica 3-1 to claim 3rd CONCACAF W Championship title, 1st since 2010",
@@ -241,15 +268,6 @@
     "link": "https://www.cbc.ca/sports/soccer/canada-jamaica-concacaf-w-championship-final-recap-9.7447764?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/0d27ca9e-87b4-4aaf-bea7-5d9eb0510b73,1796519955131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6771%2C3808%29%3B",
     "data": "2026-12-06T01:51:14.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "France to slash Russian tourist visas by half in 2027",
-    "resumo": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T01:31:54.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -261,15 +279,6 @@
     "data": "2026-12-06T01:11:09.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "New Yorkers march to honour Chinese chef killed in subway attack",
-    "resumo": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T01:04:55.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "The Firing Squad Execution of the Fort Hood Killer",
@@ -277,6 +286,15 @@
     "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
     "imagem": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
     "data": "2026-12-06T01:00:05.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Do you need a back-up bank account? Why millions of people already have one",
+    "resumo": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-12-06T00:57:49.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -936,22 +954,13 @@
     "data": "2026-12-05T05:21:30.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "resumo": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
-    "data": "2026-12-05T03:48:08.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
-    "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "resumo": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-    "data": "2026-12-05T02:34:15.000Z"
+    "titulo": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "resumo": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+    "data": "2026-12-05T03:44:06.000Z"
   },
   {
     "categoria": "Economia",
@@ -961,6 +970,15 @@
     "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
     "data": "2026-12-05T02:08:26.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "resumo": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3fc/live/9fe6d8b0-eff8-11f1-94e8-f5fc2bd6120d.jpg",
+    "data": "2026-12-05T01:32:28.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -1134,17 +1152,8 @@
     "data": "2026-12-04T07:36:17.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Number of billionaires hits record high, banking giant says",
-    "resumo": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-    "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f82/live/18b24860-efcc-11f1-99b6-a35a62fa4264.jpg",
-    "data": "2026-12-04T01:51:56.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "Why people see totally different social media comments",
     "resumo": "Why do Facebook and Instagram show different comments to different people and does it matter?",
     "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
