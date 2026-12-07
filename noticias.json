@@ -1,7 +1,133 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Eisenkot says he's ready to form Israeli government",
+    "resumo": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+    "data": "2026-12-07T01:32:32.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Eisenkot wants to be different from Netanyahu",
+    "resumo": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T01:24:56.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Father of Vancouver teen who died by suicide speaks out following arrest of alleged online extremist in U.S.",
+    "resumo": "The father of a Vancouver teenager who died by suicide nearly two years ago is seeking accountability following the arrest of a teen in Washington state who is accused of online extortion and the coercion of minors.",
+    "link": "https://www.cbc.ca/news/canada/british-columbia/father-of-penelope-sokolowski-vancouver-on-culprit-s-arrest-9.7450540?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/198c9400-6720-4011-a4c1-bc448d354b9d,1796604153175/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C2576%2C1449%29%3B",
+    "data": "2026-12-07T01:23:55.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Context as Eisenkot says he has formed a new government in Israel",
+    "resumo": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu&#039;s rule.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T01:22:26.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Astronauta da Artemis 2 conta como foi chegar à Lua e revela perrengue com banheiro no espaço",
+    "resumo": "Fantástico faz entrevista exclusiva com piloto da missão Artemis 2: \"Parece ficção científica\" O astronauta americano Victor Glover, um dos quatro tripulantes da Artemis 2, missão que levou seres humanos de volta às proximidades da Lua depois de mais de 50 anos, esteve em São Paulo (SP) nesta semana e concedeu uma entrevista exclusiva ao ",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/astronauta-da-artemis-2-conta-como-foi-chegar-a-lua-e-revela-perrengue-com-banheiro-no-espaco.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gakRkR4-YRvK2xwnjQfpaQBBOlQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/u/EmADfWSOejbULoF4pCfw/videoframe-572328.png",
+    "data": "2026-12-07T01:20:42.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+    "resumo": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
+    "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
+    "data": "2026-12-07T01:18:47.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+    "resumo": "The Knesset meets this week to vote on Eisenkot&#039;s government, which could mark the end of Netanyahu&#039;s political career.",
+    "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T01:14:39.000Z"
+  },
+  {
     "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
+    "fonte": "The Verge",
+    "titulo": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+    "resumo": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups [&#82",
+    "link": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-07T01:05:21.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Tem um menino aqui de sete meses, tá sem leite': o drama de migrantes na travessia aos EUA",
+    "resumo": "Coiote cobra mais de R$ 100 mil para levar brasileiros ilegalmente aos EUA Uma investigação da Polícia Federal revelou os bastidores de uma rede internacional de contrabando de migrantes que levou 623 pessoas ilegalmente do Brasil para os Estados Unidos. O esquema era comandado, segundo os investigadores, por Wenderson Alves Bento, conhec",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/tem-um-menino-aqui-de-sete-meses-ta-sem-leite-o-drama-de-migrantes-na-travessia-aos-eua.ghtml",
+    "imagem": null,
+    "data": "2026-12-07T00:59:52.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Uruguaio procurado pela Interpol é preso em ação da Polícia Federal em Búzios, no RJ",
+    "resumo": "Um uruguaio procurado pela Interpol foi preso na madrugada deste domingo (6) em Armação dos Búzios pela Polícia Federal PF Um uruguaio procurado internacionalmente foi preso na madrugada deste domingo (6) em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. Segundo a Polícia Federal, o homem, que não teve o nome divulgado, estava",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/uruguaio-procurado-pela-interpol-e-preso-em-acao-da-policia-federal-em-buzios-no-rj.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/QjC8zRJPpe7-dfUX_EYJweMQeNg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/p/ksGraJS9AGXyDBlZGZOQ/whatsapp-image-2026-12-06-at-20.15.57.jpeg",
+    "data": "2026-12-07T00:59:25.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "resumo": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+    "data": "2026-12-07T00:45:21.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US military launches another boat strike in Caribbean Sea, killing two",
+    "resumo": "The death toll from Donald Trump&#039;s boat-strike campaign has risen to more than 250 since its launch in September 2025.",
+    "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T00:40:11.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fogo vira arma de criminosos para ocupar terras na Amazônia",
+    "resumo": "Incêndios criminosos castigam a região Norte do Brasil Os incêndios que devastam o oeste do Pará são usados por grupos criminosos para ocupar ilegalmente terras, ampliar áreas de criação de gado e explorar recursos da floresta. É o que apontam investigações do Ministério Público Federal (MPF) e operações de fiscalização do Instituto Brasi",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/fogo-vira-arma-de-criminosos-para-ocupar-terras-na-amazonia.ghtml",
+    "imagem": null,
+    "data": "2026-12-07T00:33:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Roscoe’s House of Chicken ’n Waffles Closes All Locations",
+    "resumo": "The chain, visited by presidents and musicians, was a beacon of Black culture and a go-to for soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.",
+    "link": "https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/06/us/06nat-roscoes/06nat-roscoes-mediumSquareAt3X.jpg",
+    "data": "2026-12-07T00:32:34.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
     "titulo": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
     "resumo": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
     "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
@@ -30,7 +156,7 @@
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "Aeroporto Internacional de SP monta árvore de Natal gigante no meio de pista de pousos e decolagens",
-    "resumo": "Árvore de Natal montada em pista do Aeroporto Internacional de São Paulo, em Guarulhos Reprodução O Aeroporto Internacional de São Paulo, em Guarulhos, na Grande São Paulo, montou uma árvore de Natal gigante em uma pista de pousos e decolagens. A estrutura tem 98 metros de comprimento por 45 metros de largura e foi formada com cerca de 30",
+    "resumo": "Concessionária monta árvore de Natal com 30 veículos na pista do Aeroporto de Guarulhos O Aeroporto Internacional de São Paulo, em Guarulhos, na Grande São Paulo, montou uma árvore de Natal gigante em uma pista de pousos e decolagens. A estrutura tem 98 metros de comprimento por 45 metros de largura e foi formada com cerca de 30 veículos ",
     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/aeroporto-internacional-de-sp-monta-arvore-de-natal-gigante-no-meio-de-pista-de-pousos-e-decolagens.ghtml",
     "imagem": "https://s2-g1.glbimg.com/Lo6lkIwv_OXVtl5F8RAJGHrnwVc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/s/tz7sRxSI26mSxhe9f4sg/arvore-de-natal-aeroporto.png",
     "data": "2026-12-07T00:20:56.000Z"
@@ -45,19 +171,10 @@
     "data": "2026-12-07T00:20:21.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-    "resumo": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
-    "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
-    "data": "2026-12-07T00:17:12.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "G1",
     "titulo": "'Cinco dias na UTI não é fácil': participantes relatam drama após corrida na lama em SP",
-    "resumo": "Evento com lama tem contaminação por leptospirose reprodução/TV Globo Uma corrida de obstáculos realizada em Atibaia (SP) deixou pelo menos 32 participantes com suspeita de leptospirose. A prova, organizada pela empresa Brutus Race, aconteceu no dia 8 de novembro e reuniu cerca de 6 mil pessoas. Alguns competidores precisaram ser hospital",
+    "resumo": "'Cinco dias na UTI não é fácil': participantes relatam drama após corrida na lama em SP Uma corrida de obstáculos realizada em Atibaia (SP) deixou pelo menos 32 participantes com suspeita de leptospirose. A prova, organizada pela empresa Brutus Race, aconteceu no dia 8 de novembro e reuniu cerca de 6 mil pessoas. Alguns competidores preci",
     "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/cinco-dias-na-uti-nao-e-facil-participantes-relatam-drama-apos-corrida-na-lama-em-sp.ghtml",
     "imagem": "https://s2-g1.glbimg.com/W203UpIsGtcE5sO_mr266nwHtRU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/u/g346zDSTywAioEK7pDfQ/videoframe-3712700.png",
     "data": "2026-12-07T00:15:11.000Z"
@@ -126,24 +243,6 @@
     "data": "2026-12-06T23:54:27.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Roscoe’s House of Chicken ’n Waffles Closes All Locations",
-    "resumo": "The chain, visited by presidents and musicians, was a beacon of Black culture and soul food in the Los Angeles area. But it was mired in a long-running bankruptcy case and ran out of time and money.",
-    "link": "https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/06/us/06nat-roscoes/06nat-roscoes-mediumSquareAt3X.jpg",
-    "data": "2026-12-06T23:51:35.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso em eleição suplementar",
-    "resumo": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso em eleição suplementar Inter TV Eleitores de São Miguel do Gostoso voltaram às urnas neste domingo (6) para eleger um novo prefeito. Jean dos Morros venceu a eleição suplementar com 82,35% dos votos válidos. O pleito ocorreu devido à cassação do prefeito eleito em 2024. O candidat",
-    "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/06/jean-dos-morros-e-eleito-prefeito-de-sao-miguel-do-gostoso-em-eleicao-suplementar.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/QENJI2eLG5NdZ01SftUWyHTrhhg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/n/vqhVYsTh6wEPHVyzpYMg/photo-2026-12-06-15-59-09.jpg",
-    "data": "2026-12-06T23:50:43.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Traveller returning from DRC tested for possible Ebola in Australia",
@@ -151,33 +250,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-06T23:48:53.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'A gente já estava preparando aonde seria o velório': a recuperação de Pedro Severino após grave acidente",
-    "resumo": "Fantástico mostra a recuperação surpreendente de Pedro Severino O jogador de futebol Pedro Severino, de 21 anos, voltou a treinar em campo depois de sofrer um grave acidente de trânsito que quase tirou sua vida. Após passar por quatro cirurgias e ficar 96 dias internado, o jovem segue uma rotina intensa de reabilitação e tem um objetivo: ",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/a-gente-ja-estava-preparando-aonde-seria-o-velorio-a-recuperacao-de-pedro-severino-apos-grave-acidente.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/dT_sPhwPr4RsvHJPCGh7CnfFiek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/I/ANohfuREaThUbMONSJHQ/videoframe-2223767.png",
-    "data": "2026-12-06T23:48:29.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Árvore de Natal da Enseada de Botafogo é inaugurada neste domingo",
-    "resumo": "Árvore de Natal da Enseada de Botafogo é inaugurada neste domingo A Árvore de Natal da Enseada de Botafogo foi inaugurada neste domingo (6), como uma das principais atrações da temporada no estado. O evento foi celebrado com um show dos Gilsons convidando Gilberto Gil. Árvore de Natal da Enseada de Botafogo é inaugurada Carlos De Lannoy O",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/arvore-de-natal-da-enseada-de-botafogo-e-inaugurada-neste-domingo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/RsGrsvZta0lP35pcLj0wBLCnvNY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/u/K33NfuQKWhtm8oxJMhYQ/montagem-horizontal-1200px-33-.jpg",
-    "data": "2026-12-06T23:42:07.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel",
-    "resumo": "Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder Gadi Eisenkot, de 66 anos, anunciou neste domingo (6) que conseguiu formar uma coalizão de governo e comunicou o resultado ao presidente de Israel, Isaac Herzog. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Ex-chefe do Estado-Maior das Fo",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/d2cTS2sTYgXYXkNYS3-UkV6rnlo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/b/RgvbzCSoedNd42lW4zEA/2026-11-07t195302z-326741202-rc2zboa2w47e-rtrmadp-3-israel-election.jpg",
-    "data": "2026-12-06T23:40:22.000Z"
   },
   {
     "categoria": "Internacional",
@@ -223,15 +295,6 @@
     "link": "https://www.cbc.ca/news/world/eisenkot-government-israel-9.7450272?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/ae480ccd-445e-4563-97ea-5e33fb729e89,1796591823973/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C234%2C4500%2C2531%29%3B",
     "data": "2026-12-06T22:45:08.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Eisenkot says he's ready to form Israeli government",
-    "resumo": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-    "data": "2026-12-06T22:43:46.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -295,42 +358,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-06T21:19:03.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Five children killed as landslide buries family home in Ecuador",
-    "resumo": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T21:17:08.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-    "resumo": "Qatar’s Prime Minister praised US President Donald Trump’s willingness to engage with adversaries.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T21:14:16.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-    "resumo": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil&#039;s democracy, despite Lula&#039;s opposition.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T21:07:38.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Eisenkot announces new government in Israel",
-    "resumo": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T21:05:56.000Z"
   },
   {
     "categoria": "Brasil",
@@ -461,10 +488,10 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Dozens gather in Montreal to commemorate 37th anniversary of Polytechnique massacre",
+    "titulo": "Montreal commemorates 37th anniversary of Polytechnique massacre",
     "resumo": "",
     "link": "https://www.cbc.ca/news/canada/montreal/polytechnique-commemoration-ceremony-2026-9.7450161?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/b428d146-c989-40c6-88a4-8c79cf21788e,1796589889604/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
+    "imagem": "https://i.cbc.ca/ais/1eeef864-5f19-4de1-af1e-33e5221c4296,1796602494815/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3840%2C2160%29%3B",
     "data": "2026-12-06T19:02:27.000Z"
   },
   {
@@ -713,15 +740,6 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Surfer dies in shark attack in eastern Australia",
-    "resumo": "Police identified the surfer as 22-year-old Phillip Davies.",
-    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7fe/live/831aa230-f1c8-11f1-aaf7-65b2a1633953.jpg",
-    "data": "2026-12-06T13:24:41.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
     "titulo": "One year on from Bondi Beach shooting, Australia remembers",
     "resumo": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
     "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
@@ -900,15 +918,6 @@
     "data": "2026-12-06T09:00:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Despite deadly route, Canary Islands overwhelmed by record migrant arrivals in November",
-    "resumo": "Spain's Canary Islands, home to around two million people, have received nearly 29,000 migrants this year — most of them in the past two months alone.",
-    "link": "https://www.cbc.ca/news/world/canary-islands-migrant-influx-spanish-government-9.7449083?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1d408c9f-9b23-47ea-a44c-c7c62caf64f7,1796424562536/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C64%2C4668%2C2625%29%3B",
-    "data": "2026-12-06T09:00:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Canada&apos;s Barrick suspends Pakistan mining operations after militants kill 8",
@@ -1035,15 +1044,6 @@
     "data": "2026-12-05T16:07:00.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-    "resumo": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launchin",
-    "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-05T16:00:00.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -1141,15 +1141,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
     "imagem": null,
     "data": "2026-12-04T17:53:21.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "resumo": "Economists had expected the economy to add 90,000 in the month.",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
-    "data": "2026-12-04T14:59:42.000Z"
   },
   {
     "categoria": "Economia",
