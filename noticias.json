@@ -1,12 +1,129 @@
 [
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
     "resumo": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f6e/live/6cc57340-f1da-11f1-ba81-03201ef9990f.jpg",
-    "data": "2026-12-07T02:50:03.000Z"
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+    "data": "2026-12-07T03:47:59.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US admits F-16 shot down by ‘friendly fire’",
+    "resumo": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T03:38:10.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "A vida sexual das novas gerações - O Assunto #1860",
+    "resumo": "Durante décadas, a liberdade sexual foi uma das grandes bandeiras da juventude. Mas algo está mudando no comportamento das novas gerações. Em 2018, a revista americana The Atlantic batizou esse fenômeno de “recessão sexual”. E um estudo publicado na revista científica The Lancet em novembro mostrou que um em cada três jovens britânicos de",
+    "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/07/a-vida-sexual-das-novas-geracoes-o-assunto-1860.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/IUH15iGtAu8KtBGZqa_NWzBrHwE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/A/AapazBTV6zM0jGpglRVw/pexels-ketut-subiyanto-4746703.jpg",
+    "data": "2026-12-07T03:30:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+    "resumo": "Hezbollah supporters began withdrawing from Beirut’s main airport road after the group called for it to be reopened.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T03:24:48.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Search for missing Malaysia Airlines Flight MH370 resumes",
+    "resumo": "Malaysia&#039;s Transport Ministry says the search will ⁠be conducted intermittently over a cumulative period of 60 days.",
+    "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T03:15:58.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Como escolher pisos e revestimentos para preparar a área gourmet para o verão",
+    "resumo": "Com a chegada do verão, áreas gourmet, varandas e espaços próximos à piscina passam a ser usados com mais frequência. Para quem pretende renovar esses ambientes, vale observar não apenas a aparência, mas também onde cada material será aplicado e como ele vai se relacionar com os demais elementos. A combinação dos acabamentos valoriza a in",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/07/como-escolher-pisos-e-revestimentos-para-preparar-a-area-gourmet-para-o-verao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/CwI8bGm0VK4KLlnwSznkjWEvmmA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/o/XkjOk2TUaeG8RGX3Mz8g/formato-g1.-55-.png",
+    "data": "2026-12-07T03:05:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Death toll in central Nigeria village attacks rises to 98",
+    "resumo": "Community leader says more bodies have been discovered in different locations following the attacks.",
+    "link": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T03:04:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Agendamentos digitais de serviços de Arquitetura e Saneamento",
+    "resumo": "Agendamentos disponíveis para serviços de Arquitetura e Saneamento pela plataforma Colab Secom A Prefeitura de Rio das Ostras ampliou os canais digitais de atendimento da Secretaria de Licenciamento, Habitação e Urbanismo, com a disponibilização de agendamentos para serviços de Arquitetura e Saneamento pela plataforma Colab. Nos primeiros",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/07/agendamentos-digitais-de-servicos-de-arquitetura-e-saneamento.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/yuoN6kys-ZPrAmvKB29Jp6wFONE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/6/y9VEt3RyKRNGchHM7ocA/320x180-foto-destaque-horizontal-7-.png",
+    "data": "2026-12-07T03:04:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Starlink leva internet de alta velocidade ao campo para superar desafios",
+    "resumo": "Starlink: a tecnologia certa para superar qualquer desafio de conexão, inclusive no campo Assessoria Tomar decisões rápidas, usar recursos com estratégia e agir sob pressão. São desafios que os participantes do reality show Agro, O Desafio enfrentam a cada prova e que quem vive do campo conhece bem no dia a dia. Para superá-los, é preciso",
+    "link": "https://g1.globo.com/go/goias/especial-publicitario/starlink/noticia/2026/12/07/starlink-leva-internet-de-alta-velocidade-ao-campo-para-superar-desafios.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/kBWMcLykKmGJE9q-21Iudg0GDE8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/P/2j5MWWTdOqnXGlR1KDxQ/internet-rapida-e-estavel-starlink.png",
+    "data": "2026-12-07T03:01:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Starlink leva internet de alta velocidade ao campo para superar desafios",
+    "resumo": "Starlink: a tecnologia certa para superar qualquer desafio de conexão, inclusive no campo Assessoria Tomar decisões rápidas, usar recursos com estratégia e agir sob pressão. São desafios que os participantes do reality show Agro, O Desafio enfrentam a cada prova e que quem vive do campo conhece bem no dia a dia. Para superá-los, é preciso",
+    "link": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/starlink/noticia/2026/12/07/starlink-leva-internet-de-alta-velocidade-ao-campo-para-superar-desafios.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/kBWMcLykKmGJE9q-21Iudg0GDE8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/P/2j5MWWTdOqnXGlR1KDxQ/internet-rapida-e-estavel-starlink.png",
+    "data": "2026-12-07T03:01:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Starlink leva internet de alta velocidade ao campo para superar desafios",
+    "resumo": "Starlink: a tecnologia certa para superar qualquer desafio de conexão, inclusive no campo Assessoria Tomar decisões rápidas, usar recursos com estratégia e agir sob pressão. São desafios que os participantes do reality show Agro, O Desafio enfrentam a cada prova e que quem vive do campo conhece bem no dia a dia. Para superá-los, é preciso",
+    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/especial-publicitario/starlink/noticia/2026/12/07/starlink-leva-internet-de-alta-velocidade-ao-campo-para-superar-desafios.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/kBWMcLykKmGJE9q-21Iudg0GDE8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/P/2j5MWWTdOqnXGlR1KDxQ/internet-rapida-e-estavel-starlink.png",
+    "data": "2026-12-07T03:01:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Dia 8 de dezembro é feriado? Veja quais capitais terão folga na terça-feira",
+    "resumo": "Festa de Nossa Senhora da Conceição acontece nesta terça-feira em Manaus Catedral Metropolitana de Manaus Na próxima terça-feira (8), é celebrado o Dia de Nossa Senhora da Conceição, também conhecido como Dia da Imaculada Conceição. A data marca a crença na concepção de Maria sem pecado original e é celebrada com missas, procissões e fest",
+    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/dia-8-de-dezembro-e-feriado-veja-quais-capitais-terao-folga.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/_UUyMc3e1p-FlMqmg9B7kXd_naY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/Q/VpvF2TTUKJK71W1zQfQg/festa-de-nossa-senhora-da-conceicao-acontece-nesta-segunda-feira-em-manaus-foto-catedral-metropolitana-de-manaus.jpg",
+    "data": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Casal que foi morar junto 15 dias após se conhecer em festa enfrentou críticas de amigos e familiares para permanecer unido",
+    "resumo": "Baianos se conhecem em festa, vão morar juntos e casamento já dura 35 anos O casal de baianos que foi morar junto 15 dias após se conhecer em uma festa, em Salvador, revelou ter enfrentado críticas de amigos e familiares para permanecer unido. Cláudia Sobrinho e Nonato de Pinho comemoraram 35 anos de casamento na última sexta-feira (4), m",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/07/casal-que-foi-morar-junto-15-dias-apos-se-conhecer-em-festa-enfrentou-criticas-de-amigos-e-familiares-para-permanecer-unido.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/I3UEQGDBA70qis129jIgIweUfw4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/N/jfLuGoQKqYis1sHlOtMw/foto-1-golpista-5-.png",
+    "data": "2026-12-07T03:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fuvest 2027 aplica provas do segundo dia da segunda fase nesta segunda-feira",
+    "resumo": "2ª fase do vestibular da Fuvest BIA BORGES / ESTADÃO CONTEÚDO A Fuvest aplica nesta segunda-feira (7) o segundo dia de provas da segunda fase do vestibular 2027. Ao todo, 31.682 candidatos foram convocados para esta etapa e disputam 8.147 vagas na Universidade de São Paulo (USP). No primeiro dia de provas, realizado neste domingo (6), a a",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/fuvest-2027-aplica-provas-do-segundo-dia-da-segunda-fase-nesta-segunda-feira.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/EC_Cw8AtpuvHCNH6RWv_P1sFu0Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/D/X930pjQTe4GNNKUG2mVQ/fuvest-segunda-fase.jpg",
+    "data": "2026-12-07T03:00:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -16,6 +133,15 @@
     "link": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
     "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-schumer-reax-top-gjvp/07nat-schumer-reax-top-gjvp-mediumSquareAt3X.jpg",
     "data": "2026-12-07T02:46:51.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "American detained by Israel, US Embassy refused to help",
+    "resumo": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T02:42:51.000Z"
   },
   {
     "categoria": "Internacional",
@@ -65,6 +191,15 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
+    "titulo": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+    "resumo": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
+    "data": "2026-12-07T01:35:32.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
     "titulo": "Eisenkot says he's ready to form Israeli government",
     "resumo": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
     "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
@@ -99,15 +234,6 @@
     "data": "2026-12-07T01:22:26.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Astronauta da Artemis 2 conta como foi chegar à Lua e revela perrengue com banheiro no espaço",
-    "resumo": "Fantástico faz entrevista exclusiva com piloto da missão Artemis 2: \"Parece ficção científica\" O astronauta americano Victor Glover, um dos quatro tripulantes da Artemis 2, missão que levou seres humanos de volta às proximidades da Lua depois de mais de 50 anos, esteve em São Paulo (SP) nesta semana e concedeu uma entrevista exclusiva ao ",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/astronauta-da-artemis-2-conta-como-foi-chegar-a-lua-e-revela-perrengue-com-banheiro-no-espaco.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/gakRkR4-YRvK2xwnjQfpaQBBOlQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/u/EmADfWSOejbULoF4pCfw/videoframe-572328.png",
-    "data": "2026-12-07T01:20:42.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
@@ -135,24 +261,6 @@
     "data": "2026-12-07T01:05:21.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos",
-    "resumo": "Coiote cobra mais de R$ 100 mil para levar brasileiros ilegalmente aos EUA Uma investigação da Polícia Federal revelou os bastidores de uma rede internacional de contrabando de migrantes que levou 623 pessoas ilegalmente do Brasil para os Estados Unidos. O esquema era comandado, segundo os investigadores, por Wenderson Alves Bento, conhec",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/tem-um-menino-aqui-de-sete-meses-ta-sem-leite-o-drama-de-migrantes-na-travessia-aos-eua.ghtml",
-    "imagem": null,
-    "data": "2026-12-07T00:59:52.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Uruguaio procurado pela Interpol é preso em ação da Polícia Federal em Búzios, no RJ",
-    "resumo": "Um uruguaio procurado pela Interpol foi preso na madrugada deste domingo (6) em Armação dos Búzios pela Polícia Federal PF Um uruguaio procurado internacionalmente foi preso na madrugada deste domingo (6) em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. Segundo a Polícia Federal, o homem, que não teve o nome divulgado, estava",
-    "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/06/uruguaio-procurado-pela-interpol-e-preso-em-acao-da-policia-federal-em-buzios-no-rj.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/QjC8zRJPpe7-dfUX_EYJweMQeNg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/p/ksGraJS9AGXyDBlZGZOQ/whatsapp-image-2026-12-06-at-20.15.57.jpeg",
-    "data": "2026-12-07T00:59:25.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -171,15 +279,6 @@
     "data": "2026-12-07T00:40:11.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Fogo vira arma de criminosos para ocupar terras na Amazônia",
-    "resumo": "Incêndios criminosos castigam a região Norte do Brasil Os incêndios que devastam o oeste do Pará são usados por grupos criminosos para ocupar ilegalmente terras, ampliar áreas de criação de gado e explorar recursos da floresta. É o que apontam investigações do Ministério Público Federal (MPF) e operações de fiscalização do Instituto Brasi",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/fogo-vira-arma-de-criminosos-para-ocupar-terras-na-amazonia.ghtml",
-    "imagem": null,
-    "data": "2026-12-07T00:33:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Roscoe’s House of Chicken ’n Waffles Closes All Locations",
@@ -196,51 +295,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
     "data": "2026-12-07T00:28:13.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Montanhas de Avatar, ponte de vidro e tofu fedido: Fantástico explora parque na China com guia de 9 anos",
-    "resumo": "A ponte de vidro mais assustadora da China! Vai encarar? Uma ponte de vidro a 360 metros de altura, montanhas que parecem flutuar entre as nuvens e uma comida com cheiro de esgoto. Essas são algumas das atrações de Zhangjiajie, na China, região que ficou conhecida mundialmente pelas paisagens associadas ao filme \"Avatar\". O repórter Felip",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/montanhas-de-avatar-ponte-de-vidro-e-tofu-fedido-fantastico-explora-parque-na-china-com-guia-de-9-anos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ukdvx3iXZeXLmIQBC13InoT10lQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/h/BkjPnqQA6P4fzSdO1JhQ/videoframe-4414955.png",
-    "data": "2026-12-07T00:24:57.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mega-Sena: aposta de Palmas acerta cinco dezenas e leva R$ 38 mil",
-    "resumo": "Bilhetes da Mega-Sena, em imagem de arquivo Marcelo Brandt/G1 Uma aposta registrada em Palmas acertou cinco dezenas no concurso 3095 da Mega-Sena e ganhou R$ 38.499,07. Veja os números sorteados: 47 - 60 - 36 - 46 - 33 - 44 O sorteio da Mega-Sena foi realizado na manhã deste domingo (6), em São Paulo. Uma aposta registrada em Brejo Santo ",
-    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/06/mega-sena-aposta-de-palmas-acerta-cinco-dezenas-e-leva-r-38-mil.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/PiWlLi5ewKcoHIeUBaB5eWHX9Yg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/n/hYlvhFRMWHYN7QY4XkQg/edicao-imagens-g1-45-.png",
-    "data": "2026-12-07T00:24:04.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Aeroporto Internacional de SP monta árvore de Natal gigante no meio de pista de pousos e decolagens",
-    "resumo": "Concessionária monta árvore de Natal com 30 veículos na pista do Aeroporto de Guarulhos O Aeroporto Internacional de São Paulo, em Guarulhos, na Grande São Paulo, montou uma árvore de Natal gigante em uma pista de pousos e decolagens. A estrutura tem 98 metros de comprimento por 45 metros de largura e foi formada com cerca de 30 veículos ",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/06/aeroporto-internacional-de-sp-monta-arvore-de-natal-gigante-no-meio-de-pista-de-pousos-e-decolagens.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Lo6lkIwv_OXVtl5F8RAJGHrnwVc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/s/tz7sRxSI26mSxhe9f4sg/arvore-de-natal-aeroporto.png",
-    "data": "2026-12-07T00:20:56.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'Instinto de mãe': mulher protege filha de 2 anos durante queda em buraco em SP",
-    "resumo": "Calçada cede e engole mãe com filha no colo em Sumaré, SP. Uma família caiu em um buraco depois que uma calçada desabou em frente a uma padaria em Sumaré (SP). O acidente foi registrado por uma câmera de segurança. Uma menina de apenas dois anos estava no colo da mãe no momento da queda. As imagens mostram o momento em que Andréia Nogueir",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/instinto-de-mae-mulher-protege-filha-de-2-anos-durante-queda-em-buraco-em-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/pGsLeZHMlgoS5klEts0uBXUNXtI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/G/Aaww8fRqCYcDxLEBWd6Q/videoframe-4110492.png",
-    "data": "2026-12-07T00:20:21.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'Cinco dias na UTI não é fácil': participantes relatam drama após corrida na lama em SP",
-    "resumo": "'Cinco dias na UTI não é fácil': participantes relatam drama após corrida na lama em SP Uma corrida de obstáculos realizada em Atibaia (SP) deixou pelo menos 32 participantes com suspeita de leptospirose. A prova, organizada pela empresa Brutus Race, aconteceu no dia 8 de novembro e reuniu cerca de 6 mil pessoas. Alguns competidores preci",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/cinco-dias-na-uti-nao-e-facil-participantes-relatam-drama-apos-corrida-na-lama-em-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/W203UpIsGtcE5sO_mr266nwHtRU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/u/g346zDSTywAioEK7pDfQ/videoframe-3712700.png",
-    "data": "2026-12-07T00:15:11.000Z"
   },
   {
     "categoria": "Economia",
@@ -277,33 +331,6 @@
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Traveller returning from DRC tested for possible Ebola in Australia",
-    "resumo": "New South Wales health authorities say the person has &#039;non-specific symptoms of an infection&#039; similar to those of Ebola.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T23:48:53.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-    "resumo": "A preliminary US assessment supports Iran&#039;s claim that another US aircraft targeted the fighter jet.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T23:36:49.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-    "resumo": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
-    "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T23:28:36.000Z"
   },
   {
     "categoria": "Canadá",
@@ -349,24 +376,6 @@
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
     "imagem": null,
     "data": "2026-12-06T22:40:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Qatar PM says Middle East security must come from within the region",
-    "resumo": "Sheikh Mohammed says restoring Palestinians&#039; rights is key to regional stability and normalisation with Israel.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T22:19:56.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Qatar’s PM says ending violence against Palestinians is a priority",
-    "resumo": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T22:07:48.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -801,24 +810,6 @@
     "data": "2026-12-06T12:25:35.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Hamas military chief killed in overnight Gaza strike",
-    "resumo": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-12-06T12:17:02.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Chicago Med star Marlyne Barrett dies aged 48",
-    "resumo": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82c2/live/22857360-f168-11f1-b77b-cf755c7e0b43.jpg",
-    "data": "2026-12-06T12:09:52.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Could a new treatment for West Nile and dengue come from… iguanas?",
@@ -929,9 +920,9 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
-    "titulo": "Canada&apos;s Barrick suspends Pakistan mining operations after militants kill 8",
+    "titulo": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
     "resumo": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-    "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg",
     "data": "2026-12-06T08:53:14.000Z"
   },
