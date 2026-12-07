@@ -1,5 +1,68 @@
 [
   {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+    "resumo": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f6e/live/6cc57340-f1da-11f1-ba81-03201ef9990f.jpg",
+    "data": "2026-12-07T02:50:03.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+    "resumo": "Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.",
+    "link": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-schumer-reax-top-gjvp/07nat-schumer-reax-top-gjvp-mediumSquareAt3X.jpg",
+    "data": "2026-12-07T02:46:51.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Pakistan says huge car bomb used in mine attack, blames India",
+    "resumo": "Pakistani interior minister accuses India&#039;s intelligence agency of orchestrating the deadly assault.",
+    "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-07T02:28:46.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Defesas civis da Serra do Rio alertam para chuva, Sumidouro tem RJ-242 interditada e Inmet prevê temporais com ventos e granizo: veja a previsão",
+    "resumo": "RJ-242 foi interditada pela Defesa Civil de Sumidouro, no sentido Soledade 2 x Águas Quentes Reprodução redes sociais As defesas civis de cidades da Região Serrana do Rio divulgaram avisos diante da previsão de chuva para os próximos dias. O Instituto Nacional de Meteorologia (Inmet) também publicou um aviso de perigo potencial válido da ",
+    "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/06/previsao-defesas-civis-da-serra-do-rio-alertam-para-chuva-sumidouro-tem-trecho-da-rj-242-interditado-e-inmet-preve-temporais-com-ventos-e-granizo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/wvBCHDde7IFMcpFjYPNzOonX5bg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/c/bsO6zWSzW6PHf3gAfp7w/rj-242-foi-interditada-pela-defesa-civil-de-sumidouro.png",
+    "data": "2026-12-07T02:24:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Os ucranianos querem acabar com a guerra', diz Zelensky sobre possível encontro com Putin organizado por Lula",
+    "resumo": "Zelensky diz que aceitaria encontrar Putin caso presidente Lula organize reunião O presidente da Ucrânia, Volodymyr Zelensky, afirmou que aceitaria participar de um encontro com o presidente russo, Vladimir Putin, caso a reunião fosse organizada pelo presidente Luiz Inácio Lula da Silva. A declaração foi dada em entrevista exclusiva ao Fa",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/os-ucranianos-querem-acabar-com-a-guerra-diz-zelensky-sobre-possivel-encontro-com-putin-organizado-por-lula.ghtml",
+    "imagem": null,
+    "data": "2026-12-07T02:08:35.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "The National | Eisenkot says he's formed a new government",
+    "resumo": "Dec. 6, 2026 | Israel's Gadi Eisenkot announces he's formed a new government to oust Prime Minister Benjamin Netanyahu. Canadians prepare to head to the polls in six crucial federal byelections. Plus, the moment Talk learned he would represent Canada in Eurovision.",
+    "link": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/fa41acba-338b-4f02-a1c8-b6ff2d308f11,1793794144270/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
+    "data": "2026-12-07T02:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Câmeras mostram tiroteio de 15 minutos entre Bope e PM que matou policial no Rio",
+    "resumo": "Imagens inéditas mostram PMs atirando contra PMs por 15 minutos no escuro Um tiroteio entre policiais do Batalhão de Operações Especiais (Bope) e do 18º Batalhão da Polícia Militar (BPM) terminou com um agente morto e outros cinco feridos em Jacarepaguá, na Zona Sudoeste do Rio de Janeiro. O confronto aconteceu na madrugada de 11 de outub",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/cameras-mostram-tiroteio-de-15-minutos-entre-bope-e-pm-que-matou-policial-no-rio.ghtml",
+    "imagem": null,
+    "data": "2026-12-07T01:57:17.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Eisenkot says he's ready to form Israeli government",
@@ -74,7 +137,7 @@
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "'Tem um menino aqui de sete meses, tá sem leite': o drama de migrantes na travessia aos EUA",
+    "titulo": "PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos",
     "resumo": "Coiote cobra mais de R$ 100 mil para levar brasileiros ilegalmente aos EUA Uma investigação da Polícia Federal revelou os bastidores de uma rede internacional de contrabando de migrantes que levou 623 pessoas ilegalmente do Brasil para os Estados Unidos. O esquema era comandado, segundo os investigadores, por Wenderson Alves Bento, conhec",
     "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/tem-um-menino-aqui-de-sete-meses-ta-sem-leite-o-drama-de-migrantes-na-travessia-aos-eua.ghtml",
     "imagem": null,
@@ -180,24 +243,6 @@
     "data": "2026-12-07T00:15:11.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Paulo Dantas renuncia ao governo de Alagoas um mês antes do fim do mandato",
-    "resumo": "Governador Paulo Dantas e ministro Silvio Almeida oficializam adesão de Alagoas ao Plano Nacional dos Direitos da Pessoa com Deficiência Governador Paulo Dantas e ministro Silvio Almeida oficializam adesão de Alagoas ao Plano Nacional dos Direitos da Pessoa com Deficiência O governador de Alagoas, Paulo Dantas (MDB), renunciou ao cargo ne",
-    "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/06/governador-de-alagoas-renuncia.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/k1VhUfJ1hsoWEIDFjafwLABnq5Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/B/w/kSbL5rT6KzaejXKQ35rA/materia-133-chamada-3.jfif",
-    "data": "2026-12-07T00:08:52.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Acidente com carreta carregada de peixes deixa dois mortos na RJ-186, em Santo Antônio de Pádua",
-    "resumo": "Carreta carregada de peixes tomba e deixa dois mortos em Santo Antônio de Pádua Dois homens morreram na tarde deste domingo (6) após uma carreta carregada de peixes tombar na RJ-186, no distrito de São Pedro, em Santo Antônio de Pádua, no Noroeste Fluminense. As vítimas foram identificadas como Sean Felipe da Silva, de 34 anos, e Antônio ",
-    "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/06/acidente-com-carreta-carregada-de-peixes-deixa-dois-mortos-na-rj-186-em-santo-antonio-de-padua.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/RA3_2CK4hYLn2A7avU3yN_I_X8Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/Q/XvKgwVTGKxPjPnm6IJlg/dois-ocupantes-de-carreta-morrem-apos-veiculo-tombar-na-rj-138-em-santo-antonio-de-padua.png",
-    "data": "2026-12-07T00:07:11.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Will more budget airlines go bankrupt and ticket prices go up?",
@@ -232,15 +277,6 @@
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-07T00:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Carro fica preso no fundo de carreta após batida na BA e motorista sobrevive; veículo ficou irreconhecível",
-    "resumo": "Homem sobrevive após carro ficar preso no fundo de carreta na BA Um homem ficou ferido depois que o carro que dirigia ficou preso no fundo de uma carreta, neste domingo (6). O acidente aconteceu em trecho da BR-116, entre Serrinha e Santa Bárbara, na região de Feira de Santana. Um longo congestionamento se formou no local, nos dois sentid",
-    "link": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/06/acidente-com-ferido-na-bahia.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Kdc33k1CgntyOG2rfSEmC_BCEG8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/3/IA0BXYTACt1X7BTHpkUg/acidente-aconteceu-em-trecho-da-ba-262-no-sudoeste-do-estado.-2026-12-06t203034.943.jpg",
-    "data": "2026-12-06T23:54:27.000Z"
   },
   {
     "categoria": "Internacional",
@@ -349,15 +385,6 @@
     "link": "https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/69145c72-5ba2-40e4-8ade-ac37e982c2ef,1796592096204/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C252%2C4841%2C2723%29%3B",
     "data": "2026-12-06T21:22:22.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-    "resumo": "Results show Barrow wins 39 percent of the vote, defeating main opposition candidate Ousainou Darboe.",
-    "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-06T21:19:03.000Z"
   },
   {
     "categoria": "Brasil",
@@ -529,15 +556,6 @@
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
     "imagem": null,
     "data": "2026-12-06T18:24:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Here’s the latest.",
-    "resumo": "His planned departure will end nearly half a century in Congress and clear the way for a major contest for a rare open Senate seat in New York.",
-    "link": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
-    "imagem": null,
-    "data": "2026-12-06T18:21:58.000Z"
   },
   {
     "categoria": "Brasil",
@@ -909,15 +927,6 @@
     "data": "2026-12-06T09:00:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "How Jesse McKeown's love for Newfoundland turned Below into a monster success",
-    "resumo": "CBC News talks to Below creator Jesse McKeown about how falling in love with a girl from Newfoundland and the province she grew up in led to creating one of the most successful Netflix series in years.",
-    "link": "https://www.cbc.ca/news/entertainment/jesse-mckeown-below-josh-hartnett-9.7447264?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/69a1d2ac-d5fe-44ae-85d6-221788e08fb5,1796429807998/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C3600%2C2025%29%3B",
-    "data": "2026-12-06T09:00:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Canada&apos;s Barrick suspends Pakistan mining operations after militants kill 8",
@@ -1044,8 +1053,8 @@
     "data": "2026-12-05T16:07:00.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "Keep AI under human control or risk extinction, Anthropic investor warns",
     "resumo": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
     "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
