@@ -1,5 +1,149 @@
 [
   {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
+    "resumo": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
+    "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-trump-qkjc/07dc-trump-qkjc-mediumSquareAt3X.jpg",
+    "data": "2026-12-08T03:45:42.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "ICE Seeks Custody of Man Arrested in Minnesota Police Chief’s Death",
+    "resumo": "Federal officials say the man is from Mexico and in the United States illegally. He is being held in jail while local prosecutors weigh possible charges.",
+    "link": "https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-minnesota-chief-jfzb/07nat-minnesota-chief-jfzb-mediumSquareAt3X.jpg",
+    "data": "2026-12-08T03:39:13.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "A troca de poder em Israel e a Era Netanyahu próxima ao fim - O Assunto #1861",
+    "resumo": "Em outubro, os israelenses foram às urnas e votaram para eleger o parlamento do país. Nenhum partido obteve a maioria das cadeiras, mas o presidente, Isaac Herzog, designou o líder da oposição para buscar a formação de um consenso. Neste domingo (6), Gadi Eisenkot afirmou que, enfim, conquistou apoio suficiente para formar um novo governo",
+    "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/08/a-troca-de-poder-em-israel-e-a-era-netanyahu-proxima-ao-fim-o-assunto-1861.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/usFgCx2gUJ-CXCfEnkqlryWDLZ4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/8/3wxHM4SKy6A3N1vWAF5g/2026-10-28t022716z-573042946-rc21coaakg7v-rtrmadp-3-israel-election.jpg",
+    "data": "2026-12-08T03:30:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "UK to enforce under-16 social media ban from May 2027",
+    "resumo": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+    "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T03:26:32.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+    "resumo": "Reino Unido planeja 'toque de recolher digital' para tirar jovens das redes sociais durante a madrugada O governo britânico confirmou que menores de 16 anos no Reino Unido serão proibidos de ter contas em redes sociais a partir de 26 de maio de 2027. Os ministros não especificaram quais plataformas deverão cumprir a norma — em vez disso, ",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/LqErIzBmqbME7pgC4GHcyxWj_70=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/b/efyCbtTKiaqEajA6z9Ig/sanket-mishra-r7abdi5ohta-unsplash.jpg",
+    "data": "2026-12-08T03:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Novo ciclone pode se formar nesta semana; Sul terá temporais e ventos de até 90 km/h",
+    "resumo": "Chuva em Porto Alegre (RS) em sexta-feira, 10 de maio de 2024. Nelson Almeida/AFP Uma nova sequência de tempestades deve atingir o Sul do Brasil ao longo desta semana, principalmente a partir de quarta-feira (9). A previsão é de chuva intensa, granizo e rajadas de vento de até 90 km/h, além da possibilidade de formação de um novo ciclone ",
+    "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/08/novo-ciclone-pode-se-formar-nesta-semana-sul-tera-temporais-e-ventos-de-ate-90-kmh.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/irw9ZdpSw_F1CTAjcPLjkccUtkA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/m/j/025KYMT92Jt1YI9B6e4w/portoalegre.jpg",
+    "data": "2026-12-08T03:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Veja de quais partidos são os candidatos alvo da Justiça Eleitoral por suspeita de ligação com organizações criminosas",
+    "resumo": "Milícia, facção e corrupção: candidatos responderam ação por envolvimento com o crime Os 42 candidatos que tiveram seus registros questionados na Justiça Eleitoral por suspeita de envolvimento com organizações criminosas nas eleições deste ano estão distribuídos entre 16 partidos políticos. O União Brasil concentra o maior número de casos",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/08/suspeita-crime-organizado-partidos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/mjIjs67UmhhvV-gM6sy8uAvN64s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/Z/Bjz6jcTQqc6mrFnbnUVw/261207-grafico-16-partidos-tiveram-alvo-de-acao-por-elo-com-o-crime.jpg",
+    "data": "2026-12-08T03:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "O tema espinhoso que ameaça os planos do rival de Netanyahu para formar governo em Israel",
+    "resumo": "Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder A exigência de manter a isenção do serviço militar obrigatório para os judeus ultraortodoxos é um tema polêmico em Israel, que foi uma dor de cabeça para Benjamin Netanyahu. Agora, a aposta de seu rival Gadi Eisenkot para formar um governo depende, em p",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/08/o-tema-espinhoso-que-ameaca-os-planos-do-rival-de-netanyahu-para-formar-governo-em-israel.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/_VDtlbk_kyv1VuqkFun7Xvg_tgc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/9/oLYAtRT2uAAzWjX3Y2qg/1.jpg",
+    "data": "2026-12-08T03:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Fundador de facção e de ‘alta periculosidade’: saiba quem é o 'Pablo Escobar de Goiás', alvo de tentativa de resgate na Bolívia",
+    "resumo": "Criminosos invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás' Engri Júnior de Almeida Maia, de 38 anos, o criminoso que um grupo de homens armados teria tentado resgatar de um hospital na Bolívia nesta segunda-feira (7), é apontado pelo Ministério Público de Goiás (MP-GO) como um dos fundadores e principais líderes ",
+    "link": "https://g1.globo.com/go/goias/noticia/2026/12/08/fundador-de-faccao-e-de-alta-periculosidade-saiba-quem-e-o-pablo-escobar-de-goias-alvo-de-tentativa-de-resgate-na-bolivia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/km78ct0ukAWvZdGXR3bczqMCPkU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/7/HUlCWQSHSF7DmjkgIN8Q/padrao-foto-texto-g1-1-.png",
+    "data": "2026-12-08T03:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Entenda a origem da devoção a Nossa Senhora da Conceição da Praia, padroeira da Bahia",
+    "resumo": "Celebração de Nossa Senhora da Conceição da Praia em Salvador Joilson César Muito antes de ser oficialmente reconhecida como padroeira da Bahia, Nossa Senhora da Conceição, que aqui ficou conhecida como Nossa Senhora da Conceição da Praia, já era venerada por gerações de fiéis no estado. Missas, trânsito e transporte: confira programação ",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/08/entenda-a-origem-da-devocao-a-nossa-senhora-da-conceicao-da-praia-padroeira-da-bahia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/7kO8LxtT96ars6HgZJDxrvFsAE0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/G/m/PwBMQARXGMkXrBs9jsog/whatsapp-image-2023-12-08-at-07.15.52-2-.jpeg",
+    "data": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mulher que foi morta a tiros ao buscar o filho na casa do ex-companheiro no RS registrou violência doméstica em 2022",
+    "resumo": "Mulher é morta a tiros ao buscar o filho na casa do ex no RS; irmão da vítima ficou ferido Emanuele Cristiane Spengler, de 26 anos, morta a tiros em Santa Cruz do Sul, na Região dos Vales no RS, já havia procurado a polícia para denunciar o ex-companheiro por violência doméstica em 2022. Na ocasião, a Justiça concedeu uma medida protetiva",
+    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/08/mulher-morta-tiros-filho-casa-ex-rs-violencia-domestica.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/vtoUdYm37_jZd5hPA6zCwdikCts=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/r/XE99JNSlaA4phzBgOGMw/g1.jpg",
+    "data": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Taxa para turistas no Rio pode pesar mais sobre aluguel por temporada e favorecer hotéis; entenda a disputa",
+    "resumo": "Câmara Municipal do Rio discute projeto que propôe taxa para turistas Uma proposta em discussão na Câmara Municipal do Rio para cobrar uma taxa de R$ 15 por pessoa e por diária de hospedagem pode ter efeitos diferentes sobre hotéis e imóveis de aluguel por temporada. Embora a cobrança prevista no projeto alcance os dois segmentos, represe",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/08/taxa-para-turistas-no-rio-pode-pesar-mais-sobre-aluguel-por-temporada.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/ehp0DFTTip5leco4OiIBZNGFwxk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/1/C/p8E2DLQTyVaZAhAuM2yA/8592990.jpg",
+    "data": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Alckmin começa a discutir equipe do Ministério da Segurança; vice se reuniu com diretores da PF e da PRF",
+    "resumo": "Agora no g1 Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o recém recriado Ministério da Segurança Pública, o vice-presidente Geraldo Alckmin deu início às discussões para formação da equipe do ministério. A nova pasta nasceu com a missão de colocar em prática as ações do governo para combater o crime organizado a",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/08/alckmin-comeca-a-discutir-equipe-do-ministerio-da-seguranca-vice-se-reuniu-com-diretores-da-pf-e-da-prf.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/2cu5Q3ja5-ne_B6zIIuKY_twf9w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/e/tGHw8rSMyCjxHyACReRQ/cadu-gomes-vpr.jpg",
+    "data": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+    "resumo": "Economista analisa pacote fiscal anunciado pelo governo O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta segunda-feira (7/12) um novo pacote de ações para equilibrar as contas públicas, com um conjunto de cortes de gastos e elevação da receita com aumento de tributos sobre bancos, Big Techs, produtores rurais de alta ",
+    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/UsKvjiyPmmWeS40p9xVUWvse50g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/i/HJ6v2QShAfiAzvBbB3Rg/55696353560-e57da3647c-k.jpg",
+    "data": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Câmara dos Deputados deve votar redução da maioridade penal para todos os crimes nesta terça",
+    "resumo": "Pesquisa mostra o que pensa o brasileiro sobre maioridade penal A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) que reduz a maioridade penal deve votar nesta teça-feira (8) a proposta. O relator na Câmara, deputado Mendonça Filho (PL-PE), propôs responsabilizar e prender adolescentes de 16",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/08/camara-dos-deputados-deve-votar-reducao-maioridade-penal-para-todos-os-crimes-nesta-terca.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/lFOpUTryGycjq_jAlzHOc_aIWjU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/4/YA8VsWR6eSGZoor8zmbg/img20260917101908252.jpg",
+    "data": "2026-12-08T03:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "India’s Modi mocked over staged ‘act of devotion’",
+    "resumo": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T02:51:36.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Australian police arrest citizen accused of spying for China",
@@ -9,24 +153,6 @@
     "data": "2026-12-08T02:29:42.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Vendaval derruba árvores e interrompe fornecimento de energia na Grande São Paulo",
-    "resumo": "Ventos fortes provocam queda de árvores, falta de luz e estragos na Grande São Paulo Na Grande São Paulo, um vendaval derrubou árvores e interrompeu o fornecimento de energia. Passava das 16h e boa parte do comércio de Ribeirão Pires, na Grande São Paulo, ainda calculava os prejuízos da falta de luz. “Vai ter boa perda. Uns R$ 2 mil para ",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/vendaval-derruba-arvores-e-interrompe-fornecimento-de-energia-na-grande-sao-paulo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/y2iWAA02GxAA69Szt5mCi1gKTx0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/D/0drIm5SgSGnc3pvuhGow/videoframe-122066.png",
-    "data": "2026-12-08T02:26:10.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Chuva provoca morte e inundações no interior de São Paulo",
-    "resumo": "Fortes chuvas provocam morte e inundações no interior de São Paulo No interior de São Paulo, a chuva provocou uma morte e inundações. A água invadiu condomínios e deixou moradores ilhados em Piracicaba. Voluntários usaram barcos e motos aquáticas para socorrer as famílias. “Tem muita gente ilhada dentro dos dois condomínios. A gente tento",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/chuva-provoca-morte-e-inundacoes-no-interior-de-sao-paulo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/XeLBHLvWT1gnATHJ0j3vWDcWpTA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/s/Rh9Zl0TAqkANDpKXqKiw/videoframe-7085282.png",
-    "data": "2026-12-08T02:16:53.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Reports of up to 100 killed in southern Somalia",
@@ -34,15 +160,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-08T02:14:29.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Bombeiros de 9 estados reforçam combate aos incêndios no Pará",
-    "resumo": "Pará recebe reforço de bombeiros de 9 estados para combater os incêndios florestais Bombeiros de nove estados estão se unindo para combater os incêndios no Pará. A situação é crítica no oeste do estado. Só do Amazonas chegaram 15 bombeiros e quatro viaturas. Eles estão atuando na região de Juruti, na divisa dos dois estados. “Nós somaremo",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/bombeiros-de-9-estados-reforcam-combate-aos-incendios-no-para.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/MRfakTdbFxx00JAIGUlfhYSaCnw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/k/XSx4i4T52MdD8372Zduw/videoframe-6973409.png",
-    "data": "2026-12-08T02:07:30.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -63,31 +180,13 @@
     "data": "2026-12-08T02:05:35.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Criminosos do Comando Vermelho criam 'tribunal do crime' para ameaçar e expulsar moradores em favela do Rio",
-    "resumo": "Polícia do Rio prende 11 homens em investigação sobre tortura a moradores da comunidade César Maia Em uma pequena favela do Rio de Janeiro, bandidos do Comando Vermelho criaram um \"tribunal do crime\". Eles ameaçam moradores, torturam moradores e expulsam pessoas da própria casa. A polícia prendeu 11 homens ligados ao grupo. Uma regra escr",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/criminosos-do-comando-vermelho-criam-tribunal-do-crime-para-ameacar-e-expulsar-moradores-em-favela-do-rio.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ruKvqlXH6FiZpPEYc13KpU8hNIc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/i/jbEOucThybpYpGTdcwYw/videoframe-6540089.png",
-    "data": "2026-12-08T02:00:24.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "The National | Polls about to close in federal byelections",
+    "titulo": "The National | Federal byelections results roll in",
     "resumo": "Dec. 7, 2026 | Voters head to the polls in six federal byelections across Saskatchewan, Ontario and Quebec. The Canadian pilot who dropped leaflets over Cuba says he's alive after crash-landing. And Interac says no sensitive data was accessed in an AI-assisted data breach.",
     "link": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/fa41acba-338b-4f02-a1c8-b6ff2d308f11,1793794144270/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C512%2C288%29%3B",
     "data": "2026-12-08T02:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Morre Maria Alice Moura, médica e ex-primeira-dama de Rondônia",
-    "resumo": "Maria Alice Silveira Moura Reprodução/redes sociais Maria Alice Silveira Moura, médica e ex-primeira-dama de Rondônia, morreu nesta segunda-feira (7), em Brasília. A morte foi comunicada pelo senador Confúcio Moura (MDB), marido dela, por meio de uma nota publicada nas redes sociais. Maria Alice era ginecologista e obstetra e foi uma das ",
-    "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/07/morre-maria-alice-moura-medica-e-ex-primeira-dama-de-rondonia.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/_Yy0bvoych0M_E2n5E-rE5UH0Sg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/k/cK1bfhT0SrlmRLX7gJCQ/design-sem-nome-23-.png",
-    "data": "2026-12-08T01:53:16.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -108,15 +207,6 @@
     "data": "2026-12-08T01:52:11.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Na viagem de 14 horas rumo ao Catar, jogadores do Palmeiras terão restrição do uso de telas e medicação para induzir o sono",
-    "resumo": "O Palmeiras já está viajando para Doha, no Catar, onde vai disputar a Copa Intercontinental. O Palmeiras viaja para Doha, no Catar, onde vai disputar a Copa Intercontinental. Embalado pela conquista da Copa do Brasil, o time vai em busca de mais um título em um ano inesquecível. O apito final marcou o início de um novo desafio: celebrar o",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/na-viagem-de-14-horas-rumo-ao-catar-jogadores-do-palmeiras-terao-restricao-do-uso-de-telas-e-medicacao-para-induzir-o-sono.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/xejK9kKUoX2nwX8lI20F78QPFGc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/n/EyKT5cQMe7NsxegXsKYw/videoframe-1087465.png",
-    "data": "2026-12-08T01:48:25.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
@@ -126,42 +216,6 @@
     "data": "2026-12-08T01:44:35.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Cientistas brasileiros descobrem na região de Abrolhos a maior floresta marinha tropical do mundo",
-    "resumo": "A maior floresta marinha tropical do mundo fica no Brasil Cientistas brasileiros descobriram a maior floresta marinha tropical do mundo. A área é em Abrolhos e é fundamental para o equilíbrio clima. A biodiversidade brasileira vai muito além do que se vê em terra firme. No fundo do mar, entre o sul da Bahia e o norte do Espírito Santo, es",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/cientistas-brasileiros-descobrem-na-regiao-de-abrolhos-a-maior-floresta-marinha-tropical-do-mundo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/GhVEMkowsnya_mCTdPiCJvC1Zo8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/e/Ao8i2PSDqBVdDDW2KAzA/videoframe-580768.png",
-    "data": "2026-12-08T01:37:33.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Avó e neto são indiciados por golpe imobiliário de R$ 350 mil com terreno de outra pessoa em Boa Vista",
-    "resumo": "2º Distrito Policial de Roraima Polícia Civil/Divulgação Uma mulher, de 65 anos, e o neto, de 23 anos, foram indiciados pela Polícia Civil por um golpe imobiliário de R$ 350 mil no bairro Tancredo Neves, na zona Oeste de Boa Vista. A investigação foi concluída nesta segunda-feira (7). O jovem foi indiciado por estelionato e a avó dele por",
-    "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/07/avo-e-neto-sao-indiciados-por-golpe-imobiliario-de-r-350-mil-com-terreno-de-outra-pessoa-em-boa-vista.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/mfihZ1dtQvsEtBBqmWmBPa35R-8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/8/yCT9ZqQRaPC74jobcCJg/2o-dp.jpeg",
-    "data": "2026-12-08T01:32:36.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ossada é encontrada durante obras de revitalização de largo histórico em Bragança, no PA",
-    "resumo": "Ossada é encontrada durante obras no Largo de São Benedito, em Bragança, no nordeste do Pará. Reprodução/Redes sociais Um conjunto de ossos foi encontrado nesta segunda-feira (7) durante as obras de revitalização do Largo de São Benedito, em Bragança, no nordeste do Pará. O material foi localizado na escavação para a instalação de uma fon",
-    "link": "https://g1.globo.com/pa/para/noticia/2026/12/07/ossada-e-encontrada-durante-obras-de-revitalizacao-de-largo-historico-em-braganca-no-pa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/PoKlxxqW7SlzQixyZCzlj-AyCK0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/5/TKoShcTUKjaMWwFNJ9KA/design-sem-nome-15-.png",
-    "data": "2026-12-08T01:31:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Pele e carne de pirarucu: indígenas do AM buscam novas formas de aproveitar pescado e aumentar renda",
-    "resumo": "Indígenas, pesquisadores e técnicos de órgãos federais participam de intercâmbio no Peru para aprender novas formas de manejo do pirarucu. Divulgação A troca de experiências entre indígenas e instituições do Peru sobre o manejo e o processamento do pirarucu buscou criar novas formas de aproveitar pescado e aumentar renda das populações or",
-    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/07/pele-e-carne-de-pirarucu-indigenas-do-am-buscam-novas-formas-de-aproveitar-pescado-e-aumentar-renda.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ejw_rD3jRJSRlWaX__1KLYXKy0w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/G/Tz3SHxQ52SflOpBmv5gQ/design-sem-nome-37-.png",
-    "data": "2026-12-08T01:30:47.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "German parties back unified candidate in state vote to block far-right AfD",
@@ -169,33 +223,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-08T01:27:35.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do Tempo no undefined",
-    "resumo": "Informações sobre temperatura, precipitação, umidade, direção e força do vento e próximos dias para undefined.",
-    "link": "https://g1.globo.com/previsao-do-tempo/rn/assu.ghtml",
-    "imagem": null,
-    "data": "2026-12-08T01:25:34.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
-    "resumo": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-trump-qkjc/07dc-trump-qkjc-mediumSquareAt3X.jpg",
-    "data": "2026-12-08T01:23:59.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Latam inaugura voos em Ji-Paraná, RO, com destino a São Paulo",
-    "resumo": "avião boeing latam Guilherme Ramos/Ramos Aviation A companhia aérea Latam iniciou nesta segunda-feira (7) a operação de voos em Ji-Paraná (RO). A nova rota liga o município ao Aeroporto Internacional de Guarulhos, em São Paulo, de onde os passageiros podem fazer conexões para outros destinos no Brasil e no exterior. Os voos serão realizad",
-    "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/07/latam-inaugura-voos-em-ji-parana-ro-com-destino-a-sao-paulo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/L94pHMYHdq2iOe8YJhFaoP5MGgA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/S/BJ5Db1SmyLVuiwWuBi0g/whatsapp-image-2026-09-24-at-16.27.29.jpeg",
-    "data": "2026-12-08T01:22:07.000Z"
   },
   {
     "categoria": "Economia",
@@ -468,15 +495,6 @@
     "data": "2026-12-07T22:30:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
-    "resumo": "Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-vance-kclp/07dc-vance-kclp-mediumSquareAt3X.jpg",
-    "data": "2026-12-07T22:16:39.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Força Nacional do SUS reforça atendimento a atingidos por incêndios",
@@ -493,15 +511,6 @@
     "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/mapletown-township-ontario-crash-family-members-killed-june-9.7451542?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/f302ce3a-9113-4ba9-a277-689177b63457,1784822651256/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C5%2C524%2C294%29%3B",
     "data": "2026-12-07T22:08:16.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Lebanese army fires tear gas at Hezbollah supporters",
-    "resumo": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-07T22:06:12.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -538,15 +547,6 @@
     "link": "https://www.cbc.ca/news/science/nancy-grace-roman-first-images-9.7450875?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/4548d6b3-ad22-48c4-9497-7a4f50062226,1796677090776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C436%2C1913%2C1076%29%3B",
     "data": "2026-12-07T21:57:31.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Nvidia investor sues board for damage caused by rehiring Huang",
-    "resumo": "Lawsuit also alleges Huang breached his fiduciary duties by concealing his relationship with Alice Huang.",
-    "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-07T21:56:22.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -1172,7 +1172,7 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Polls close for 6 federal byelections in Ontario, Quebec and Saskatchewan",
+    "titulo": "Liberals flip Bloc riding, NDP holds its Quebec seat, CBC News projects",
     "resumo": "",
     "link": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/bdb8a576-b72e-4edc-9496-2f882c4e41c9,1796404551658/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
