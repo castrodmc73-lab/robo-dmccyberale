@@ -1,30 +1,255 @@
 [
   {
     "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Estado alemão elege primeiro governador da ultradireita",
-    "resumo": "Ulrich Siegmund é o primeiro chefe de governo estadual da ultradireita na Alemanha desde a derrota do nazismo, em 1945.",
-    "link": "https://www.dw.com/pt-br/estado-alemão-elege-primeiro-governador-da-ultradireita/live-80164836?maca=bra-rss-br-all-1030-rdf",
+    "fonte": "BBC News",
+    "titulo": "Far right takes power in German state for first time since World War Two",
+    "resumo": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3861/live/7ca805b0-f2fd-11f1-b77b-4144a083dc41.jpg",
+    "data": "2026-12-08T12:47:17.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Novo retorno na BR-407 é liberado para o tráfego em Petrolina",
+    "resumo": "Novo retorno operacional localizado na BR-407 em Petrolina Reprodução/ TV Grande Rio O Departamento Nacional de Infraestrutura de Transportes (Dnit) liberou para o tráfego um novo retorno na BR-407, no km 125, perto da feira da Cohab Massangano, em Petrolina, no Sertão de Pernambuco. Com a mudança, os motoristas não precisam mais ir até a",
+    "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/08/novo-retorno-na-br-407-e-liberado-para-o-trafego-em-petrolina.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/6R8Cq8bkCrrM8_74h53Rb-561rQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/A/qEIFd4RoGehlqGuLbBtQ/retorno-2.jpg",
+    "data": "2026-12-08T12:45:15.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Comissão especial da Câmara pode votar hoje proposta para reduzir maioridade penal",
+    "resumo": "Comissão especial da Câmara pode votar hoje proposta para reduzir maioridade penal Mudança na Constituição está em análise em comissão e enfrenta resistência de governistas. Se aprovado na comissão, texto seguirá ao plenário. A Comissão especial da Câmara pode votar, nesta terça-feira (8), a proposta que prevê a redução da maioridade pena",
+    "link": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml",
     "imagem": null,
-    "data": "2026-12-08T11:39:00.000Z"
+    "data": "2026-12-08T12:45:03.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Candidato da AfD é eleito premiê de estado alemão, e extrema direita volta ao poder pela 1º vez desde o nazismo",
-    "resumo": "Ulrich Siegmund, candidato a premiê do estado da Saxônia-Anhalt, na Alemanha, pelo partido de extrema direita AfD durante votação no Parlamento estadual em 8 de dezembro de 2026. Hendrik Schmidt/Pool via REUTERS O partido Alternativa para a Alemanha (AfD) falhou, por pouco, nesta terça-feira (8) em uma votação que poderia ter colocado um ",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/08/candidato-da-afd-e-eleito-premie-de-estado-alemao-e-extrema-direita-volta-ao-poder-pela-1o-vez-desde-o-nazismo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/R89VTjs4zQ8hJlWk_KJ6YcnfC9Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/n/baSZEuRj6jxldFQeaOEg/2026-12-08t092526z-794960727-rc2k3pa6jozs-rtrmadp-3-germany-politics-saxony-anhalt.jpg",
-    "data": "2026-12-08T11:37:56.000Z"
+    "titulo": "Charles O'Rear, fotógrafo por trás do famoso papel de parede do Windows XP, morre aos 84 anos",
+    "resumo": "Foto de famoso papel de parede do Windows XP foi tirada em San Francisco, na Califórnia (EUA) Divulgação/Microsoft Morreu aos 84 anos o fotógrafo norte-americano Charles O'Rear, autor da clássica imagem usada como papel de parede do Windows XP, sistema operacional da Microsoft. A morte foi confirmada pela esposa dele, Daphne Larkin, ao jo",
+    "link": "https://g1.globo.com/tecnologia/noticia/2026/12/08/charles-orear-fotografo-por-tras-do-famoso-papel-de-parede-do-windows-xp-morre-aos-84-anos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/-fmjGQ2wqvez6a7FTLV6wcwrDp8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/J/cD38P3SYO6bkV8etPfug/bd764bb25d49a05105060185774ba14cd2c846f7.jpg",
+    "data": "2026-12-08T12:44:53.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "PF faz operação contra suspeita de falsificação de diplomas de Medicina no Tocantins",
-    "resumo": "Agente da Polícia Federal durante buscas em operação PF/Divulgação Mandados de busca e apreensão foram cumpridos na manhã desta terça-feira (8) na Operação Invalida, que investiga a possível produção e comercialização de diplomas falsos, inclusive no curso de Medicina. A suspeita é de que a documentação falsificada era usada para a obtenç",
-    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/08/pf-faz-operacao-contra-suspeita-de-falsificacao-de-diplomas-de-medicina-no-tocantins.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/IU32X4oACfQKcK6ELxFxCppJg6M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/v/XGjuAwSuS5MSasVAM7Rw/foto-e-montagem-vertical-2026-12-08t082903.499.png",
-    "data": "2026-12-08T11:37:07.000Z"
+    "titulo": "Muro de casa desaba sobre carro durante as fortes chuvas em Cedral; veja previsão para a região",
+    "resumo": "Muro de casa desaba sobre carro durante as fortes chuvas em Cedral (SP) Defesa Civil/Divulgação O muro de uma casa desabou sobre um carro durante as fortes chuvas em Cedral (SP) na segunda-feira (7). No bairro Estância Trevo, a enxurrada arrastou o asfalto e abriu buracos nas ruas. Ninguém ficou ferido. Segundo a prefeitura, equipes da De",
+    "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/08/chuva-forte-noroeste-de-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/6txI7pRE4mDJV6BWzQ6_FiLJ_4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/M/DpryqxQCa72KkjFFh8xA/foto-g1-87-.png",
+    "data": "2026-12-08T12:43:14.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Manutenção da jornada diária na escala 5x2, novos benefícios e plano de saúde sem desconto: veja reivindicações dos rodoviários no ES",
+    "resumo": "Presidente do sindicato dos rodoviários fala sobre decisão judicial de circulação da frota Manutenção da jornada diária na escala 5x2, auxílio-lanche, novos benefícios e plano de saúde sem desconto estão entre as reivindicações dos rodoviários da Grande Vitória que continuam em greve nesta terça-feira (8). A paralisação da categoria foi d",
+    "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/08/manutencao-da-jornada-diaria-na-escala-5x2-novos-beneficios-e-plano-de-saude-sem-desconto-veja-reivindicacoes-dos-rodoviarios-no-es.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/sL0BaNrU9ZyM_APMIxOgJ1H0I9k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/5/fMEqDdRTmm2BxwkGX6aA/thumb-videos-g1-23-.jpg",
+    "data": "2026-12-08T12:40:18.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Dois professores brasileiros estão na lista de finalistas para o 'Nobel da Educação'; veja quem são",
+    "resumo": "Dois professores brasileiros estão entre os 50 finalistas do Global Teacher Prize 2027, premiação internacional conhecida como o \"Nobel da Educação\". A lista foi divulgada nesta segunda-feira (7). Os selecionados são: Rodrigo da Vitória Gomes, que ensina química em uma escola pública dentro de um presídio em Linhares (ES); e Paulo Roberto",
+    "link": "https://g1.globo.com/educacao/noticia/2026/12/08/professores-brasileiros-estao-na-lista-de-finalistas-para-o-nobel-da-educacao-veja-quem-sao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/FU9FxQ8z4gygrHiKQOeSJh8YIXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/q/aAyHspQZiyejavnzIqxg/fit-249-319.74317817014-6096df7eba57c02279d22e22e6cd9e3b.jpeg",
+    "data": "2026-12-08T12:36:46.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mulher morre e duas pessoas ficam feridas em acidente entre moto e carro em Boituva",
+    "resumo": "Elisangela Vieira da Silva morre após ser atropelada em Boituva Divulgação Uma mulher de 33 anos morreu e outras duas pessoas ficaram feridas após um acidente envolvendo uma motocicleta e um carro na noite de domingo (6), na Rua João de Camargo, no Parque Residencial Novo Mundo, em Boituva (SP). Segundo informações da Secretaria de Segura",
+    "link": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/08/mulher-morre-em-acidente-entre-moto-e-carro-em-boituva.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/DnfzcatMEQcFItVSTKe4sOZVAf0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/M/NYnNATTH2JlrgXcxw6Mw/whatsapp-image-2026-12-08-at-08.52.40.jpeg",
+    "data": "2026-12-08T12:35:33.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Cheia de rio afeta abastecimento de água, suspende aulas e mantém terminal fechado em Lençóis Paulista",
+    "resumo": "Enchente deixa Lençóis Paulista em emergência e suspende aulas em 4 unidades de ensino Os impactos das fortes chuvas e do transbordamento do Rio Lençóis continuam afetando serviços essenciais em Lençóis Paulista (SP). Nesta terça-feira (8), duas escolas e duas creches municipais suspenderam as aulas em decorrência de problemas no abasteci",
+    "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/cheia-de-rio-afeta-abastecimento-de-agua-suspende-aulas-e-mantem-terminal-fechado-em-lencois-paulista.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/uX7gKnvsN6A5ZV2WTMcindFPurg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/B/IauRIKSG21sXIlUA5QzQ/novo-projeto-2026-12-08t082639.488.png",
+    "data": "2026-12-08T12:33:16.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Uepa arrecada brinquedos, alimentos e roupas para campanhas de Natal no Pará; veja como doar",
+    "resumo": "Uepa promove campanhas solidárias de Natal em Belém, Tucuruí e Castanhal Divulgação A Universidade do Estado do Pará (Uepa) realiza campanhas de arrecadação de Natal em Belém, Tucuruí e Castanhal. As iniciativas recebem brinquedos, alimentos, roupas, calçados e produtos de higiene pessoal para crianças e famílias em situação de vulnerabil",
+    "link": "https://g1.globo.com/pa/para/noticia/2026/12/08/uepa-arrecada-brinquedos-alimentos-e-roupas-para-campanhas-de-natal-no-para-veja-como-doar.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/SCfOF7bgTHWSvEKoFb3LYFDnRAY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/G/UAKbKGRR21sOBAqyL9Cw/20261207212808-gc00080997-f00327718.webp",
+    "data": "2026-12-08T12:32:53.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Petrópolis recebe reforço de vacinas contra Covid-19 após registro de aumento no número de casos",
+    "resumo": "Vacina contra a Covid-19 está disponível em postos de saúde de Petrópolis: veja a lista Divulgação A cidade de Petrópolis, na Região Serrana do Rio, recebeu 3.600 doses da vacina contra a Covid-19 para atender o público prioritário. O imunizante estará disponível em unidades de saúde distribuídas estrategicamente pela cidade, como: Centro",
+    "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/08/petropolis-recebe-reforco-de-vacinas-contra-covid-19-apos-registro-de-aumento-no-numero-de-casos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/UgZyIGeB2Teu-glTLITcZahIYYg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/X/NaMpKgRIKZwOXqAgnZjQ/vacina-covid.jpg",
+    "data": "2026-12-08T12:32:09.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mulher é resgatada de cárcere privado após ser agredida e ameaçada de morte por foragido preso em SC",
+    "resumo": "Mulher agredida e ameaçada de morte é resgatada de cárcere privado e foragido por estupro é preso em SC Polícia Civil/Divulgação Uma mulher de 25 anos foi resgatada após ser mantida em cárcere privado, submetida a agressões físicas e a ameaças de morte em Ponte Alta, na Serra de Santa Catarina. O agressor, um homem de 38 anos que estava f",
+    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/08/mulher-resgatada-carcere-privado-agredida-ameacada-foragido-ponte-alta.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/8r-YxW2zaa_BzH99YpClfS98_V8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/l/TbSPJUQom747AnUn543A/whatsapp-image-2026-12-08-at-08.07.13.jpeg",
+    "data": "2026-12-08T12:31:15.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Laice Souza deixa Secretaria de Comunicação de MT e Carol Sanford assume o cargo em 2027",
+    "resumo": "Laice Souza Redes Sociais A secretária de Estado de Comunicação de Mato Grosso, Laice Souza, anunciou nesta segunda-feira (7) que deixará o comando da pasta. A substituição será feita por Carol Sanford, atual secretária-adjunta de Jornalismo da Secretaria de Estado de Comunicação (Secom), que assumirá o cargo em janeiro de 2027. Segundo L",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/08/laice-souza-deixa-secretaria-de-comunicacao-de-mt-e-carol-sanford-assume-o-cargo-em-2027.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/203bC7nxk6F9DLFwntmlkTlmvuo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/f/k6LNoqThWcZ64pHYiq7A/enem-87-.jpg",
+    "data": "2026-12-08T12:30:32.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs",
+    "resumo": "U.S. Defence Secretary Pete Hegseth has prepared a draft memo that would halt all support to Ukraine and withdraw U.S. troops from Europe if Congress cannot reach a government ‌spending deal, according to a copy of the document seen by Reuters on Monday.",
+    "link": "https://www.cbc.ca/news/world/us-defence-memo-shutdown-ukraine-war-9.7452167?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/864d100a-0eac-414a-82a1-448232828194,1796728586183/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C61%2C2144%2C1206%29%3B",
+    "data": "2026-12-08T12:30:11.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "A far-right party will lead a German state for the first time since the Nazi era",
+    "resumo": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party&apos;s candidate to be the governor of Saxony-Anhalt.",
+    "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6365x4243+0+0/resize/6365x4243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2Fb3%2Fb9e5198a41f4b0f5ed254e593ca5%2Fap26341473771940.jpg",
+    "data": "2026-12-08T12:29:28.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Mapped like never before: Gaia finds 2.8 billion stars, giant black holes",
+    "resumo": "The European Space Agency uncovers 23 new dormant black holes, some 37 times the mass of the sun.",
+    "link": "https://www.aljazeera.com/news/2026/12/8/mapped-like-never-before-gaia-finds-2-8-billion-stars-giant-black-holes?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T12:23:18.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+    "resumo": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
+    "data": "2026-12-08T12:22:52.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "resumo": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+    "data": "2026-12-08T12:18:11.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Christians Unite Against AI’s Potential Threats to Humanity",
+    "resumo": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
+    "link": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08nat-ai-christians-01-fclt/08nat-ai-christians-01-fclt-mediumSquareAt3X.jpg",
+    "data": "2026-12-08T12:17:58.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
+    "resumo": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
+    "link": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T12:16:23.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Governo amplia renegociação de dívida rural; entenda",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><strong><a",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+    "imagem": null,
+    "data": "2026-12-08T12:11:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Ultradireita governará estado na Alemanha pela 1ª vez desde 1945",
+    "resumo": "Ulrich Siegmund é o primeiro chefe de governo estadual da ultradireita na Alemanha desde a derrota do nazismo. Ele foi eleito depois de duas rodadas de votação.",
+    "link": "https://www.dw.com/pt-br/ultradireita-governará-estado-na-alemanha-pela-1ª-vez-desde-1945/live-80164836?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-08T12:06:00.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Laptops in 2026 are all about the haves and the have-nots",
+    "resumo": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before. On the other hand, RAMageddon has devastated the personal computing space with steeply raised costs - asking people to pay more for [&#823",
+    "link": "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LAPTOPS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Instagram will alert parents when teens interact with likely sextortion scammers",
+    "resumo": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what's happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will n",
+    "link": "https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/instagram-chat-warning-2-parent-explainer.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+    "resumo": "The Supreme Court will hear a case focused on two provisions of Arizona&apos;s voting law. And, the White House said Trump&apos;s arch is expected to be funded with $300 million from a TikTok settlement.",
+    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+    "imagem": null,
+    "data": "2026-12-08T11:57:52.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Hegseth v the facts: US Navy confirms 14 suicides, 124 attempts by sailors",
+    "resumo": "Acting US Navy Secretary Hung Cao shared the figures with a Senator after a Senate Armed Services Committee hearing.",
+    "link": "https://www.aljazeera.com/news/2026/12/8/hegseth-v-the-facts-us-navy-confirms-14-suicides-124-attempts-by-sailors?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T11:56:23.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Far-Right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
+    "resumo": "The anti-immigration party will have the power to set the priorities for policing, schools and deportation enforcement.",
+    "link": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T11:43:48.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+    "resumo": "Trump says a shutdown would force troop withdrawals from Asia, Europe and Africa. Analysts question whether he can.",
+    "link": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T11:38:49.000Z"
   },
   {
     "categoria": "Internacional",
@@ -45,33 +270,6 @@
     "data": "2026-12-08T11:35:34.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "'Knock louder!' - Parcel delivery firms face stricter rules",
-    "resumo": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
-    "data": "2026-12-08T11:34:47.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'Panda Bonds': Brasil anuncia primeira emissão de títulos da dívida pública na China; entenda",
-    "resumo": "O Tesouro Nacional anunciou nesta terça-feira (8) a primeira emissão de títulos da dívida pública brasileira no mercado financeiro da China. A operação prevê a captação de até 5 bilhões de iuanes, a moeda chinesa (cerca de R$ 4,27 bilhões). Na prática, o governo brasileiro vai pegar dinheiro emprestado de investidores no mercado chinês, c",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml",
-    "imagem": null,
-    "data": "2026-12-08T11:34:28.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Barragem em Garanhuns tem problemas estruturais e aguarda obras de recuperação",
-    "resumo": "Barragem Inhaumas I, em Garanhuns (PE) Redes sociais/Barragem_Inhumas Garanhuns A Barragem Inhumas I, em Garanhuns, no Agreste de Pernambuco, apresenta problemas de deterioração do concreto e precisa passar por obras de recuperação para manter as condições adequadas de segurança, segundo a Agência Nacional de Águas e Saneamento Básico (AN",
-    "link": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/08/barragem-em-garanhuns-tem-problemas-estruturais-e-aguarda-obras-de-recuperacao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/5dT07eT46KnS7-1-OW2IpUSgB4g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/o/GA97uJQ3KYtcdsTUsnhg/design-sem-nome-12-.png",
-    "data": "2026-12-08T11:33:57.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Somali referee Omar Artan to make history in UEFA Conference League match",
@@ -79,87 +277,6 @@
     "link": "https://www.aljazeera.com/sports/2026/12/8/somali-referee-omar-artan-to-make-history-in-uefa-conference-league-match?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-08T11:32:23.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Alagamentos e queda de muro: Porto Alegre tem quase um terço da chuva prevista para o mês em poucas horas",
-    "resumo": "Nuvem prateleira cobre parte de Porto Alegre e Defesa Civil emite alerta para granizo A chuva forte que atingiu Porto Alegre na noite de segunda-feira (7) causou alagamentos, deslizamentos de terra, danos em telhados e a queda de um muro em diferentes regiões da cidade. De acordo com o Centro de Monitoramento e Alerta da Defesa Civil de P",
-    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/08/chuva-forte-causa-alagamentos-porto-alegre.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/-QtNolwLHwKe9Hdy0kSQdX1i8vQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/v/vpP3vNQpe0euPj0puauQ/g1-1-.jpg",
-    "data": "2026-12-08T11:31:36.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Apartamento pega fogo e assusta moradores de prédio em Santos, SP",
-    "resumo": "Incêndio em apartamento assusta moradores em Santos, SP Um apartamento pegou fogo e assustou moradores de um prédio em Santos, no litoral de São Paulo. De acordo com o Corpo de Bombeiros, ninguém ficou ferido, mas um cômodo do imóvel foi totalmente destruído pelas chamas. Segundo a corporação, quatro viaturas com 12 bombeiros foram enviad",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/08/apartamento-pega-fogo-e-assusta-moradores-de-predio-em-santos-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/PbOJ4nHmyGAbCr1nL8DcDUYS68M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/V/uAp4rcQKWq8dEp0ZVcYg/apto-incendio.jpg",
-    "data": "2026-12-08T11:31:24.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Assista ao Bom Dia ES",
-    "resumo": "Assista ao Bom Dia ES Comece o dia bem informado com as notícias do Espírito Santo a partir das 6h.",
-    "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/assista-bdes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/p52HGVD-xkjwB7z6xe4cOXJNloY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/J/v/P7i6mXTvCF4AixgYlRIg/gap5fe6wkaaqgfp.jfif",
-    "data": "2026-12-08T11:30:14.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Iguatu ganhará o 1º condomínio fechado de lotes do Centro-Sul do Ceará",
-    "resumo": "Life Conviver Iguatu - Lançamento do 1º Condomínio de Lotes do Centro-Sul do Ceará. Life Conviver Iguatu O Life Conviver Iguatu, que traz como garota propaganda a renomada artista Claudia Raia, chega para proporcionar uma nova forma de se viver, reunindo segurança, lazer, bem-estar e qualidade de vida em um só lugar. O projeto contará com",
-    "link": "https://g1.globo.com/ce/ceara/especial-publicitario/conviver-urbanismo/noticia/2026/12/08/iguatu-ganhara-o-1o-condominio-fechado-de-lotes-do-centro-sul-do-ceara.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/r_956_qDaD0DZqJPtR5iw0Decn4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/s/GUQRZAQB69jBArRUGN3Q/foto-capa.png",
-    "data": "2026-12-08T11:30:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Bom Dia Cidade",
-    "resumo": "Bom Dia Cidade Transmissão encerrada.",
-    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/5Db3pzqHzeCD6vSqEpxOFb9UvEc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/a/v/FMd4ZuT8uJLkmIab6LLw/still0208-00000.jpg",
-    "data": "2026-12-08T11:30:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Assista aos telejornais da TV Bahia",
-    "resumo": "Assista aos telejornais da TV Bahia",
-    "link": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-    "imagem": null,
-    "data": "2026-12-08T11:29:56.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Motorista consegue sair sozinho das ferragens após engavetamento entre quatro caminhões esmagar cabine, no Paraná",
-    "resumo": "Quatro caminhões se envolveram em engavetamento Polícia Rodoviária Federal Quatro caminhões se envolveram em um engavetamento no final da tarde desta segunda-feira (7) na BR-376 em Ponta Grossa, nos Campos Gerais do Paraná. Segundo o Corpo de Bombeiros, os quatro caminhoneiros ficaram feridos: três tiveram ferimentos leves e foram avaliad",
-    "link": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/08/engavetamento-quatro-caminhoes-parana.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zavYW8ttZLts4w_nNxU9_pi9xdQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/E/oWCpNZQJSX6d3XEhQTeQ/g1-16-.png",
-    "data": "2026-12-08T11:29:23.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: Bom Dia PE de terça-feira, 8 de dezembro de 2025",
-    "resumo": "Assista aos vídeos do telejornal com as notícias de Pernambuco.",
-    "link": "https://g1.globo.com/pe/pernambuco/videos-bom-dia-pe/playlist/videos-bom-dia-pe-de-terca-feira-8-de-dezembro-de-2025.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/0QnP996NIBf5GUZthyB6QtsTYUw=/s01.video.glbimg.com/deo/vi/23/64/15316423",
-    "data": "2026-12-08T11:29:05.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-    "resumo": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
-    "data": "2026-12-08T11:15:54.000Z"
   },
   {
     "categoria": "Internacional",
@@ -236,15 +353,6 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "resumo": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-    "data": "2026-12-08T10:21:37.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
     "titulo": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
     "resumo": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
     "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
@@ -307,15 +415,6 @@
   },
   {
     "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Christians Unite Against AI’s Potential Threats to Humanity",
-    "resumo": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
-    "link": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08nat-ai-christians-01-fclt/08nat-ai-christians-01-fclt-mediumSquareAt3X.jpg",
-    "data": "2026-12-08T10:00:09.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "A Supreme Court case tests the limits of a state&apos;s power over voter registration",
     "resumo": "A Supreme Court case out of Arizona is testing the limits of states&apos; power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
@@ -356,7 +455,7 @@
     "titulo": "Seven key questions about the UK's social media ban for under-16s",
     "resumo": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
     "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5d6/live/3be4a290-f249-11f1-9dd6-fbf6818d6ef3.jpg",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14e9/live/a2dfedd0-f300-11f1-99a1-253766e7ad8b.jpg",
     "data": "2026-12-08T09:59:39.000Z"
   },
   {
@@ -387,15 +486,6 @@
     "data": "2026-12-08T09:21:13.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Wall Street extends trading hours in appeal to international investors",
-    "resumo": "Five US stock exchanges are moving towards 23-hour-a-day trading, five days a week.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T09:19:49.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
@@ -407,19 +497,28 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Canada's Governor General says Gaza war crimes allegations 'very credible, very plausible'",
-    "resumo": "Gov. Gen. Louise Arbour told CBC News that allegations of war crimes and crimes against humanity in Gaza are \"very credible, very plausible\" and that the conflict reflects the international community's failure to uphold the rules of war. She was speaking on the sidelines of a conference in Jordan on humanity in war.",
-    "link": "https://www.cbc.ca/news/world/louise-arbour-mideast-gaza-9.7451008?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/12ef1170-0418-49de-bed8-1bf25d7693d4,1796663183682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C2100%2C1181%29%3B",
+    "titulo": "Electric vehicle sales surge in Alberta as gas prices drive demand",
+    "resumo": "A record number of electric vehicles were sold in Alberta in September. In a province where pickup trucks reign supreme, EV's are becoming more appealing to drivers. High gas prices, more affordable models and the federal governments decision to maintain EV incentives through 2027 could help drive sales across Canada.",
+    "link": "https://www.cbc.ca/news/canada/calgary/sidhu-alberta-seeing-record-electric-vehicle-sales-9.7448639?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/eeabd92f-e871-4ed7-ae39-1df02eef8810,1796676966450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C298%2C5793%2C3258%29%3B",
     "data": "2026-12-08T09:00:00.000Z"
   },
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Alberta, where pickup trucks dominate, set a record for EV sales in September",
-    "resumo": "A record number of electric vehicles were sold in Alberta in September. In a province where pickup trucks reign supreme, EV's are becoming more appealing to drivers. High gas prices, more affordable models and the federal governments decision to maintain EV incentives through 2027 could help drive sales across Canada.",
-    "link": "https://www.cbc.ca/news/canada/calgary/sidhu-alberta-seeing-record-electric-vehicle-sales-9.7448639?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/eeabd92f-e871-4ed7-ae39-1df02eef8810,1796676966450/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C298%2C5793%2C3258%29%3B",
+    "titulo": "For the Greigs, hockey's all in the family — and now, all in Ottawa",
+    "resumo": "When Mark and Cindy Greig travelled from Lethbridge, Alta., to watch their children play hockey, there was typically more travel co-ordination involved — until this season.",
+    "link": "https://www.cbc.ca/news/canada/ottawa/ridly-dara-greig-ottawa-senators-charge-siblings-9.7451595?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/bdb11924-a1e9-4e26-b1ba-53808929a509,1796680465592/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C166%2C5712%2C3213%29%3B",
+    "data": "2026-12-08T09:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "She once prosecuted war crimes. Now, Canada's Governor General is speaking out on Gaza",
+    "resumo": "Gov. Gen. Louise Arbour told CBC News that allegations of war crimes and crimes against humanity in Gaza are \"very credible, very plausible\" and that the conflict reflects the international community's failure to uphold the rules of war. She was speaking on the sidelines of a conference in Jordan on humanity in war.",
+    "link": "https://www.cbc.ca/news/world/louise-arbour-mideast-gaza-9.7451008?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/12ef1170-0418-49de-bed8-1bf25d7693d4,1796663183682/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C2100%2C1181%29%3B",
     "data": "2026-12-08T09:00:00.000Z"
   },
   {
@@ -430,24 +529,6 @@
     "link": "https://www.cbc.ca/news/editorsblog/cbc-editors-blog-outbox-disturbing-audio-9.7451221?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/10e5fc62-1e99-42e6-a1bf-43024d9b6ce6,1796668110905/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C2233%2C1256%29%3B",
     "data": "2026-12-08T09:00:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "The Gambia shows why Africa must change more than its presidents",
-    "resumo": "Barrow’s re-election exposes the dangers of democratic transitions that leave authoritarian power structures intact.",
-    "link": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T08:37:24.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Brazil proposes tax on Big Tech companies",
-    "resumo": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings.",
-    "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T08:30:43.000Z"
   },
   {
     "categoria": "Internacional",
@@ -475,24 +556,6 @@
     "link": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6127x4085+0+0/resize/6127x4085!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F04%2Fbf%2F3f23848b4711b7766e40f0d163c7%2Fap26342022811675.jpg",
     "data": "2026-12-08T08:04:48.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Afghanistan says at least three soldiers killed in Pakistani strike",
-    "resumo": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T08:00:47.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-    "resumo": "More than 60 people were killed when student protests turned violent last week.",
-    "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T07:51:31.000Z"
   },
   {
     "categoria": "Internacional",
@@ -529,15 +592,6 @@
     "link": "https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html",
     "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-minnesota-chief-jfzb/07nat-minnesota-chief-jfzb-mediumSquareAt3X.jpg",
     "data": "2026-12-08T03:39:13.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Ontario bakery honours Dolly Parton with lavish window display | The Moment",
-    "resumo": "Jennifer Moon, owner of Card’s Bakery and Goods in Kingston, Ont., tells The National about the moment she and her colleague Donna Minnema honoured Dolly Parton in the bakery's display window in an annual Christmas tradition.",
-    "link": "https://www.cbc.ca/player/play/9.7452023?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/554ab8e7-ece3-4a4c-b4f7-35480ad149da,1796698871060/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-08T03:07:22.000Z"
   },
   {
     "categoria": "Internacional",
@@ -639,15 +693,6 @@
     "data": "2026-12-07T23:46:01.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Fact check: Did more than 29,000 Canadians die on a waiting list?",
-    "resumo": "A recent report that caught the attention of national politicians suggested more than 29,000 people in Canada died while waiting for surgeries or other procedures. Did they?",
-    "link": "https://www.cbc.ca/player/play/9.7451579?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/41e0a909-824e-46c1-ab76-805dc176c918,1796697579398/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C1920%2C1080%29%3B",
-    "data": "2026-12-07T23:07:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Federal court blocks Trump administration&apos;s posting of unredacted &apos;USAID files&apos;",
@@ -729,15 +774,6 @@
     "data": "2026-12-07T22:04:32.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Negros são maioria no serviço público, mas ainda ganham menos",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> <",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/negros-sao-maioria-no-servico-publico-mas-ainda-ganham-menos",
-    "imagem": null,
-    "data": "2026-12-07T21:58:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "First images from NASA&apos;s Roman Space Telescope capture the universe like never before",
@@ -792,15 +828,6 @@
     "data": "2026-12-07T21:16:30.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "How 23/5 stock trading could change the markets",
-    "resumo": "NPR&apos;s Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
-    "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068031",
-    "data": "2026-12-07T21:13:50.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
@@ -846,15 +873,6 @@
     "data": "2026-12-07T20:07:00.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Kindle books are getting author commentaries",
-    "resumo": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo [&#8230;]",
-    "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-07T19:58:19.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Inteligência artificial criará e destruirá milhões de vagas até 2032",
@@ -862,15 +880,6 @@
     "link": "https://www.dw.com/pt-br/inteligência-artificial-criará-e-destruirá-milhões-de-vagas-até-2032/a-80161781?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-07T19:50:00.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "The PlayStation 5 is back in stock",
-    "resumo": "The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition console was back in stock at Sony's PS Direct site for $599.99, its current MSRP, but it's currently out of stock. [&#8230;]",
-    "link": "https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/247361_PS5_Pro_VPavic_182.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-07T19:04:46.000Z"
   },
   {
     "categoria": "Internacional",
@@ -943,15 +952,6 @@
     "link": "https://www.dw.com/pt-br/chuvas-transformam-acampamentos-de-gaza-em-áreas-de-desastre/a-80160691?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-07T16:19:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Tesla and SpaceX call off a merger — at least for now",
-    "resumo": "A merger between the two companies would have consolidated Elon Musk&apos;s power over both.",
-    "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4634x2806+0+0/resize/4634x2806!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F00%2Ffd%2Feda6cddc456c9f3107eb79d85156%2Fgettyimages-1392610598.jpg",
-    "data": "2026-12-07T15:38:23.000Z"
   },
   {
     "categoria": "Economia",
