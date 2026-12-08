@@ -1,5 +1,77 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Australian police arrest citizen accused of spying for China",
+    "resumo": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China&#039;s state security.",
+    "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T02:29:42.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Vendaval derruba árvores e interrompe fornecimento de energia na Grande São Paulo",
+    "resumo": "Ventos fortes provocam queda de árvores, falta de luz e estragos na Grande São Paulo Na Grande São Paulo, um vendaval derrubou árvores e interrompeu o fornecimento de energia. Passava das 16h e boa parte do comércio de Ribeirão Pires, na Grande São Paulo, ainda calculava os prejuízos da falta de luz. “Vai ter boa perda. Uns R$ 2 mil para ",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/vendaval-derruba-arvores-e-interrompe-fornecimento-de-energia-na-grande-sao-paulo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/y2iWAA02GxAA69Szt5mCi1gKTx0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/D/0drIm5SgSGnc3pvuhGow/videoframe-122066.png",
+    "data": "2026-12-08T02:26:10.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Chuva provoca morte e inundações no interior de São Paulo",
+    "resumo": "Fortes chuvas provocam morte e inundações no interior de São Paulo No interior de São Paulo, a chuva provocou uma morte e inundações. A água invadiu condomínios e deixou moradores ilhados em Piracicaba. Voluntários usaram barcos e motos aquáticas para socorrer as famílias. “Tem muita gente ilhada dentro dos dois condomínios. A gente tento",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/chuva-provoca-morte-e-inundacoes-no-interior-de-sao-paulo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/XeLBHLvWT1gnATHJ0j3vWDcWpTA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/m/s/Rh9Zl0TAqkANDpKXqKiw/videoframe-7085282.png",
+    "data": "2026-12-08T02:16:53.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Reports of up to 100 killed in southern Somalia",
+    "resumo": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-08T02:14:29.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Bombeiros de 9 estados reforçam combate aos incêndios no Pará",
+    "resumo": "Pará recebe reforço de bombeiros de 9 estados para combater os incêndios florestais Bombeiros de nove estados estão se unindo para combater os incêndios no Pará. A situação é crítica no oeste do estado. Só do Amazonas chegaram 15 bombeiros e quatro viaturas. Eles estão atuando na região de Juruti, na divisa dos dois estados. “Nós somaremo",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/bombeiros-de-9-estados-reforcam-combate-aos-incendios-no-para.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/MRfakTdbFxx00JAIGUlfhYSaCnw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/k/XSx4i4T52MdD8372Zduw/videoframe-6973409.png",
+    "data": "2026-12-08T02:07:30.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
+    "resumo": "The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.",
+    "link": "https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-navy-suicides-wjzc/07dc-navy-suicides-wjzc-mediumSquareAt3X-v2.jpg",
+    "data": "2026-12-08T02:06:45.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Moment French billionaire is slapped in the face as he arrives at court",
+    "resumo": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+    "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99c/live/2f235bf0-f2a8-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-12-08T02:05:35.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Criminosos do Comando Vermelho criam 'tribunal do crime' para ameaçar e expulsar moradores em favela do Rio",
+    "resumo": "Polícia do Rio prende 11 homens em investigação sobre tortura a moradores da comunidade César Maia Em uma pequena favela do Rio de Janeiro, bandidos do Comando Vermelho criaram um \"tribunal do crime\". Eles ameaçam moradores, torturam moradores e expulsam pessoas da própria casa. A polícia prendeu 11 homens ligados ao grupo. Uma regra escr",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/criminosos-do-comando-vermelho-criam-tribunal-do-crime-para-ameacar-e-expulsar-moradores-em-favela-do-rio.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/ruKvqlXH6FiZpPEYc13KpU8hNIc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/i/jbEOucThybpYpGTdcwYw/videoframe-6540089.png",
+    "data": "2026-12-08T02:00:24.000Z"
+  },
+  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "The National | Polls about to close in federal byelections",
@@ -90,15 +162,6 @@
     "data": "2026-12-08T01:30:47.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Voters head to the polls for 6 federal byelections in Ontario, Quebec and Saskatchewan",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/68354084-c341-4b8a-bc7e-305218323f3c,1796685945307/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C201%2C3872%2C2178%29%3B",
-    "data": "2026-12-08T01:28:40.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "German parties back unified candidate in state vote to block far-right AfD",
@@ -135,33 +198,6 @@
     "data": "2026-12-08T01:22:07.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Brasil sente efeitos de El Niño excepcionalmente forte; consequências podem se prolongar por meses",
-    "resumo": "El Niño: especialistas alertam que efeitos podem se prolongar no Brasil Seca em rios da Amazônia, queimadas que devastam o oeste do Pará, chuva intensa transformando a paisagem no Rio e em São Paulo. De Norte a Sul, o Brasil sente os efeitos de um El Niño excepcionalmente forte, e os especialistas alertam que as consequências podem se pro",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/brasil-sente-efeitos-de-el-nino-excepcionalmente-forte-consequencias-podem-se-prolongar-por-meses.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/eIzByd4tt1VzfNQwqAxqivHLpYA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/7/TLQQJoTUOf4pQCh1hlNQ/videoframe-172333.png",
-    "data": "2026-12-08T01:22:01.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Jovem de 30 anos morre após cair de árvore em balneário na comunidade São Brás, em Santarém",
-    "resumo": "Corpo de Bombeiros de esteve no local Portal Encontro das Águas Uma jovem identificada como Jhully Santos, de 30 anos, morreu após cair de uma árvore no balneário Bom que Dói, localizado na comunidade São Brás, em Santarém, no oeste do Pará. O caso aconteceu nesta segunda-feira (7).Segundo informações repassadas pelo companheiro da vítima",
-    "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/07/jovem-de-30-anos-morre-apos-cair-de-arvore-em-balneario-na-comunidade-sao-bras-em-santarem.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/oincIg5Fft6TQYKH2PMUEmz8Zy8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/9/GpxLrxRbyKmhzrRdq7Jw/ab986a17-e2d8-4579-a720-f854fdee5a12.jpeg",
-    "data": "2026-12-08T01:11:55.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Cerca de 30 homens invadem hospital na Bolívia para tentar resgatar chefe de facção criminosa de Goiás ligada ao PCC",
-    "resumo": "Bandidos tentam resgatar traficante brasileiro internado em hospital da Bolívia Na Bolívia, cerca de 30 homens invadiram um hospital para tentar resgatar o chefe de uma facção criminosa de Goiás ligada ao PCC. Engri Junior está internado na UTI desde que foi baleado em um confronto com a polícia. O bando armado invadiu o hospital em Santa",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/cerca-de-30-homens-invadem-hospital-na-bolivia-para-tentar-resgatar-chefe-de-faccao-criminosa-de-goias-ligada-ao-pcc.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/MlHC2jhGug_6cr90JctmUlDlBR8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/g/5e0LnrRA6OpQnNylxSdA/videoframe-6424852.png",
-    "data": "2026-12-08T01:10:34.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
@@ -178,15 +214,6 @@
     "link": "https://www.cbc.ca/news/politics/billc-39-senate-committee-9.7451911?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/9eb07d20-9da5-4b12-9d36-28d6a1e77b8a,1796690077535/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C116%2C3608%2C2029%29%3B",
     "data": "2026-12-08T01:02:35.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mulher e filho são baleados durante tentativa de feminicídio em Campos Gerais, MG",
-    "resumo": "Uma mulher de 53 anos e o filho dela, de 31, foram baleados durante uma tentativa de feminicídio na tarde desta segunda-feira (7), na Comunidade Capoeirinha, zona rural de Campos Gerais (MG). Segundo a Polícia Militar, o suspeito tem 59 anos e é ex-marido da mulher. Ele não aceitava o fim do relacionamento. Depois de atirar contra as víti",
-    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/07/mulher-e-filho-sao-baleados-durante-tentativa-de-feminicidio-em-campos-gerais-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Qqdd-Y3KZskNzLXNstSonZHtKUg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/q/sBNteyQbKLMJFe4SzUpA/sirene-policia-1-.jpeg",
-    "data": "2026-12-08T00:58:18.000Z"
   },
   {
     "categoria": "Canadá",
@@ -227,15 +254,6 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
-    "titulo": "In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit",
-    "resumo": "A jury found the fast food chain had illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.",
-    "link": "https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-in-n-out-lawsuit-jwtq/07nat-in-n-out-lawsuit-jwtq-mediumSquareAt3X.jpg",
-    "data": "2026-12-08T00:33:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
     "titulo": "Biden’s Search for a Presidential Library Site May Be Nearing a Conclusion",
     "resumo": "The former president’s library foundation has struggled to raise the money needed for a traditional presidential library. But now it has settled on a public library in Delaware as a site.",
     "link": "https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html",
@@ -272,8 +290,8 @@
   {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
-    "titulo": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-    "resumo": "Iran&#039;s top diplomat calls for a deal that ensures &#039;real peace&#039; and warns the country is prepared to fight back hard.",
+    "titulo": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+    "resumo": "Comments come as Iran urges a deal that ensures &#039;real peace&#039; and warns the country is prepared to fight back hard.",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-08T00:00:00.000Z"
@@ -335,7 +353,7 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Service resumes after bomb threat shut down Metro Vancouver transit system",
+    "titulo": "Service resumes after bomb threat shuts down Metro Vancouver transit system",
     "resumo": "",
     "link": "https://www.cbc.ca/news/canada/british-columbia/livestory/metro-vancouver-transit-stations-evacuated-dec-7-9.7451744?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/0f2a09b6-3378-4d69-a59e-c19d7b59a887,1796693236568/full/max/0/default.jpg?im=Crop%2Crect%3D%28660%2C1556%2C4043%2C2274%29%3B",
@@ -356,7 +374,7 @@
     "titulo": "Fact check: Did more than 29,000 Canadians die on a waiting list?",
     "resumo": "A recent report that caught the attention of national politicians suggested more than 29,000 people in Canada died while waiting for surgeries or other procedures. Did they?",
     "link": "https://www.cbc.ca/player/play/9.7451579?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/41e0a909-824e-46c1-ab76-805dc176c918,1796684801547/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C100%2C6948%2C3908%29%3B",
+    "imagem": "https://i.cbc.ca/ais/41e0a909-824e-46c1-ab76-805dc176c918,1796697579398/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C1920%2C1080%29%3B",
     "data": "2026-12-07T23:07:00.000Z"
   },
   {
@@ -531,15 +549,6 @@
     "data": "2026-12-07T21:56:22.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-    "resumo": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-07T21:54:10.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
@@ -583,15 +592,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
     "data": "2026-12-07T21:16:30.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-    "resumo": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-07T21:14:02.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -1053,15 +1053,6 @@
     "data": "2026-12-06T01:04:36.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Do you need a back-up bank account? Why millions of people already have one",
-    "resumo": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-12-06T00:57:49.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
@@ -1177,5 +1168,14 @@
     "link": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
     "imagem": "https://static01.nyt.com/images/2026/11/20/multimedia/00nat-mahjong-promo-qhpv/00nat-mahjong-promo-qhpv-mediumSquareAt3X.jpg",
     "data": "2026-11-23T21:46:34.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Polls close for 6 federal byelections in Ontario, Quebec and Saskatchewan",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/politics/livestory/federal-byelection-results-december-7-2026-9.7445608?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/bdb8a576-b72e-4edc-9496-2f882c4e41c9,1796404551658/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2025-06-03T08:01:00.000Z"
   }
 ]
