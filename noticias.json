@@ -1,5 +1,140 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+    "resumo": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
+    "link": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T02:08:01.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "How AOC Decided to Run for Senate Instead of for President",
+    "resumo": "The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-AOC-decision-01-hklb/08pol-AOC-decision-01-hklb-mediumSquareAt3X.jpg",
+    "data": "2026-12-09T02:04:06.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+    "resumo": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+    "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T02:02:52.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+    "resumo": "The Houthis warned people to evacuate Kingdom Tower, calling it a &#039;legitimate target&#039; ahead of Riyadh strike.",
+    "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T02:02:32.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Frank Miller, escritor e desenhista americano, morre aos 69 anos",
+    "resumo": "Frank Miller, 1957-2026 Morreu, aos 69 anos, o escritor e desenhista americano Frank Miller. Ele ajudou a revitalizar as histórias em quadrinhos com temas sombrios e intensos. Frank Miller transformou imaginação em realidade. Elevou histórias em quadrinhos à literatura. Aos 5 anos de idade, já anunciava que levaria a vida contando históri",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/frank-miller-escritor-e-desenhista-americano-morre-aos-69-anos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/K_YY4hHnB3zN5N058HJZ_EfvHwU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/w/kCmkf0QJ6JBFH9b1u9rw/globo-canal-4-20261208-2000-frame-147389.jpeg",
+    "data": "2026-12-09T01:58:14.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+    "resumo": "Bolivia has expelled alleged Brazilian crime boss Engir Junior de Almeida Maia a day after a brazen hospital shootout.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T01:55:43.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US says Iran’s economic collapse in ‘acceleration phase’",
+    "resumo": "US Treasury Secretary Scott Bessent says the world can live without Iranian oil.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T01:54:20.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "resumo": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+    "data": "2026-12-09T01:52:49.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "Cyber-attack shuts online operations of Australia's largest supermarket",
+    "resumo": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+    "data": "2026-12-09T01:50:21.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "No interior de São Paulo, famílias tentam recuperar o que perderam para a chuva",
+    "resumo": "Rios começam a baixar, mas enchentes ainda causam transtornos no interior de SP Com as enchentes, não é diferente. No interior de São Paulo, a chuva deixou prejuízos e as famílias agora tentam recuperar o que perderam. Moradores e comerciantes começaram a limpeza depois que a água baixou em Capivari. Nas ruas, as equipes da prefeitura rec",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/no-interior-de-sao-paulo-familias-tentam-recuperar-o-que-perderam-para-a-chuva.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/nYPjEEKDM0QLl-4MDnmLBGkclMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/G/QHs4coShODfN29RcKgJw/globo-canal-4-20261208-2000-frame-124861.jpeg",
+    "data": "2026-12-09T01:48:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Decisão determina que 'Pablo Escobar de Goiás' seja transferido para presídio federal, diz governo",
+    "resumo": "Traficante goiano foi expulso da Bolívia menos de 24 horas depois de tentativa de resgate Apontado pela polícia como o “Pablo Escobar de Goiás”, o traficante Engri Júnior deve ser transferido para uma penitenciária federal após determinação da Justiça. A decisão foi divulgada pelo governador Daniel Vilela (MDB) nas redes sociais nesta ter",
+    "link": "https://g1.globo.com/go/goias/noticia/2026/12/08/decisao-determina-que-pablo-escobar-de-goias-seja-transferido-para-presidio-federal-diz-governo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/mte0VBiP0rhStSGqdonCfBAad0M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/B/o3OQSNSs24NeMh5JRuFw/g1-2026-12-08t222722.093.jpg",
+    "data": "2026-12-09T01:40:48.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Prefeitura de Santarém confirma primeira morte em decorrência das queimadas que devastam o Pará",
+    "resumo": "Prefeitura de Santarém confirma primeira morte em decorrência da fumaça das queimadas A Prefeitura de Santarém confirmou nesta terça-feira (8) a primeira morte em decorrência das queimadas que devastam o oeste do Pará. Marcélia Esteves Nunes tinha 42 anos. Ela se recuperava de uma gripe, mas o quadro se agravou com a exposição à fumaça. N",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/prefeitura-de-santarem-confirma-primeira-morte-em-decorrencia-das-queimadas-que-devastam-o-para.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/rLcrJKp13GMEAnI9Sc7L5MbfWI4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/9/x2smgsQFCJRUzhF5snPw/globo-canal-4-20261208-2000-frame-121722.jpeg",
+    "data": "2026-12-09T01:40:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
+    "resumo": "Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T01:36:16.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Manchester United survive Leipzig onslaught to earn Champions League point",
+    "resumo": "Manchester United and RB Leipzig draw 1-1 in league phase of UEFA Champions League at Old Trafford.",
+    "link": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T01:35:44.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case",
+    "resumo": "The decision not to seek testimony from several former F.B.I. agents was the latest stumble by prosecutors in the investigation into the president’s perceived enemies.",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-conspiracy-plhm/08dc-conspiracy-plhm-mediumSquareAt3X.jpg",
+    "data": "2026-12-09T01:30:41.000Z"
+  },
+  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
@@ -9,13 +144,13 @@
     "data": "2026-12-09T01:29:23.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Anthropic restricts new Claude AI models over hacking fears",
-    "resumo": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
-    "data": "2026-12-09T01:28:15.000Z"
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Dívida pública brasileira está no maior nível em mais de 5 anos; economistas ouvidos pelo JN defendem medidas para conter endividamento",
+    "resumo": "Economistas ouvidos pelo JN defendem ajustes no projeto do governo de ajuste fiscal A dívida pública brasileira atingiu o maior nível em mais de cinco anos. Economistas ouvidos pelo Jornal Nacional defenderam ajustes no projeto do governo de ajuste fiscal e afirmaram que o Congresso precisa apoiar propostas que beneficiem os mais pobres c",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/divida-publica-brasileira-esta-no-maior-nivel-em-mais-de-5-anos-economistas-ouvidos-pelo-jn-defendem-medidas-para-conter-endividamento.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gdnQVgwslOtpG2Z-G3xtw82krI4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/L/URbYcWS2OFpMNJDRuIdg/globo-canal-4-20261208-2000-frame-109996.jpeg",
+    "data": "2026-12-09T01:29:10.000Z"
   },
   {
     "categoria": "Internacional",
@@ -65,11 +200,20 @@
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Senado e Câmara devem começar analisar novo pacote de ajuste fiscal na quarta (9)",
+    "titulo": "Senado e Câmara devem começar a analisar novo pacote de ajuste fiscal na quarta (9)",
     "resumo": "Senado e a Câmara devem começar analisar amanhã (09/12) novo pacote de ajuste fiscal O Senado e a Câmara dos Deputados devem começar a analisar nesta quarta-feira (9) o novo pacote de ajuste fiscal do governo. Na noite desta terça-feira (8), os deputados aprovaram urgência na tramitação do projeto. Foi um dia de negociações para acertar o",
     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/senado-e-camara-devem-comecar-analisar-novo-pacote-de-ajuste-fiscal-na-quarta-9.ghtml",
     "imagem": "https://s2-g1.glbimg.com/S2uv3Jv94Zuz-zbktdRTbEu7zYQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/8/65yd5lQQaHHbLJpsH9bQ/globo-canal-4-20261208-2000-frame-97195.jpeg",
     "data": "2026-12-09T01:14:35.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+    "imagem": null,
+    "data": "2026-12-09T01:09:00.000Z"
   },
   {
     "categoria": "Brasil",
@@ -117,15 +261,6 @@
     "data": "2026-12-09T00:58:07.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "TV Sergipe vence Prêmio Nacional BNB de Jornalismo com série 'Riquezas'",
-    "resumo": "TV Sergipe vence Prêmio BNB de Jornalismo com série 'Riquezas' TV Sergipe A TV Sergipe venceu o Prêmio BNB de Jornalismo na categoria Prêmio Nacional de Audiovisual. A cerimônia de premiação ocorreu na noite desta terça-feira (8), em Fortaleza, no Ceará. A emissora conquistou o troféu com a série de reportagens 'Riquezas', exibida no SE2,",
-    "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/08/tv-sergipe-premio.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/oCjzydSyVFLb3eGCdXzMekRSs4Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/f/MfvtAlRWeAFA9yBdg6rg/imagem-g1.jpg",
-    "data": "2026-12-09T00:55:23.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Batman and Sin City comic book writer Frank Miller dies at 69",
@@ -133,24 +268,6 @@
     "link": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
     "imagem": null,
     "data": "2026-12-09T00:54:28.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Governo britânico detalha novas regras que proíbem menores de 16 anos de usar redes sociais",
-    "resumo": "Governo britânico define regras que restringem redes sociais para jovens O governo britânico detalhou, nesta terça-feira (8), as novas regras que proíbem menores de 16 anos de usar as redes sociais. As empresas vão ter que verificar a idade, se for o caso, desativar as contas ou eliminar os recursos considerados viciantes. A ministra da C",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/governo-britanico-detalha-novas-regras-que-proibem-menores-de-16-anos-de-usar-redes-sociais.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Y8uPyNxuh7ozdhInu1f9BYLYPAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/y/rL8HN0QtSY3DphlzO4xA/globo-canal-4-20261208-2000-frame-86824.jpeg",
-    "data": "2026-12-09T00:53:50.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mãe se inspira em sorriso do filho bebê para superar prejuízos após enchentes em Piracicaba: 'Erguer a cabeça e lutar'",
-    "resumo": "Solidariedade: doações ajudam famílias afetadas pelas enchentes em Piracicaba A autônoma Geovana Gonçalves perdeu tudo e teve a sua casa destruída durante as fortes chuvas que atingiram Piracicaba (SP) entre domingo (6) e segunda-feira (7). Apesar de viver um momento de apreensão e tristeza por conta do ocorrido, ela encontrou no próprio ",
-    "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/mae-se-inspira-sorriso-filho-bebe-superar-prejuizos-enchentes-piracicaba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/l3Y4Zm5b3LWTjxOzMJb-h3K34ao=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/G/Gugu6cQMAbtAoVHJ59tw/vlcsnap-2026-12-08-21h44m14s866.png",
-    "data": "2026-12-09T00:52:01.000Z"
   },
   {
     "categoria": "Internacional",
@@ -162,24 +279,6 @@
     "data": "2026-12-09T00:51:56.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Igreja de Nossa Senhora da Conceição e Boa Morte reabre após dez anos fechada no Centro do Rio",
-    "resumo": "Dom Orani Tempesta participa da reinauguração da Ordem Terceira de Nossa Senhora da Conceição e Boa Morte Divulgação Reabriu nesta terça-feira (8) a Igreja de Nossa Senhora da Conceição e Boa Morte, no Centro do Rio. Fechado há dez anos, o templo passou por obras de renovação e restauração. Inaugurada no século XVIII, a igreja surgiu da u",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/08/igreja-de-nossa-senhora-da-conceicao-e-boa-morte-reabre-apos-dez-anos-fechada-no-centro-do-rio.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/h8cMjErE8fuB4alzSsezKjFDYCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/j/ADwZEHRMmPllDSD0y4dQ/8726153318-953a0b8574-o.jpg",
-    "data": "2026-12-09T00:48:13.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita após ameaça dos Houthis",
-    "resumo": "A Kingdom Tower, em Riade, na Arábia Saudita Reuters Um míssil atingiu a Kingdom Centre Tower, um dos edifícios mais conhecidos de Riad, capital da Arábia Saudita, na madrugada de quarta-feira (9), pelo horário local. O prédio havia sido ameaçado pelo grupo rebelde Houthis, do Iêmen. ✅ Siga o canal de notícias internacionais do g1 no What",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/08/missil-atinge-torre-iconica-na-capital-da-arabia-saudita-apos-ameaca-dos-houthis.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/8TalSJXa7Os7MHmtZLg85iwh8X8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/P/lAoumiSamhAuEEerMvDg/captura-de-tela-2026-12-08-214300.png",
-    "data": "2026-12-09T00:44:09.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "One man found guilty of kidnapping 'Crypto King,' two other men acquitted",
@@ -187,15 +286,6 @@
     "link": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-verdict-9.7452699?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/e185e695-8621-4f4b-9a76-eb6f9cd3154d,1795618843991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-12-09T00:42:27.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-    "resumo": "Days earlier, Woolworths' database containing customer details had also been breached.",
-    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
-    "data": "2026-12-09T00:33:11.000Z"
   },
   {
     "categoria": "Brasil",
@@ -225,15 +315,6 @@
     "data": "2026-12-09T00:06:09.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-    "resumo": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
-    "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-09T00:02:21.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "It&apos;s the first study to gauge what actually happened with HIV deaths after USAID cuts",
@@ -261,24 +342,6 @@
     "data": "2026-12-09T00:00:08.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-    "resumo": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-09T00:00:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
-    "resumo": "Slavia inflicted a first league or group stage defeat on the Bavarian giants&#039; home soil since 2013.",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T23:57:03.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
@@ -295,15 +358,6 @@
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
     "imagem": null,
     "data": "2026-12-08T23:56:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
-    "resumo": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
-    "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T23:49:34.000Z"
   },
   {
     "categoria": "Canadá",
@@ -340,15 +394,6 @@
     "link": "https://www.cbc.ca/news/canada/porter-flight-attendant-sentenced-dallas-pokornik-9.7453506?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/a3868120-0d5e-41fe-9ba2-7401a7f3b3fc,1796418734758/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-12-08T23:41:09.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "How AOC Decided to Run for Senate Instead of for President",
-    "resumo": "The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-AOC-decision-01-hklb/08pol-AOC-decision-01-hklb-mediumSquareAt3X.jpg",
-    "data": "2026-12-08T23:37:52.000Z"
   },
   {
     "categoria": "Brasil",
@@ -423,15 +468,6 @@
     "data": "2026-12-08T23:06:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-    "resumo": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
-    "link": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T22:58:28.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "California Open-Carry Ban Upheld by Appeals Court",
@@ -448,15 +484,6 @@
     "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x751+0+0/resize/1024x751!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2F28%2F7d3330494ca0875fdeb3293a7001%2Fgettyimages-2307878784.jpg",
     "data": "2026-12-08T22:56:49.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-    "resumo": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
-    "link": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T22:38:48.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -477,24 +504,6 @@
     "data": "2026-12-08T22:36:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "INSS divulga calendário de pagamentos para 2027",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><strong>Os cer",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
-    "imagem": null,
-    "data": "2026-12-08T22:30:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-    "resumo": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T22:23:32.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Manitoba and Quebec premiers keep it cordial, shake hands despite dispute over constitutional issues",
@@ -511,15 +520,6 @@
     "link": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
     "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-gop-nvidia-bhjv/08dc-gop-nvidia-bhjv-mediumSquareAt3X.jpg",
     "data": "2026-12-08T21:51:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-    "resumo": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-cheung-twvg/08dc-cheung-twvg-mediumSquareAt3X.jpg",
-    "data": "2026-12-08T21:44:13.000Z"
   },
   {
     "categoria": "Canadá",
@@ -574,15 +574,6 @@
     "link": "https://www.dw.com/pt-br/eua-acusam-rede-ligada-à-megaspeed-de-desviar-chips-da-nvidia-à-china/a-80173795?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-08T21:12:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Staples Canada reveals fresh breach, warns customers to be wary of unexpected emails, texts",
-    "resumo": "Staples Canada is notifying customers of a second data breach within a month.",
-    "link": "https://www.cbc.ca/news/business/staples-canada-data-breach-nov-25-9.7453159?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/447e7662-2c77-499a-a365-4c5d7e11a881,1796762474175/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
-    "data": "2026-12-08T20:48:53.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -1150,6 +1141,15 @@
     "link": "https://www.nytimes.com/2026/11/22/world/asia/mahjong-american-chinese-controversy.html",
     "imagem": "https://static01.nyt.com/images/2026/11/20/multimedia/00nat-mahjong-promo-qhpv/00nat-mahjong-promo-qhpv-mediumSquareAt3X.jpg",
     "data": "2026-11-23T21:46:34.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Former MP says he warned Poilievre before byelection that hand-picking candidate would be 'terrible decision'",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/canada/brantford-brant-south-phil-mccoleman-dave-carrol-poilievre-appointed-candidate-9.7453651?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/84ca4ab5-d637-4769-84e6-3466508de28b,1796778226354/full/max/0/default.jpg?im=Crop%2Crect%3D%28341%2C0%2C3236%2C1820%29%3B",
+    "data": "2025-12-17T22:00:00.000Z"
   },
   {
     "categoria": "Canadá",
