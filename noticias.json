@@ -2,110 +2,182 @@
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "De hotéis usados como cativeiro a travessias pelo deserto: como funcionava esquema de imigração ilegal aos EUA",
-    "resumo": "Coiote cobra mais de R$ 100 mil para levar brasileiros ilegalmente aos EUA Uma rede internacional de tráfico de migrantes investigada pela Polícia Federal (PF) levou 623 pessoas ilegalmente aos Estados Unidos por meio de um esquema que envolvia viagens aéreas, deslocamentos em veículos improvisados, hotéis usados como cativeiros e travess",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/09/de-hoteis-usados-como-cativeiro-a-travessias-pelo-deserto-como-funcionava-esquema-de-imigracao-ilegal-aos-eua.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/OdD6JrmKPBpIMDAx6wt-9uJnrGQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/6/iHtiQWTau4JWzEFLPeNQ/15312713-360p-300k-h264-2ch-128k-44100-aac-1796652535-frame-at-0m15s.jpg",
-    "data": "2026-12-09T05:01:15.000Z"
+    "titulo": "Funcionária de hospital mata técnica de enfermagem a tiros em SP",
+    "resumo": "Uma técnica de enfermagem foi morta a tiros por uma funcionária da limpeza dentro do Hospital do Servidor Público Estadual (Iamspe), em São Paulo. Após o crime, a autora dos disparos tirou a própria vida. Segundo informações da Polícia Civil, a funcionária da limpeza entrou armada na ala do centro obstétrico do hospital e atirou contra a ",
+    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/funcionaria-de-hospital-mata-enfermagem-a-tiros-em-sp.ghtml",
+    "imagem": null,
+    "data": "2026-12-09T07:06:52.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "House panel says CIA interfered with findings about &apos;Havana syndrome&apos;",
+    "resumo": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+    "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8014x5342+0+0/resize/8014x5342!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F13%2Fa6e301fd44678514ceee00b51692%2Fap26338702532265.jpg",
+    "data": "2026-12-09T06:49:16.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "resumo": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+    "data": "2026-12-09T06:45:37.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+    "resumo": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+    "data": "2026-12-09T06:36:58.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+    "resumo": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+    "data": "2026-12-09T06:25:30.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Lebanon live: Pro-Hezbollah protesters block roads after calls for shutdown",
+    "resumo": "Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T06:20:25.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Can the Gulf achieve digital sovereignty without digital resilience?",
+    "resumo": "Recent disruptions show why keeping digital services running matters as much as controlling the infrastructure.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/9/can-the-gulf-achieve-digital-sovereignty-without-digital-resilience?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T06:16:22.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Boxing clever with the chessboxers of London",
+    "resumo": "What happens when you combine the brain power of chess with the punching power of boxing?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/boxing-clever-with-the-chessboxers-of-london?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T06:04:51.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Jogador que sofreu traumatismo craniano conta que não se lembra do acidente que quase o matou: 'Nenhuma memória desse dia'",
-    "resumo": "Fantástico mostra a recuperação surpreendente de Pedro Severino O jogador de futebol Pedro Severino, de 21 anos, contou que não tem lembranças do acidente de trânsito que quase tirou sua vida. Em entrevista ao Fantástico, exibida neste domingo (6), o jovem falou pela primeira vez sobre o episódio e os desafios enfrentados durante a recupe",
-    "link": "https://g1.globo.com/fantastico/noticia/2026/12/09/jogador-que-sofreu-traumatismo-craniano-conta-que-nao-se-lembra-do-acidente-que-quase-o-matou-nenhuma-memoria-desse-dia.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/dT_sPhwPr4RsvHJPCGh7CnfFiek=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/I/ANohfuREaThUbMONSJHQ/videoframe-2223767.png",
-    "data": "2026-12-09T05:01:13.000Z"
+    "titulo": "Mandante de atentado contra Vinicius Drumond em 2025 ainda é desconhecido; 5 foram denunciados",
+    "resumo": "Quem era Vinicius Drumond: morto a tiros em shopping no Rio e herdeiro do jogo do bicho As investigações da Polícia Civil e do Ministério Público do Rio ainda não descobriram quem foi o mandante do atentado sofrido por Vinicius Pereira Drumond em 2025. Ele foi morto a tiros nesta terça-feira (8) ao sair de uma academia na Barra da Tijuca,",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/mandante-de-atentado-contra-vinicius-drumond-em-2025-ainda-e-desconhecido-5-foram-denunciados.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/l-h7_IGw0QN87TcRNlf8RlWLuF8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/T/T3E99BRHSbHki5H4SS6g/porsche1.jpeg",
+    "data": "2026-12-09T06:00:23.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Arrancar pelos do nariz pode afetar o cérebro e até provocar trombose; entenda como",
-    "resumo": "Magnific Arrancar os pelos do nariz com pinça ou cera pode desencadear infecções bacterianas que, em casos raros, evoluem para complicações neurológicas graves, como trombose, meningite e acidente vascular cerebral (AVC). Embora essa evolução seja excepcional, há casos documentados na literatura médica. A explicação está na combinação de ",
-    "link": "https://g1.globo.com/saude/noticia/2026/12/09/arrancar-pelos-do-nariz-pode-afetar-o-cerebro-e-ate-provocar-trombose-entenda-como.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/qmaYLfqcjrsJRpyxApOgCqmg4jI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/e/nGSWLySSqAbWr8tQROaQ/woman-getting-her-facial-hair-removed.jpg",
-    "data": "2026-12-09T05:01:10.000Z"
+    "titulo": "O que esperar de 'Vingadores: Doutor Destino'? Elenco dá pistas em entrevista exclusiva ao Fantástico",
+    "resumo": "Elenco de 'Vingadores: Doutor Destino' revela bastidores e curiosidades em entrevista exclusiva O que acontece quando os X-Men, o Quarteto Fantástico e os Vingadores se encontram? No novo filme da Marvel,\"Vingadores: Doutor Destino\", os super-heróis vão unir forças para enfrentar um dos vilões mais poderosos dos quadrinhos. Parte do elenc",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/09/o-que-esperar-de-vingadores-doutor-destino-elenco-da-pistas-em-entrevista-exclusiva-ao-fantastico.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/M9tMXVygSpfr-j7Ma-9RHdY487Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/9/RdcNMqT1mCoglD0V5Low/captura-de-tela-2026-12-08-094707.jpg",
+    "data": "2026-12-09T06:00:23.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "O que é 'a criança que se afoga', um dos experimentos mentais mais influentes da filosofia contemporânea",
-    "resumo": "Você pensaria duas vezes antes de salvá-lo? Getty Images/BBC Imagine que você está caminhando ao lado de um lago raso quando vê uma criança se afogando. Não há mais ninguém por perto para ajudar. Bem antes de entrar na água, você se lembra de que está usando seus sapatos mais caros. Infelizmente, não há tempo para tirá-los, e a água vai e",
-    "link": "https://g1.globo.com/educacao/noticia/2026/12/09/o-que-e-a-crianca-que-se-afoga-um-dos-experimentos-mentais-mais-influentes-da-filosofia-contemporanea.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/4g6o0x3CiV6sRfwzJ3mBefkOYuM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/J/GwN4UmTk6sMHBL5Qn5EA/f006c3f0-6a4c-11f1-9742-4f68b41a569d.jpg.webp",
-    "data": "2026-12-09T05:01:08.000Z"
+    "titulo": "Queimadas no Amazonas saltam 166% em novembro de 2026 em relação a 2025, aponta Inpe",
+    "resumo": "Queimadas no AM: polícia busca identificar mandantes por trás dos incêndios Os registros de queimadas no Amazonas mais que dobraram em novembro de 2026 na comparação com o mesmo mês do ano anterior, segundo levantamento do Programa Queimadas, do Instituto Nacional de Pesquisas Espaciais (Inpe). Entre 1º e 30 de novembro deste ano, o estad",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/queimadas-no-amazonas-saltam-166percent-em-novembro-de-2026-em-relacao-a-2025-aponta-inpe.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/bhiohmWlfkKQ9lgwoOg0qp81I1E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/T/4ULbMbSh279qu9A8nWQg/op-amazonas-2026-305.jpg",
+    "data": "2026-12-09T06:00:20.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde",
-    "resumo": "Magnific Mesmo pacientes sem obstruções significativas nas artérias do coração podem sofrer um infarto anos depois. Identificar quem está sob esse risco é um dos desafios da cardiologia que uma nova ferramenta de inteligência artificial (IA) busca resolver. Batizada de CaRi-Heart, a tecnologia desenvolvida a partir de pesquisas da Univers",
-    "link": "https://g1.globo.com/saude/noticia/2026/12/09/ia-identifica-risco-de-infarto-com-ate-10-anos-de-antecedencia-inglaterra-vai-adotar-tecnologia-na-rede-publica-de-saude.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/i3rDKAOUZQec1ih0Cwjcdc9YLVg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/j/BzNAgGRsuAD4bhN4I0jQ/doctor-typing-laptop.jpg",
-    "data": "2026-12-09T05:01:06.000Z"
+    "titulo": "Meia de compressão não é só para quem tem problema de circulação; veja quando usar",
+    "resumo": "Mulheres fazem crossfit usando meias de compressão nas pernas Cristian Camilo Estrada/Pexels A meia elástica de compressão entra na lista de itens que muitas pessoas acreditam que servem só para quem tem algum problema de saúde – mas não é. Usar uma meia dessas ajuda a aliviar as pernas depois de um dia inteiro em pé (ou mesmo sentado). T",
+    "link": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/cuidados/meia-de-compressao-nao-e-so-para-quem-tem-problema-de-circulacao-veja-quando-usar.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/xblQWBjOxULZERx6B8dkdIoSGa4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/S/sA9p0cSqiEqABLzDQDjA/pexels-cristian-camilo-estrada-2152272341-34373300.jpg",
+    "data": "2026-12-09T06:00:20.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Mulher arrastada em capô de carro no DF está 'muito abalada' e com hematomas pelo corpo, diz família",
-    "resumo": "Mulher arrastada por 3 km em capô de carro no DF mostra hematomas pelo corpo Reprodução/Arquivo pessoal A mulher que foi arrastada no capô de um carro por 3 km após um acidente de trânsito em Ceilândia, no Distrito Federal, na última sexta-feira (4), está \"muito abalada emocionalmente\" e teve diversos hematomas pelo corpo, segundo a famíl",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/mulher-arrastada-em-capo-de-carro-no-df-esta-muito-abalada-e-com-hematomas-pelo-corpo-diz-familia.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/AYoN7Ws3gaHWupeOtr8lLmgxZf8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/i/5G9LIhQfqzfu0mh4MEXg/design-sem-nome-52-.jpg",
-    "data": "2026-12-09T05:01:03.000Z"
+    "titulo": "Quem é Paulo Jubilut, professor brasileiro que quase desistiu da carreira e hoje disputa o 'Nobel da Educação'",
+    "resumo": "Quem é Paulo Jubilut, professor de SC e um dos brasileiros indicados ao Nobel da Educação O professor Paulo Roberto Jubilut, morador de Florianópolis, é um dos dois brasileiros selecionados para o Global Teacher Prize 2027. Conhecido como o \"Nobel da Educação\", o prêmio internacional divulgou a lista dos 50 finalistas na última terça-feir",
+    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/quem-paulo-jubilut-professor-brasileiro-disputa-o-nobel-da-educacao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/7GKntz15Z5IJA7fXDrXq6q8kO6s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/p/N/r23AHRSHyMtXj2K2FsmA/professor-de-sc-indicado-premio.png",
+    "data": "2026-12-09T06:00:19.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Cão morto 2 horas após adoção passou 6 anos em canil e pode ter sido golpeado com machadinha, diz polícia",
-    "resumo": "Cão é morto duas horas após ser adotado em Juiz de Fora O cachorro Pablo, morto duas horas após ser adotado do Canil Municipal de Juiz de Fora, pode ter sido atingido por uma machadinha. Segundo a Polícia Civil, um laudo elaborado pela Faculdade de Medicina Veterinária da Universidade Federal de Juiz de Fora (UFJF) apontou que o animal, q",
-    "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/cao-morto-2-horas-apos-adocao-passou-6-anos-em-canil-e-pode-ter-sido-golpeado-com-machadinha-diz-policia.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/p-a6XFahAK-WiUy0zuibjEuHMYE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/9/FMIPauRtqHKYV3yMFEyQ/1.png",
-    "data": "2026-12-09T05:01:01.000Z"
+    "titulo": "Vaca com leite vazando: entenda o que acontece",
+    "resumo": "Vaca com leite vazando: entenda o que acontece Já viu teta de vaca vazar? O produtor rural Ozeas Ferreira contou ao Globo Rural que um animal do seu rebanho passa por isso por muito tempo após a ordenha. Segundo a veterinária Maira Zanela, da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), é normal que o teto da vaca vaze leite. Is",
+    "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/09/vaca-com-leite-vazando-entenda-o-que-acontece.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/MwEKGGj9QnzRLipRe0p6OGMlKfk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/Z/XOWQD1RAuRXn17QY20Bg/15318726-640x360.jpg",
+    "data": "2026-12-09T06:00:17.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "'Devastada': irmã relata drama após jovem com paralisia cerebral perder equipamentos de saúde em enchentes no interior de SP",
-    "resumo": "Irmã relata drama após jovem com paralisia cerebral perder itens de saúde em enchentes A vida da família de Ana Júlia Inácio de Carvalho virou de ponta-cabeça após as fortes chuvas que atingiram Piracicaba (SP) entre domingo (6) e segunda-feira (7). A jovem de 22 anos tem paralisia cerebral e não consegue andar ou falar, além de depender ",
-    "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/irma-relata-drama-jovem-paralisia-cerebral-perder-equipamentos-saude-enchentes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/8p5Q7VV1QVc53r_TFk82lmer5XM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/X/sYo1ugTfykpJFXUAmSYQ/area-1-28-.png",
-    "data": "2026-12-09T05:00:57.000Z"
+    "titulo": "'TripAdvisor da deserção': soldados russos publicam tutoriais sobre como fugir da guerra para a Finlândia",
+    "resumo": "Captura de tela de um vídeo publicado no canal do YouTube Tverdy Znak, em 30 de novembro de 2026, que mostra dois desertores russos a caminho da fronteira com a Finlândia. Reprodução/YouTube Em um dos vídeos do canal Tverdy Znak, dois desertores russos contam como fugiram através das florestas em direção à Finlândia. Segundo Matti Pitkäni",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/09/tripadvisor-da-desercao-soldados-russos-publicam-tutoriais-sobre-como-fugir-da-guerra-para-a-finlandia.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/aNm2nBUbBePHbtyDcO5C1I3IUm4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/S/EQUzsGR2GjnbodiEJKxQ/fotojet-2026-12-08t175333.499.jpg",
+    "data": "2026-12-09T06:00:15.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Atleta de MG passa mal e faz tratamento contra leptospirose após corrida na lama: 'Foco era voltar renovado, não com a carga dessa bactéria'",
-    "resumo": "Atleta de MG passa mal e faz tratamento para leptospirose após competição na lama O que era para ser uma competição divertida, que desafiava o condicionamento físico, se transformou um grave problema de saúde para o supervisor de loja Joziel Cassimiro da Silva, de 39 anos. Morador de Poços de Caldas (MG), ele esteve na Brutus Race, uma co",
-    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/atleta-de-mg-passa-mal-e-faz-tratamento-contra-leptospirose-apos-corrida-na-lama-foco-era-voltar-renovado-nao-com-a-carga-dessa-bacteria.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/flDaAUzDb7X-eDetDW9pHG2f_rQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/Z/rceNT9RByMsJEy9ToJCA/joziel-10.jpeg",
-    "data": "2026-12-09T05:00:53.000Z"
+    "titulo": "'Corrida das Blogueiras' fura a bolha e atrai fãs de grandes realities",
+    "resumo": "'Corrida das Blogueiras' fura a bolha e atrai fãs de grandes realities \"Publi Secrets\", \"Night of Cola Quente\" e \"flop\" são expressões bem conhecidas por quem acompanha o \"Corrida das Blogueiras\". Mas o universo do reality, que nasceu há oito anos como uma produção independente e de baixo orçamento, já não se limita ao seu público origina",
+    "link": "https://g1.globo.com/pop-arte/noticia/2026/12/09/corrida-das-blogueiras-fura-a-bolha-e-atrai-fas-de-grandes-realities.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/1RGydZd_EU2TJ2ojZ9AHN0muuP0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/k/Uf5cUIQBmM8zapktoYAQ/imagem-cortada.jpg",
+    "data": "2026-12-09T06:00:15.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Família morta em fazenda: ex-caseiro suspeito do crime sabia que médico tinha recebido cerca de R$ 180 mil com venda de gado, diz delegado",
-    "resumo": "Ex-caseiro preso teria ameaçado matar médico após ser demitido, em Corumbaíba O médico Luiz Benedito Fávaro, de 78 anos, a esposa dele, Helen Christina Couto, de 63, e a enteada, Jessica Couto Nolli, de 33, foram mortos em Corumbaíba, no sul de Goiás. Segundo o delegado do caso, André Luiz Barbosa, o principal suspeito do crime, o ex-case",
-    "link": "https://g1.globo.com/go/goias/noticia/2026/12/09/familia-morta-em-fazenda-ex-caseiro-suspeito-do-crime-sabia-que-medico-tinha-recebido-cerca-de-r-180-mil-com-venda-de-gado-diz-delegado.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ToTxtsUwUhTFKkcvZ2UMdL8QoPk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/c/DE38vCRpuaPHeBSx8tWQ/g1-2026-12-08t204740.075.jpg",
-    "data": "2026-12-09T05:00:48.000Z"
+    "titulo": "Prêmio Multishow é nesta quarta; indicados, shows e tudo o que você precisa saber",
+    "resumo": "Anitta é destaque no Prêmio Multishow 2026 Divulgação O Prêmio Multishow 2026 acontece nesta quarta-feira (9), no Rio de Janeiro, reunindo 110 artistas indicados em 19 categorias Com o conceito \"A Música Mexe com o Brasil\", a 33ª edição da premiação será apresentada por Tadeu Schmidt e Kenya Sade Pela primeira vez na história do evento, o",
+    "link": "https://g1.globo.com/pop-arte/noticia/2026/12/09/premio-multishow-e-nesta-quarta-indicados-shows-e-tudo-o-que-voce-precisa-saber.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/29RoG4rCgdx2DRRmTpQniIszDuc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/1/1ciRlHTfexUAVgRCAl4A/anitta.jpg",
+    "data": "2026-12-09T06:00:12.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Qual celular premium comprar? g1 testou iPhone 18 Pro, Galaxy S26 Ultra e Moto Signature 27",
-    "resumo": "Da esquerda para a direita, iPhone 18 Pro, Moto Signature 27 e Galaxy S26 Ultra Henrique Martin/g1 Os celulares mais caros das principais fabricantes que atuam no Brasil não competem apenas em preço ou ficha técnica. Na prática, eles também refletem escolhas distintas sobre o que deve pesar mais na experiência de uso. Para mostrar essas d",
-    "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/qual-celular-premium-comprar-g1-testou-iphone-18-pro-galaxy-s26-ultra-e-moto-signature-27.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Eqc5mieHJDtOzqgvn40t8D4LLe0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/F/IySFI6SSy3i96xysgqdA/destaque-1.jpeg",
-    "data": "2026-12-09T05:00:45.000Z"
+    "titulo": "'Pessoas felizes também traem, porque pessoas felizes querem mais', diz psicanalista autor de livro com 'apologia da traição'",
+    "resumo": "Psicanalista Lucas Bulamah analisa a traição nos relacionamentos Divulgação via BBC A situação se repetia com alguma frequência no consultório do psicanalista Lucas Charafeddine Bulamah. Mulheres casadas que já faziam psicanálise procuravam um segundo terapeuta para contar algo que não conseguiam revelar ao primeiro: estavam traindo os ma",
+    "link": "https://g1.globo.com/saude/saude-mental/noticia/2026/12/09/pessoas-felizes-tambem-traem-porque-pessoas-felizes-querem-mais-diz-psicanalista-autor-de-livro-com-apologia-da-traicao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/EZrHk0OaPVYvmR4q1mGta0qH2Vw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/7/a0Q9MvR3mgVT82hQl65Q/fotojet-48-.jpg",
+    "data": "2026-12-09T06:00:11.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "VÍDEO: veja 5 problemas no carro que podem causar um prejuízo enorme se você ignorar",
-    "resumo": "Quais são os 5 problemas do carro que podem virar um prejuízo enorme? Adiar a manutenção do carro pode transformar um serviço de algumas centenas de reais em um conserto de milhares, segundo especialistas ouvidos pelo g1. Trocar as pastilhas de freio gastas, por exemplo, custa entre R$ 200 e R$ 600. Se o desgaste atingir os discos, a fren",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/09/video-veja-5-problemas-no-carro-que-podem-causar-um-prejuizo-enorme-se-voce-ignorar.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/LjQX9MTGuaT7tFodIiPbfS5WlLM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/h/W/9PdJywSwePoeirhJ3NNA/sor-tn1-vt-risco-arvore-081225.transfer-frame-7544.jpeg",
-    "data": "2026-12-09T05:00:41.000Z"
+    "titulo": "Em menos de 2 anos, governo Trump deporta quase 30 mil imigrantes para países que não são os de origem",
+    "resumo": "Governo dos EUA anuncia recorde de deportações e detenções de imigrantes ilegais Quase 30 mil imigrantes foram enviados pelo governo de Donald Trump a países que não são os de origem desde janeiro de 2025, segundo um relatório da organização Refugees International em parceria com a Human Rights First. ✅ Siga o canal de notícias internacio",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/09/em-menos-de-2-anos-governo-trump-deporta-quase-30-mil-imigrantes-para-paises-que-nao-sao-os-de-origem.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/fOViUwvDdqcG71wIixXkv2yfldk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/h/xaHjPpQBWuSIJI4fqfqw/261207-info-imigrantes-deportados.jpg",
+    "data": "2026-12-09T06:00:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Nancy Pelosi bids farewell to the House",
+    "resumo": "Nancy Pelosi has delivered her farewell address after spending nearly 40 years in Congress.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T05:07:49.000Z"
   },
   {
     "categoria": "Internacional",
@@ -171,6 +243,15 @@
     "data": "2026-12-09T03:21:34.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Polish firefighters rescue herd of bison stuck in muddy swamp | The Moment",
+    "resumo": "Wes Olson, a retired Canadian National Park Warden, tells The National about the moment he saw the video of firefighters rescuing nine bison that had fallen in a mud hole near Miroslawiec Gorny, Poland.",
+    "link": "https://www.cbc.ca/player/play/9.7453711?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/c8971eac-2454-4d02-8e24-331459eef1a3,1796786675628/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-09T03:15:15.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
@@ -196,15 +277,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
     "imagem": null,
     "data": "2026-12-09T02:50:20.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Cyber-attack shuts online operations of Australia's largest supermarket",
-    "resumo": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
-    "data": "2026-12-09T02:45:21.000Z"
   },
   {
     "categoria": "Canadá",
@@ -270,33 +342,6 @@
     "data": "2026-12-09T01:54:20.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
-    "resumo": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
-    "data": "2026-12-09T01:52:49.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
-    "resumo": "Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-09T01:36:16.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Manchester United survive Leipzig onslaught to earn Champions League point",
-    "resumo": "Manchester United and RB Leipzig draw 1-1 in league phase of UEFA Champions League at Old Trafford.",
-    "link": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-09T01:35:44.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case",
@@ -315,24 +360,6 @@
     "data": "2026-12-09T01:29:23.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Syria lights night sky with joy two years after Assad overthrow",
-    "resumo": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-09T01:27:39.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
-    "resumo": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
-    "link": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-09T01:23:42.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
@@ -340,6 +367,15 @@
     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
     "imagem": null,
     "data": "2026-12-09T01:09:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Videos of fatal police shooting shown at inquest into death of Wet'suwet'en First Nation man",
+    "resumo": "Lowndes was shot and killed after Campbell River RCMP officers boxed him in at a Tim Hortons drive-thru on July 8, 2021.",
+    "link": "https://www.cbc.ca/news/canada/british-columbia/jared-lowndes-inquest-fatal-police-shooting-video-9.7453606?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/1.6099813,1626123999000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C60%2C479%2C269%29%3B",
+    "data": "2026-12-09T01:06:29.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -351,15 +387,6 @@
     "data": "2026-12-09T01:05:27.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "One man found guilty of kidnapping 'Crypto King,' two other men acquitted",
-    "resumo": "Alfredo Paladino was found guilty of kidnapping and extorting so-called 'Crypto King' Aiden Pleterski, while two other men were acquitted in Ontario Superior Court on Tuesday evening after a month-long trial.",
-    "link": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-verdict-9.7452699?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/e185e695-8621-4f4b-9a76-eb6f9cd3154d,1795618843991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-09T00:42:27.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
@@ -367,15 +394,6 @@
     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
     "imagem": null,
     "data": "2026-12-09T00:32:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "As 2SLGBTQ+ representation falls in TV, Canadian shows are keeping things queer",
-    "resumo": "Amid a steep decline in 2SLGBTQ+ stories on our TV screens, it’s often Canadian shows bucking the trend and feeding the demand — and experts say it’s due to both the way we fund and tell stories, and also who we want to be on the world stage.",
-    "link": "https://www.cbc.ca/news/entertainment/canadian-tv-heated-rivalry-2slgbtq-representation-9.7453073?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/9135e48b-763a-4e06-b0fa-a07691b1a872,1796774697631/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-09T00:15:58.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -390,7 +408,7 @@
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-    "resumo": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+    "resumo": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
     "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg",
     "data": "2026-12-09T00:00:11.000Z"
@@ -484,15 +502,6 @@
     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
     "imagem": null,
     "data": "2026-12-08T23:29:00.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "resumo": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
-    "data": "2026-12-08T23:21:10.000Z"
   },
   {
     "categoria": "Brasil",
@@ -970,15 +979,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg",
     "data": "2026-12-08T12:40:14.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "A far-right party will lead a German state for the first time since the Nazi era",
-    "resumo": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany&apos;s Ulrich Siegmund won as governor of Saxony-Anhalt. Germany&apos;s chancellor called it \"a profound turning point.\"",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6365x4243+0+0/resize/6365x4243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7f%2Fb3%2Fb9e5198a41f4b0f5ed254e593ca5%2Fap26341473771940.jpg",
-    "data": "2026-12-08T12:29:28.000Z"
   },
   {
     "categoria": "Internacional",
