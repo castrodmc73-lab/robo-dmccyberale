@@ -2,38 +2,227 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
+    "titulo": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+    "resumo": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
+    "link": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+    "imagem": null,
+    "data": "2026-12-09T01:29:23.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Anthropic restricts new Claude AI models over hacking fears",
+    "resumo": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+    "data": "2026-12-09T01:28:15.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Syria lights night sky with joy two years after Assad overthrow",
+    "resumo": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T01:27:39.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+    "resumo": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+    "link": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T01:23:42.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Força-tarefa busca indígena de 80 anos desaparecido em área de mata no sul do Pará",
+    "resumo": "Indígena de 80 anos desaparece na mata em Cumaru do Norte Uma força-tarefa formada por indígenas, Corpo de Bombeiros e Fundação Nacional dos Povos Indígenas (Funai) trabalha há quatro dias para localizar um idoso indígena de 80 anos que desapareceu em uma área de mata em Cumaru do Norte, no sul do Pará. Mokra Kaiapó desapareceu no último ",
+    "link": "https://g1.globo.com/pa/para/noticia/2026/12/08/forca-tarefa-busca-indigena-de-80-anos-desaparecido-em-area-de-mata-no-sul-do-para.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/DLvXVU6Q305yCJQ0Qn6LwA9yXl8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/K/kUcXhDRlGvt7A2XAxlZg/image-2026-12-08t222346.126.png",
+    "data": "2026-12-09T01:22:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Suspeito de matar ex-companheira a tiros enquanto ela buscava filho no RS é preso em MS",
+    "resumo": "Mulher é morta a tiros ao buscar o filho na casa do ex no RS; irmão da vítima ficou ferido O homem de 48 anos suspeito de matar a ex-companheira, Emanuele Cristiane Spengler, de 26 anos, a tiros em Santa Cruz do Sul, na Região dos Vales do Rio Grande do Sul, foi preso nesta terça-feira (8) em Itaquiraí, Mato Grosso do Sul (MS). O crime ac",
+    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/08/suspeito-matar-ex-tiros-rs-preso-estado.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Xm22GGryXRj2PeTSrkg9tcbIQXw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/d/I/XIiwGGTaaRY7iuV8Zuhg/g1-3-.jpg",
+    "data": "2026-12-09T01:19:33.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+    "resumo": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T01:16:30.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Senado e Câmara devem começar analisar novo pacote de ajuste fiscal na quarta (9)",
+    "resumo": "Senado e a Câmara devem começar analisar amanhã (09/12) novo pacote de ajuste fiscal O Senado e a Câmara dos Deputados devem começar a analisar nesta quarta-feira (9) o novo pacote de ajuste fiscal do governo. Na noite desta terça-feira (8), os deputados aprovaram urgência na tramitação do projeto. Foi um dia de negociações para acertar o",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/senado-e-camara-devem-comecar-analisar-novo-pacote-de-ajuste-fiscal-na-quarta-9.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/S2uv3Jv94Zuz-zbktdRTbEu7zYQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/8/65yd5lQQaHHbLJpsH9bQ/globo-canal-4-20261208-2000-frame-97195.jpeg",
+    "data": "2026-12-09T01:14:35.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Parlamentares pedem ajuda do governo federal para enfrentar estiagem em Roraima",
+    "resumo": "Seca atinge mais de 80% das áreas de lavoura e pasto em 12 municípios de Roraima O senador por Roraima Hiran Gonçalves (PP) e o vereador de Boa Vista, Ítalo Otávio (Republicanos), pediram apoio do governo federal para enfrentar os efeitos da estiagem no estado. Eles se reuniram nesta segunda-feira (7), em Brasília, com o ministro da Integ",
+    "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/08/parlamentares-pedem-ajuda-do-governo-federal-para-enfrentar-estiagem-em-roraima.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/h5gpm5iarcus5K7d7rck7PAXmgM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/A/zJaFUhSSSWAlLJB531MA/fotos-rio-2-.jpg.jpeg",
+    "data": "2026-12-09T01:07:59.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+    "resumo": "Despite internal warnings, the company failed to alert the authorities to the shooter&apos;s plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x4409+0+0/resize/6613x4409!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg",
+    "data": "2026-12-09T01:05:27.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mulher enfrenta 3 horas de trator com o filho após estupro e é resgatada de helicóptero no Pantanal",
+    "resumo": "Helicóptero utilizado no resgate da vítima. Polícia Militar. Uma mulher de 52 anos, vítima de estupro, fugiu e percorreu cerca de três horas de trator, acompanhada do filho, até ser resgatada de helicóptero na região do Pantanal do Paiaguás. A operação de socorro mobilizou policiais militares, a Marinha do Brasil e a Polícia Civil nesta s",
+    "link": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/08/mulher-enfrenta-3-horas-de-trator-com-o-filho-apos-estupro-e-e-resgatada-de-helicoptero-no-pantanal.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/D_VgMQzbtNZm7pi4patF3mMLEMM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/T/JBwJ1oSy2Lc3DBcORdkg/design-sem-nome-2026-12-08t204935.173.jpg",
+    "data": "2026-12-09T00:58:55.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mentor de assalto a loja de celulares morre após ação da PM em Paragominas, no PA",
+    "resumo": "Loja de celulares em Paragominas é alvo de assalto no Pará Um homem morreu durante troca de tiros com a Polícia Militar, em Paragominas, no sudeste do Pará. O confronto ocorreu nesta segunda-feira (7), depois do assalto a uma loja de celulares. Adiemisson Araújo de Souza, apontado como mentor do crime, morreu dentro da própria casa. Segun",
+    "link": "https://g1.globo.com/pa/para/noticia/2026/12/08/mentor-de-assalto-a-loja-de-celulares-morre-apos-acao-da-pm-em-paragominas-no-pa.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/OxcoVU0REZgKI5zt9jetI7Nt5lw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/9/bdgBsEQ8CJTX4a6TFN7w/image-2026-12-08t220051.881.png",
+    "data": "2026-12-09T00:58:52.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Corpo de mulher com crânio esmagado é encontrado em terreno baldio de Porto Velho",
+    "resumo": "Sirene Polícia Militar Reprodução Google O corpo de uma mulher ainda não identificada foi encontrado em um terreno baldio na avenida Campos Sales, na zona sul de Porto Velho. A vítima estava em avançado estado de decomposição e tinha o crânio esmagado. De acordo com a Delegacia de Homicídios, a mulher tinha aproximadamente 1,60 metro de a",
+    "link": "https://g1.globo.com/ro/rondonia/noticia/2026/12/08/corpo-de-mulher-e-encontrado-em-terreno-baldio-em-porto-velho.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Qqdd-Y3KZskNzLXNstSonZHtKUg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/q/sBNteyQbKLMJFe4SzUpA/sirene-policia-1-.jpeg",
+    "data": "2026-12-09T00:58:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "TV Sergipe vence Prêmio Nacional BNB de Jornalismo com série 'Riquezas'",
+    "resumo": "TV Sergipe vence Prêmio BNB de Jornalismo com série 'Riquezas' TV Sergipe A TV Sergipe venceu o Prêmio BNB de Jornalismo na categoria Prêmio Nacional de Audiovisual. A cerimônia de premiação ocorreu na noite desta terça-feira (8), em Fortaleza, no Ceará. A emissora conquistou o troféu com a série de reportagens 'Riquezas', exibida no SE2,",
+    "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/08/tv-sergipe-premio.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/oCjzydSyVFLb3eGCdXzMekRSs4Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/f/MfvtAlRWeAFA9yBdg6rg/imagem-g1.jpg",
+    "data": "2026-12-09T00:55:23.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Batman and Sin City comic book writer Frank Miller dies at 69",
+    "resumo": "Miller is known for Sin City, 300 and Batman: The Dark Knight Returns, blending noir and manga.",
+    "link": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T00:54:28.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Governo britânico detalha novas regras que proíbem menores de 16 anos de usar redes sociais",
+    "resumo": "Governo britânico define regras que restringem redes sociais para jovens O governo britânico detalhou, nesta terça-feira (8), as novas regras que proíbem menores de 16 anos de usar as redes sociais. As empresas vão ter que verificar a idade, se for o caso, desativar as contas ou eliminar os recursos considerados viciantes. A ministra da C",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/governo-britanico-detalha-novas-regras-que-proibem-menores-de-16-anos-de-usar-redes-sociais.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Y8uPyNxuh7ozdhInu1f9BYLYPAc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/y/rL8HN0QtSY3DphlzO4xA/globo-canal-4-20261208-2000-frame-86824.jpeg",
+    "data": "2026-12-09T00:53:50.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mãe se inspira em sorriso do filho bebê para superar prejuízos após enchentes em Piracicaba: 'Erguer a cabeça e lutar'",
+    "resumo": "Solidariedade: doações ajudam famílias afetadas pelas enchentes em Piracicaba A autônoma Geovana Gonçalves perdeu tudo e teve a sua casa destruída durante as fortes chuvas que atingiram Piracicaba (SP) entre domingo (6) e segunda-feira (7). Apesar de viver um momento de apreensão e tristeza por conta do ocorrido, ela encontrou no próprio ",
+    "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/mae-se-inspira-sorriso-filho-bebe-superar-prejuizos-enchentes-piracicaba.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/l3Y4Zm5b3LWTjxOzMJb-h3K34ao=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/G/Gugu6cQMAbtAoVHJ59tw/vlcsnap-2026-12-08-21h44m14s866.png",
+    "data": "2026-12-09T00:52:01.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Nigeria decentralises police in bid to counter armed violence",
+    "resumo": "The reform establishes national policing standards and independent state police service commissions.",
+    "link": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-09T00:51:56.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Igreja de Nossa Senhora da Conceição e Boa Morte reabre após dez anos fechada no Centro do Rio",
+    "resumo": "Dom Orani Tempesta participa da reinauguração da Ordem Terceira de Nossa Senhora da Conceição e Boa Morte Divulgação Reabriu nesta terça-feira (8) a Igreja de Nossa Senhora da Conceição e Boa Morte, no Centro do Rio. Fechado há dez anos, o templo passou por obras de renovação e restauração. Inaugurada no século XVIII, a igreja surgiu da u",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/08/igreja-de-nossa-senhora-da-conceicao-e-boa-morte-reabre-apos-dez-anos-fechada-no-centro-do-rio.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/h8cMjErE8fuB4alzSsezKjFDYCU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/j/ADwZEHRMmPllDSD0y4dQ/8726153318-953a0b8574-o.jpg",
+    "data": "2026-12-09T00:48:13.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita após ameaça dos Houthis",
+    "resumo": "A Kingdom Tower, em Riade, na Arábia Saudita Reuters Um míssil atingiu a Kingdom Centre Tower, um dos edifícios mais conhecidos de Riad, capital da Arábia Saudita, na madrugada de quarta-feira (9), pelo horário local. O prédio havia sido ameaçado pelo grupo rebelde Houthis, do Iêmen. ✅ Siga o canal de notícias internacionais do g1 no What",
+    "link": "https://g1.globo.com/mundo/noticia/2026/12/08/missil-atinge-torre-iconica-na-capital-da-arabia-saudita-apos-ameaca-dos-houthis.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/8TalSJXa7Os7MHmtZLg85iwh8X8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/P/lAoumiSamhAuEEerMvDg/captura-de-tela-2026-12-08-214300.png",
+    "data": "2026-12-09T00:44:09.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "One man found guilty of kidnapping 'Crypto King,' two other men acquitted",
+    "resumo": "Alfredo Paladino was found guilty of kidnapping and extorting so-called 'Crypto King' Aiden Pleterski, while two other men were acquitted in Ontario Superior Court on Tuesday evening after a month-long trial.",
+    "link": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-verdict-9.7452699?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/e185e695-8621-4f4b-9a76-eb6f9cd3154d,1795618843991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-09T00:42:27.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+    "resumo": "Days earlier, Woolworths' database containing customer details had also been breached.",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+    "data": "2026-12-09T00:33:11.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>N",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-7-milhoes-confira-os-numeros-sorteados",
+    "imagem": null,
+    "data": "2026-12-09T00:32:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "As 2SLGBTQ+ representation falls in TV, Canadian shows are keeping things queer",
+    "resumo": "Amid a steep decline in 2SLGBTQ+ stories on our TV screens, it’s often Canadian shows bucking the trend and feeding the demand — and experts say it’s due to both the way we fund and tell stories, and also who we want to be on the world stage.",
+    "link": "https://www.cbc.ca/news/entertainment/canadian-tv-heated-rivalry-2slgbtq-representation-9.7453073?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/9135e48b-763a-4e06-b0fa-a07691b1a872,1796774697631/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-09T00:15:58.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
     "titulo": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
     "resumo": "The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.",
     "link": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
     "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-aoc-ambivalence-whkg/08pol-aoc-ambivalence-whkg-mediumSquareAt3X.jpg",
     "data": "2026-12-09T00:06:09.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Alemanha elege primeiro governador de extrema direita desde a Segunda Guerra Mundial",
-    "resumo": "Pela primeira vez desde o fim da Segunda Guerra Mundial, um partido de extrema direita assumiu o governo de um estado na Alemanha. Milhares de pessoas em um apelo contra a extrema direita: “Não quero ser governada por fascistas”, disse Monika. Uma sobrevivente do capítulo mais sombrio da história da Alemanha - o Holocausto - viajou até Ma",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/alemanha-elege-primeiro-governador-de-extrema-direita-desde-a-segunda-guerra-mundial.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/F1eCb48rPa7W98fByH15dI_7K0U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/i/cgAYvRQ9mPimzBDRC4CA/globo-canal-4-20261208-2000-frame-71332.jpeg",
-    "data": "2026-12-09T00:05:39.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Desenvolvedor de Tefé cria jogo online para apresentar trabalho de 42 cientistas da Amazônia",
-    "resumo": "Plataforma inclui um ranking de jogadores com maior quantidade de pontos. Divulgação/Instituto Mamirauá Um jogo de perguntas e respostas criado por um jovem de Tefé, no interior do Amazonas, apresentou o trabalho de 42 pesquisadoras do Instituto Mamirauá ao público durante a Semana Nacional de Ciência e Tecnologia (SNCT). O jogo, chamado ",
-    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/08/desenvolvedor-de-tefe-cria-jogo-online-para-apresentar-trabalho-de-42-cientistas-da-amazonia.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/0jOHsem8hbqDZ_fjMKhS3U5vw-0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/M/C8fXgfSNis8oOJu96YSQ/ranking.jpeg",
-    "data": "2026-12-09T00:02:57.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mega-Sena, concurso 3.096: veja os números sorteados",
-    "resumo": "Mega-Sena, concurso 3096: confira os números sorteados O sorteio do concurso 3.096 da Mega-Sena foi realizado na noite desta terça-feira (8), em São Paulo. O prêmio para as apostas que acertarem as seis dezenas é de R$ 3.041.888,95. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Clique aqui para seguir o canal de Lote",
-    "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/08/mega-sena-concurso-3096-confira-os-numeros-sorteados.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/xwulSyEQGnZMfIfBr0DMTLldRXs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/j/J0XfZ5RnADNFvc1NKb5Q/mega-sena-concurso-3.096.png",
-    "data": "2026-12-09T00:02:28.000Z"
   },
   {
     "categoria": "Internacional",
@@ -81,33 +270,6 @@
     "data": "2026-12-09T00:00:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: Jornal do Acre 2ª Edição desta terça-feira, 8 de dezembro de 2026",
-    "resumo": "",
-    "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-terca-feira-8-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/eGlnCMsPGSpuDLB6sObh4Ynuk-A=/s01.video.glbimg.com/deo/vi/60/91/15319160",
-    "data": "2026-12-08T23:59:15.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Corpo em estado avançado de decomposição é encontrado em área de mata no interior de SP",
-    "resumo": "Ocorrência foi atendida pela Polícia Militar (IMAGEM ILUSTRATIVA) Divulgação/Polícia Militar Um corpo foi encontrado nesta terça-feira (8) em uma região de mata em Miracatu, no interior de São Paulo. Segundo a Polícia Civil, ainda não foi possível identificar a vítima. O corpo foi encontrado na Rua Galdino Gonçalves, no bairro Jardim Ubir",
-    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/08/corpo-em-estado-avancado-de-decomposicao-e-encontrado-em-area-de-mata-no-interior-de-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/hbMqpnNcCbkZWRVDDSmnEy1x1c0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/P/CIrHwMSby5OMAEfpYt1A/fotojet-2026-08-29t074809.608.jpg",
-    "data": "2026-12-08T23:58:30.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: NSC Notícias de terça-feira, 8 de dezembro de 2026",
-    "resumo": "Assista aos vídeos das principais notícias de Santa Catarina.",
-    "link": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/08/videos-nsc-noticias-de-terca-feira-8-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/EPVkJ70DFgavy44hbK-5m5ECS70=/s01.video.glbimg.com/deo/vi/67/87/15318767",
-    "data": "2026-12-08T23:58:23.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
@@ -118,62 +280,26 @@
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Depois da tentativa de resgate, traficante conhecido como Pablo Escobar de Goiás é expulso da Bolívia e volta ao Brasil",
-    "resumo": "Bolívia expulsa traficante brasileiro conhecido como Pablo Escobar de Goiás O futuro Ministério da Segurança Pública terá de enfrentar o crime organizado que atravessa as fronteiras. O caso mais recente envolve um traficante brasileiro conhecido como Pablo Escobar de Goiás, que estava foragido havia dez anos. Ele foi encontrado na Bolívia",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/depois-da-tentativa-de-resgate-traficante-conhecido-como-pablo-escobar-de-goias-e-expulso-da-bolivia-e-volta-ao-brasil.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ePniY7oc3nFLML9EwQhvHvnBMRY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/G/jNe8ZMTFa7T8B52MAD5w/globo-canal-4-20261208-2000-frame-64075.jpeg",
-    "data": "2026-12-08T23:56:54.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Entenda o que muda com a PEC que reduz a maioridade penal",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>Aprovada",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/entenda-o-que-muda-com-pec-que-reduz-maioridade-penal",
+    "imagem": null,
+    "data": "2026-12-08T23:57:00.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Motorista de ônibus que matou 7 torcedores do Corinthians é condenado a 5 anos em MG",
-    "resumo": "Ônibus que levava torcedores do Corinthians após o acidente Saulo Luiz O motorista do ônibus que capotou e matou sete torcedores do Corinthians na BR-381, em Brumadinho, na Região Metropolitana de Belo Horizonte, foi condenado a 5 anos e 4 meses de detenção em regime semiaberto. A sentença foi proferida pela 1ª Vara Cível, Criminal e da I",
-    "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/08/motorista-de-onibus-que-matou-7-torcedores-do-corinthians-e-condenado-a-5-anos-em-mg.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/YFfpKZa-JLEPwMs3gl2pfDPWt6I=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/A/A/kJhhbiTZuocF1xCXm2Jw/corinthianos-mortos-em-acidente-de-onibus-na-fernao-dias.jpg",
-    "data": "2026-12-08T23:54:45.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Entenda o que é angioplastia, procedimento no coração realizado pelo ex-deputado Marcelo Ramos",
-    "resumo": "Marcelo Ramos é submetido a angioplastia após check-up detectar problema cardíaco. Reprodução/Redes Sociais O ex-deputado federal Marcelo Ramos passou por uma angioplastia na segunda-feira (7), em São Paulo, após um exame de cateterismo identificar a necessidade de uma intervenção nas artérias coronárias, responsáveis por levar sangue ao ",
-    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/08/entenda-o-que-e-angioplastia-procedimento-no-coracao-realizado-pelo-ex-deputado-marcelo-ramos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/H22HADrVs44lJ4srnlY1jGmP7hI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/M/SCZhzrQSAEcosLARrS2w/marcelo-ramos.jpg",
-    "data": "2026-12-08T23:53:29.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Defesa Civil interdita 8 prédios de conjunto habitacional em Guarulhos após queda de caixa-d'água durante vendaval",
-    "resumo": "Defesa Civil interdita 8 prédios de conjunto habitacional em Guarulhos A Defesa Civil de Guarulhos, na Grande São Paulo, interditou oito dos 18 blocos de um condomínio residencial no Parque Jandaia após a queda de uma caixa-d'água durante o vendaval de segunda-feira (7). Outros dois reservatórios apresentam risco de colapso. Ao todo, 216 ",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/08/defesa-civil-interdita-8-predios-de-conjunto-habitacional-em-guarulhos-apos-queda-de-caixa-dagua-durante-vendaval.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/_89-RhXAlbHYlFtvjAMYqLSIhqE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/S/LKuHC4TuaMCcNTSgDI1g/whatsapp-image-2026-12-08-at-10.35.05.jpeg",
-    "data": "2026-12-08T23:53:18.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Homem é morto com cerca de 10 tiros próximo a bar na Grande João Pessoa",
-    "resumo": "Homem é morto com pelo menso 10 tiros próximo a bar na Grande João Pessoa Flávio Fernandes/TV Cabo Branco Um homem identificado como Marcos Antônio Batista, de 48 anos, foi morto a tiros próximo a um bar no bairro Alto das Populares, em Santa Rita, na Grande João Pessoa, no início da noite desta terça-feira (8). ✅ Clique aqui para seguir ",
-    "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/08/homem-e-morto-com-pelo-menso-10-tiros-proximo-a-bar-na-grande-joao-pessoa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/sDDUYYewGWs9G1rUG4MEcNpfJXE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/E/xC0BaLQu2YCKTW3sSTWw/morto-em-santa-rita.png",
-    "data": "2026-12-08T23:52:08.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "MLB, players' union scheduled to resume talks, meet twice in days ahead",
-    "resumo": "Major League Baseball and its players' association plan to resume bargaining Thursday for the first time since owners locked out the union last week, starting the sport's 10th work stoppage.",
-    "link": "https://www.cbc.ca/sports/baseball/mlb/mlb-mlbpa-negotiations-lockout-9.7453515?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/79687e11-e422-48bb-9ee5-bef947679f94,1796772628084/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C367%2C5619%2C3160%29%3B",
-    "data": "2026-12-08T23:50:00.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Governo conclui Portal Único para simplificar comércio exterior",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+    "imagem": null,
+    "data": "2026-12-08T23:56:00.000Z"
   },
   {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
-    "titulo": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
+    "titulo": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
     "resumo": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
     "link": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
     "imagem": null,
@@ -189,15 +315,6 @@
     "data": "2026-12-08T23:49:20.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ceará soma mais de 5 mil casos de Covid-19 neste ano; Secretaria da Saúde faz recomendações",
-    "resumo": "Ceará soma mais de 5 mil casos de Covid-19 neste ano O Ceará soma 5.092 casos de Covid-19 neste ano, conforme dados do portal Integrasus, da Secretaria da Saúde do Ceará (Sesa), consultados na noite desta terça-feira (8). A pasta emitiu recomendações, como a vacinação e o uso de máscaras, em uma nota técnica publicada na última segunda (7",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/08/ceara-soma-mais-de-5-mil-casos-de-covid-19-neste-ano-secretaria-da-saude-faz-recomendacoes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/4LDGQWbN8lOdAn8yilE29mUe_G0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/M/wAxzQ2RMCmoXJJxMsNtg/whatsapp-image-2026-12-08-at-20.45.36.jpg",
-    "data": "2026-12-08T23:48:19.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Senate Rejects Bid to Block Nuclear Deal With Saudi Arabia",
@@ -205,6 +322,15 @@
     "link": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html",
     "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-cong-saudi-vqwl/08dc-cong-saudi-vqwl-mediumSquareAt3X.jpg",
     "data": "2026-12-08T23:47:22.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Receita Federal apreende R$ 40 milhões em perfumes falsificados no Rio",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> ",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-federal-apreende-r-40-milhoes-em-perfumes-falsificados-no-rio",
+    "imagem": null,
+    "data": "2026-12-08T23:43:00.000Z"
   },
   {
     "categoria": "Canadá",
@@ -223,6 +349,33 @@
     "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
     "imagem": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-AOC-decision-01-hklb/08pol-AOC-decision-01-hklb-mediumSquareAt3X.jpg",
     "data": "2026-12-08T23:37:52.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+    "imagem": null,
+    "data": "2026-12-08T23:37:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Agência Brasil ganha o primeiro lugar no Prêmio CAU/DF de Jornalismo",
+    "resumo": "<p><strong>A reportagem <a href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/arquitetura-de-brasilia-e-racista-e-excludente-defendem-pesquisadores\"><em>Arquitetura de Brasília é racista e excludente, defendem pesquisadores</em></a>, do jornalista Luiz Cláudio Ferreira conquistou o primeiro lugar na categoria Texto do",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/agencia-brasil-ganha-o-primeiro-lugar-no-premio-caudf-de-jornalismo",
+    "imagem": null,
+    "data": "2026-12-08T23:29:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Dólar sobe a R$ 5,72 com reação ao pacote fiscal",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><strong>O dólar fech",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+    "imagem": null,
+    "data": "2026-12-08T23:29:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -288,6 +441,15 @@
     "data": "2026-12-08T22:58:20.000Z"
   },
   {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Supreme Court heads toward possibly dismantling another federal voting law",
+    "resumo": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x751+0+0/resize/1024x751!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F73%2F28%2F7d3330494ca0875fdeb3293a7001%2Fgettyimages-2307878784.jpg",
+    "data": "2026-12-08T22:56:49.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "Al Jazeera",
     "titulo": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
@@ -333,24 +495,6 @@
     "data": "2026-12-08T22:23:32.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Ministério da Defesa aumenta efetivo de combate a incêndios no Pará",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a>",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ministerio-da-defesa-aumenta-efetivo-de-combate-incendios-no-para",
-    "imagem": null,
-    "data": "2026-12-08T22:22:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-    "resumo": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
-    "link": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T22:18:21.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Manitoba and Quebec premiers keep it cordial, shake hands despite dispute over constitutional issues",
@@ -358,24 +502,6 @@
     "link": "https://www.cbc.ca/news/canada/manitoba/premiers-manitoba-quebec-kinew-st-pierre-plamondon-9.7453322?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/6b73896a-d1a2-43da-92e9-ebcdaed8ee4f,1796767691295/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C147%2C4576%2C2574%29%3B",
     "data": "2026-12-08T22:13:05.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Editora Globo faz demissões e anuncia encerramento do jornal Extra",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/editora-globo-faz-demissoes-e-anuncia-encerramento-do-jornal-extra",
-    "imagem": null,
-    "data": "2026-12-08T22:07:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Princess Diana's 'revenge dress' to be sold at auction",
-    "resumo": "After decades in a private collection, the black silk dress known as Princess Diana's \"revenge dress\" will be put up for auction once more on Wednesday.",
-    "link": "https://www.cbc.ca/news/entertainment/princess-diana-revenge-dress-auction-2026-sothebys-9.7453145?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/776cefbe-7dfa-44b4-9548-8849a766526a,1796763744907/full/max/0/default.jpg?im=Crop%2Crect%3D%28141%2C0%2C1680%2C945%29%3B",
-    "data": "2026-12-08T22:03:47.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -423,21 +549,12 @@
     "data": "2026-12-08T21:31:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Beijing residents react to NYC subway killing of Chinese immigrant",
-    "resumo": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T21:27:41.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "How Amazon’s 'union-busting' backfired",
+    "titulo": "Did Amazon’s 'union-busting' backfire?",
     "resumo": "Amazon’s fight to stop unionization at its British Columbia warehouse might have just backfired. CBC’s Lien Yeung examines how warehouse workers overcame Amazon’s anti-union tactics, the key labour board rulings that changed the game, and the fallout facing Amazon Canada.",
     "link": "https://www.cbc.ca/player/play/9.7453154?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/6d6d3077-a4dc-40e9-a9e2-6d0483be2e12,1796770382015/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
+    "imagem": "https://i.cbc.ca/ais/6734439e-3d2c-4e12-915f-61d636e7c049,1796770361969/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
     "data": "2026-12-08T21:26:40.000Z"
   },
   {
@@ -450,33 +567,6 @@
     "data": "2026-12-08T21:25:51.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "AOC is Running for Senate. Who Could Replace Her in the House?",
-    "resumo": "Among the names that political insiders believe could run for Representative Alexandria Ocasio-Cortez’s seat are several members of the New York City Council.",
-    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-house-replacement-candidates.html",
-    "imagem": null,
-    "data": "2026-12-08T21:18:37.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Governo do DF propõe federalização ou privatização do BRB",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><str",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-do-df-propoe-federalizacao-ou-privatizacao-do-brb",
-    "imagem": null,
-    "data": "2026-12-08T21:15:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>A com",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos",
-    "imagem": null,
-    "data": "2026-12-08T21:14:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "EUA acusam rede ligada à Megaspeed de desviar chips da Nvidia à China",
@@ -484,51 +574,6 @@
     "link": "https://www.dw.com/pt-br/eua-acusam-rede-ligada-à-megaspeed-de-desviar-chips-da-nvidia-à-china/a-80173795?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-08T21:12:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
-    "resumo": "Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.",
-    "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T21:09:23.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "French government faces no-confidence vote over budget provision",
-    "resumo": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
-    "link": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T21:03:36.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Fifa confirma potes do sorteio da Copa Feminina de 2027 no Brasil",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>O cami",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-confirma-potes-do-sorteio-da-copa-feminina-de-2027",
-    "imagem": null,
-    "data": "2026-12-08T21:02:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Mapa interativo mostra cidades com maior segregação racial no país",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mapa-interativo-mostra-cidades-com-maior-segregacao-racial-no-pais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54p",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mapa-interativo-mostra-cidades-com-maior-segregacao-racial-no-pais",
-    "imagem": null,
-    "data": "2026-12-08T21:01:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Recursos esquecidos em bancos chegam a R$ 6,3 bi; veja como resgatar",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/recursos-esquecidos-em-bancos-chegam-r-63-bi-veja-como-resgatar",
-    "imagem": null,
-    "data": "2026-12-08T20:59:00.000Z"
   },
   {
     "categoria": "Canadá",
@@ -556,15 +601,6 @@
     "link": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-12-08T20:34:50.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
-    "resumo": "Canada&#039;s Sikh community condemns Modi&#039;s visit, calling Carney&#039;s diplomatic approach a betrayal of fundamental rights.",
-    "link": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-08T20:33:18.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -936,24 +972,6 @@
     "data": "2026-12-08T12:18:11.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-    "resumo": "The Supreme Court will hear a case focused on two provisions of Arizona&apos;s voting law. And, the White House said Trump&apos;s arch is expected to be funded with $300 million from a TikTok settlement.",
-    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-    "imagem": null,
-    "data": "2026-12-08T11:57:52.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
-    "resumo": "President Trump has defended plans to pay for his triumphal arch with money from a TikTok child privacy settlement, though Democrats call it illegal. The arch is currently blocked by courts.",
-    "link": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
-    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6068144",
-    "data": "2026-12-08T11:52:40.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
@@ -1026,15 +1044,6 @@
     "data": "2026-12-08T03:20:21.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "More than 10,000 homes built on flood-risk land this year",
-    "resumo": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
-    "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b067/live/d2fd7650-f214-11f1-aa37-a9310bdd8731.png",
-    "data": "2026-12-08T01:30:12.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "MIT physicists push a surprisingly large object to the brink of the quantum world",
@@ -1098,15 +1107,6 @@
     "data": "2026-12-07T09:43:30.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "India wants to be a chip powerhouse. What's standing in its way?",
-    "resumo": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e351/live/c86a5390-f221-11f1-99a1-253766e7ad8b.jpg",
-    "data": "2026-12-07T00:28:13.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "Popular sleep supplement linked to a 90% higher risk of heart failure",
@@ -1114,15 +1114,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
     "imagem": null,
     "data": "2026-12-06T17:27:17.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Hits, misses and hidden gems - the games that made 2026",
-    "resumo": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
-    "data": "2026-12-06T10:17:43.000Z"
   },
   {
     "categoria": "Ciência",
