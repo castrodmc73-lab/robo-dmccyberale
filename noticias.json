@@ -1,129 +1,750 @@
 [
   {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "We have never seen this many cyber-attacks. This is why they're happening",
+    "resumo": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+    "data": "2026-12-18T16:25:48.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Voos são cancelados em aeroporto de MT",
+    "resumo": "Aeroporto Marechal Rondon, em Várzea Grande Reprodução Passageiros tiveram quatro voos cancelados no Aeroporto Internacional Marechal Rondon, em Várzea Grande, região metropolitana de Cuiabá, entre a noite dessa quinta-feira (17) e a manhã desta sexta-feira (18). A informação foi confirmada ao g1 pela Centro-Oeste Airports (COA), concessi",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/18/voos-sao-cancelados-em-aeroporto-de-mt.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Wjy0DZ1Yy_B5pZrmTHRt5m2GpvQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/e/n/b2koyET6uhZyL3LFovBQ/design-sem-nome-38-3.jpg.webp",
+    "data": "2026-12-18T16:25:46.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Navy Employees Are Charged With Selling Top-Secret Security Clearances",
+    "resumo": "Some 240 people who bought the secret and top-secret clearances were still using them this week, prosecutors said.",
+    "link": "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-classified-tlqv/18xp-classified-tlqv-mediumSquareAt3X.jpg",
+    "data": "2026-12-18T16:24:37.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "resumo": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-    "data": "2026-12-18T10:44:25.000Z"
+    "titulo": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "resumo": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+    "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
+    "data": "2026-12-18T16:24:32.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "VÍDEOS: Bom Dia Goiás desta sexta-feira, 18 de dezembro de 2026",
-    "resumo": "Assista a todas as reportagens do telejornal.",
-    "link": "https://g1.globo.com/go/goias/edicao/2026/12/18/videos-bom-dia-goias-desta-sexta-feira-18-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Z2q31I4slOFiDz2hL0WLQNRchrU=/s01.video.glbimg.com/deo/vi/20/47/15344720",
-    "data": "2026-12-18T10:41:40.000Z"
+    "titulo": "Colisão entre caminhões e incêndio em carreta interditam rodovias da região de Sorocaba e Jundiaí",
+    "resumo": "Colisão entre caminhões com derramamento de carga gera até 13 km de lentidão em Jundiaí (SP) Divulgação/Artesp Uma colisão entre dois caminhões com derramamento de carga na Rodovia dos Bandeirantes (SP-348), em Jundiaí (SP), mobilizou equipes desde a tarde de quinta-feira (17) e provocou congestionamentos nos dois sentidos da via. Apesar ",
+    "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/18/colisao-entre-caminhoes-e-incendio-em-carreta-interditam-rodovias-da-regiao-de-sorocaba-e-jundiai.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/AK8_jZAveYcpKf3B69PeuO04Ye4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/g/rwMaJ2RXOpBG3px2QcjQ/modelo-5-2-.png",
+    "data": "2026-12-18T16:23:36.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Homem invade posto de saúde, revira armários e é preso em Paraíba do Sul",
-    "resumo": "Delegacia de Paraíba do Sul Divulgação Um jovem de 25 anos foi preso em flagrante na quinta-feira (17) após invadir e tentar furtar o Posto de Saúde da Família (PSF) do bairro Morro da Alegria, em Paraíba do Sul (RJ). O caso aconteceu na Rua Célio da Gama Cruz. Segundo a Polícia Militar, os agentes foram acionados pelo telefone 190 com a ",
-    "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/18/homem-invade-posto-de-saude-revira-armarios-e-e-preso-em-paraiba-do-sul.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/yCHvemJcFo2qguym34XR5SYlQIE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/V/O/0ocXpATnufnkxGFc5Ghw/image-1-.png",
-    "data": "2026-12-18T10:41:30.000Z"
+    "titulo": "Avião que caiu e matou sete pessoas em MG estava 391 kg acima do peso permitido, aponta Cenipa",
+    "resumo": "Avião cai e deixa mortos na zona rural de Itapeva O avião que caiu em uma área rural de Itapeva (MG), em 28 de janeiro de 2024, decolou com 391 quilos acima do peso máximo permitido. A informação consta no relatório final do Centro de Investigação e Prevenção de Acidentes Aeronáuticos (Cenipa). O acidente matou os sete ocupantes da aerona",
+    "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/18/cenipa-conclui-investigacao-sobre-queda-de-aviao-que-deixou-sete-mortos-em-itapeva-mg.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/TupYWndpHnBDouPYl5bYQ0uozSE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/l/F/aSL0LCTTemjkp1kREc9w/cai-aviao.jpeg",
+    "data": "2026-12-18T16:21:20.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "VÍDEOS: Bom Dia Minas de sexta-feira, 18 de dezembro de 2026",
-    "resumo": "Assista aos vídeos dos telejornais com as notícias de Minas Gerais.",
-    "link": "https://g1.globo.com/mg/minas-gerais/videos-bom-dia-minas/playlist/videos-bom-dia-minas-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
+    "titulo": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
+    "resumo": "Em evento com catadores em São Paulo, o presidente Luiz Inácio Lula da Silva (PT) defendeu, nesta sexta-feira (18), a importância de equilibrar as contas públicas do governo. \"O Lula está fazendo cortes. Não, não estou fazendo cortes. Estou fazendo o que cada um tem que fazer. Nenhum de nós pode gastar mais do que ganha. É bonito gastar m",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
     "imagem": null,
-    "data": "2026-12-18T10:38:31.000Z"
+    "data": "2026-12-18T16:21:14.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Trio é preso com drogas em Piraí; suspeitos se passaram por primos",
-    "resumo": "Três homens são atuados com grande quantidade de drogas escondidas em baú de moto em Piraí Divulgação/Batalhão de Polícia Rodoviária Três homens foram presos com uma grande quantidade de drogas na quinta-feira (17) em uma rodovia estadual em Piraí (RJ). Batalhão de Policiamento Rodoviário (BPRv), os suspeitos atuavam no transporte de ento",
-    "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/18/trio-e-preso-com-drogas-em-pirai-suspeitos-se-passaram-por-primos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/MZMtYSdtNa7pEZRd-0VOJ1nnGDo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/9/bJvxpESDihVPOc68Lb8g/whatsapp-image-2026-12-17-at-21.41.43.jpeg",
-    "data": "2026-12-18T10:37:29.000Z"
+    "titulo": "Ex-jogadora da seleção presa em Fortaleza participava de negociação de drogas, aponta investigação",
+    "resumo": "Ex-jogadora da Seleção Brasileira negociava venda de droga, apontam mensagens no celular A ex-jogadora da Seleção Brasileira de futebol feminino Gabi Morais, de 32 anos, presa em Fortaleza por suspeita de envolvimento com o Comando Vermelho, integrava o núcleo financeiro do grupo criminoso, participando da negociação de drogas e dando apo",
+    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/18/ex-jogadora-da-selecao-presa-em-fortaleza-participava-de-negociacao-de-drogas-aponta-investigacao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/y11Gk2HDmjpLldCsopAHJ2_qDiI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/A/YBsrGDSQSCQtphcuN0fQ/quem-e-gabi-morais-jogadora-que-atuou-pela-selecao-brasileira-e-foi-presa.jpg",
+    "data": "2026-12-18T16:20:52.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Embalagem que vira 'adubo' e conserva alimento: confeitaria financia pesquisa para substituir plástico",
-    "resumo": "Embalagem que vira 'adubo': confeitaria financia pesquisa para substituir plástico Uma embalagem que se decompõe no solo em poucos dias e ainda pode ajudar a conservar o alimento por mais tempo: essa é a proposta de uma pesquisa desenvolvida por cientistas da Universidade Estadual Paulista (Unesp), em parceria com uma confeitaria artesana",
-    "link": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/18/embalagem-que-vira-adubo-e-conserva-alimento-confeitaria-financia-pesquisa-para-substituir-plastico.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/5V_DoT6N1kkZKc7PrIwRepNUpkI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/g9r1XARL2HXD7HRkQFzg/whatsapp-image-2026-12-15-at-09.36.02-1-.jpeg",
-    "data": "2026-12-18T10:36:04.000Z"
+    "titulo": "Pista na RJ-157 em Barra Mansa é liberada",
+    "resumo": "Pista na RJ-157 em Barra Mansa é liberada. Divulgação/DER-RJ O Departamento de Estradas de Rodagem (DER-RJ ) liberou totalmente o tráfego na RJ-157, na quinta-feira (17), na altura do bairro Km 4, em Barra Mansa (RJ). Segundo o DER-RJ, a pista estava totalmente interditada desde domingo (6) , quando um deslizamento de grandes proporções a",
+    "link": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/18/pista-na-rj-157-em-barra-mansa-e-liberada.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/TwHRmUvYuE6iiOJa1po6SzJ3zXo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/v/DmNkTJQYSN6euDPe6ZpQ/whatsapp-image-2026-12-18-at-13.19.19.jpeg",
+    "data": "2026-12-18T16:20:23.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Curada do câncer, professora que ganhou 'corredor de afeto' cumpre promessa e forma alunos em Sorocaba",
-    "resumo": "Curada do câncer, professora faz discurso emocionante em formatura de alunos Os alunos do 3º ano do ensino médio do Sesi, em Sorocaba (SP), participaram de uma celebração dupla na noite da última terça-feira (16). O dia da formatura destes jovens foi também o dia de um reencontro especial para todos, pois foi nesta festa que a professora ",
-    "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/18/curada-do-cancer-professora-que-ganhou-corredor-de-afeto-cumpre-promessa-e-forma-alunos-em-sorocaba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/S4mumGxaC9gZIVdbJzWrQfuMylw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/J/2DAvKsTjKLLx9ZRmfStw/14589804-2026-12-17t185649.693.png",
-    "data": "2026-12-18T10:33:09.000Z"
+    "titulo": "Servidores do RN cobram calendário do 13º salário em protesto em frente à governadoria",
+    "resumo": "Manifestação dos servidores em frente à governadoria Sérgio Henrique Santos/Inter TV Cabugi Servidores estaduais do Rio Grande do Norte realizaram nesta sexta-feira (18) um protesto em frente à governadoria do Estado para cobrar o pagamento do 13º salário por parte do Poder Executivo Estadual. O governo do Rio Grande do Norte informou que",
+    "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/18/servidores-cobram-calendario-13o-salario-protesto.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/hv52kpnVhmoXjdEfanVgvg3LGCc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/P/VyFRpkT2SNFHVGsJlYiQ/whatsapp-image-2026-12-18-at-12.19.30-1-.jpeg",
+    "data": "2026-12-18T16:18:37.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Russian strike sets wooden Ukrainian church ablaze",
+    "resumo": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T16:17:39.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
+    "resumo": "Lawmakers struck a bipartisan deal that included increased price guarantees to farmers and a two-year pause on food stamp cuts stemming from President Trump’s tax legislation.",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/00dc-farmbill-hwtz/00dc-farmbill-hwtz-mediumSquareAt3X.jpg",
+    "data": "2026-12-18T16:16:42.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Assista ao Bom Dia Cidade Piracicaba",
-    "resumo": "Assista ao Bom Dia Cidade Piracicaba",
-    "link": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/iFRAXowX711muXSRe9a74qUKT0Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/7/2/avngEMQqydNpL2REx0ow/bomdiacidade.jpg",
-    "data": "2026-12-18T10:31:17.000Z"
+    "titulo": "Serviços públicos de Curitiba têm horários especiais durante recesso de fim de ano; veja o que abre e fecha",
+    "resumo": "Confira o que abre e fecha no Natal Por conta do recesso de Natal e Ano Novo, alguns serviços públicos de Curitiba terão o funcionamento alterado nos próximos dias. A partir desta segunda-feira (21), não haverá expediente na Prefeitura de Curitiba e em outras repartições municipais até 3 de janeiro de 2027. O retorno às atividades acontec",
+    "link": "https://g1.globo.com/pr/parana/noticia/2026/12/18/abre-e-fecha-natal-ano-novo-curitiba.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/xedwYLbBulnih12UxEYL3oAyapU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/D/nkRsaSQzyxHt85iJPSpA/fundo-vermelho-g1.png",
+    "data": "2026-12-18T16:14:06.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para São Sebastião (AL): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-    "resumo": "Previsão do tempo hoje em São Sebastião g1 A previsão do tempo para esta sexta-feira (18) para São Sebastião (AL) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 35°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No perío",
-    "link": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-sebastiao-al-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/UAeMcN0FrcXZuBIXUHz6X3c0Lrs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/J/yXhkFIRZArBhIAeFKucg/previsao-tempo-s-o-sebasti-o-2026-12-18-image-today.jpeg",
-    "data": "2026-12-18T10:30:07.000Z"
+    "titulo": "IPVA 2027 no Pará terá descontos de até 15%; veja regras",
+    "resumo": "IPVA 2027 no Pará terá descontos de até 15% Pedro Guerreiro/Agência Pará O Imposto sobre a Propriedade de Veículos Automotores (IPVA) em 2027 terá descontos que podem chegar a 15% no Pará. O Decreto que define as condições para o pagamento com desconto na antecipação integral do IPVA foi publicado no Diário Oficial do Estado (DOE) na quin",
+    "link": "https://g1.globo.com/pa/para/noticia/2026/12/18/ipva-2027-no-para-tera-descontos-de-ate-15percent-veja-regras.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/uVlv1OsbGn8yYZNfRTcioxdQf2Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/4/36F1cfTAGp4Rh1QsgOWg/carros-ipva.jpg",
+    "data": "2026-12-18T16:12:41.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Bom Dia Cidade",
-    "resumo": "Bom Dia Cidade Siga as notícias desta sexta-feira, 18 de dezembro.",
-    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/5Db3pzqHzeCD6vSqEpxOFb9UvEc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/a/v/FMd4ZuT8uJLkmIab6LLw/still0208-00000.jpg",
-    "data": "2026-12-18T10:29:39.000Z"
+    "titulo": "VÍDEOS: MG1 de sexta-feira, 18 de dezembro de 2026",
+    "resumo": "Assista aos vídeos dos telejornais com as notícias de Minas Gerais.",
+    "link": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-sexta-feira-18-de-dezembro-de-2026.ghtml",
+    "imagem": null,
+    "data": "2026-12-18T16:11:11.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Entregador mostra dificuldades para trabalhar em ruas alagadas de Mogi das Cruzes; VÍDEO",
+    "resumo": "Entregadores relatam dificuldades para acessar bairros de Mogi das Cruzes após alagamentos Os alagamentos em Mogi das Cruzes têm dificultado o trabalho de entregadores por aplicativo. Com ruas tomadas pela água, alguns bairros estão com o acesso comprometido, o que impede os profissionais de concluir determinadas entregas. É o caso de Joã",
+    "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/18/entregador-mostra-dificuldades-para-trabalhar-em-ruas-alagadas-de-mogi-das-cruzes-video.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/a6QmqQQb9v4KGumKYR4mArhUCTg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/f/3TSJ9lSYW38oTYmlVj8g/montagem-2-fotos-1920x1080-2-.jpg",
+    "data": "2026-12-18T16:11:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Retirada de aplicativo de ônibus gera reclamações em Fernando de Noronha",
+    "resumo": "Aplicativo que rastreava ônibus de Noronha é retirado do ar O taxista Ari Guedes Alcoforado criou um aplicativo que permitia acompanhar a localização dos ônibus de Fernando de Noronha. A ferramenta funcionou por dois meses e passou a ser usada por moradores e turistas, mas foi retirada do ar pela Administração da Ilha, responsável pelo tr",
+    "link": "https://g1.globo.com/pe/pernambuco/blog/viver-noronha/post/2026/12/18/retirada-de-aplicativo-de-onibus-gera-reclamacoes-em-fernando-de-noronha.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/nQOeo52DdzoMJJ_jUF02UjoV8OA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/I/2ULBEERli9Vmcb0KKB6Q/onibus-noronha.jpg",
+    "data": "2026-12-18T16:10:13.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Women's curling worlds dates move, no longer taking place in United Arab Emirates",
+    "resumo": "The women’s world curling championship will no longer take place in the United Arab Emirates – and the date of the event is now moving because of it. In a statement released by World Curling on Friday, the sports governing body said the UAE Winter Sports Federation has withdrawn from the hosting process.",
+    "link": "https://www.cbc.ca/sports/curling-womens-world-championships-site-moves-9.7467290?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/fe093f12-71d1-4719-afca-c643b3c8395e,1792171282868/full/max/0/default.jpg?im=Crop%2Crect%3D%28344%2C1071%2C3620%2C2036%29%3B",
+    "data": "2026-12-18T16:07:06.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+    "resumo": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5487x3658+0+0/resize/5487x3658!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F8b%2F1ae6e89644f38796ea6672b7629e%2Fgettyimages-2309933353.jpg",
+    "data": "2026-12-18T15:53:15.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+    "resumo": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it&apos;s also a boost for the agricultural sector.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2Fda%2F41ebdbca4a5e8633033378aace9c%2Fap26344037965924.jpg",
+    "data": "2026-12-18T15:52:14.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "German states back commission to assess possible ban on far-right AfD",
+    "resumo": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "data": "2026-12-18T15:51:58.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Roger becomes first chimp to get pacemaker, sanctuary says",
+    "resumo": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
+    "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9ea/live/63c4cce0-fae6-11f1-a992-c729a2a68608.jpg",
+    "data": "2026-12-18T15:46:31.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+    "resumo": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-fqgj/18dc-cong-fqgj-mediumSquareAt3X.jpg",
+    "data": "2026-12-18T15:46:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>O salário mínimo de ",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+    "imagem": null,
+    "data": "2026-12-18T15:43:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "The Biggest Trump Moves That Have Slowed U.S. Population Growth",
+    "resumo": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
+    "link": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-immig-census-2-qtgb/17nat-immig-census-2-qtgb-mediumSquareAt3X.jpg",
+    "data": "2026-12-18T15:42:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Governo entrega 2.254 moradias em dez cidades de oito estados",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-entrega-2254-moradias-em-dez-cidades-de-oito-estados",
+    "imagem": null,
+    "data": "2026-12-18T15:41:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Five Stunning Prices Approved by Medical Arbitrators",
+    "resumo": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
+    "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
+    "data": "2026-12-18T15:38:29.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Argentine lawmaker tears UK flag during Falklands debate",
+    "resumo": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T15:38:16.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+    "resumo": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+    "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T15:33:47.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+    "resumo": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5345x3563+0+0/resize/5345x3563!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F33%2Fb1%2F33f0a673421abced253109f519fc%2Fgettyimages-2307880501.jpg",
+    "data": "2026-12-18T15:26:52.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Amazon’s latest streaming sticks are over 50 percent off right now",
+    "resumo": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. [&#8230;]",
+    "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Amazon-Fire-TV-Stick-4K-Plus-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T15:21:38.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "resumo": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/831a/live/8371e4d0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "data": "2026-12-18T15:20:54.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "007 First Light is getting a sequel",
+    "resumo": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't know anything about the story or [&#8230;]",
+    "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/ss_7683959b09f7863c5eb23bfdbcf039269765b5d6.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T15:18:04.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "resumo": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "data": "2026-12-18T15:16:26.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "The Surprising Prices of Medical Procedures",
+    "resumo": "A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.",
+    "link": "https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html",
+    "imagem": null,
+    "data": "2026-12-18T15:12:57.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+    "resumo": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+    "link": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T14:55:45.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+    "imagem": null,
+    "data": "2026-12-18T14:52:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Marseille ordered to play European games in empty stadium over fan violence",
+    "resumo": "French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.",
+    "link": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T14:49:06.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+    "resumo": "Al Jazeera tracks growth of Israeli weapons factories overseas.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T14:46:22.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "US man who faced nine execution dates told by judge he can walk free from court",
+    "resumo": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/420a/live/c2f65e90-fafa-11f1-b462-6bbda1ac84cb.jpg",
+    "data": "2026-12-18T14:43:54.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "The Snap Specs are a disaster",
+    "resumo": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for playing darts. [&#8230;]",
+    "link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T14:39:32.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
+    "resumo": "Câmara alta do Parlamento pede ao governo federal a criação de uma comissão para avaliar banimento da AfD ou exclusão do partido de ultradireita de mecanismos de financiamento público.",
+    "link": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibição-da-afd/a-80262720?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-18T14:23:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Garbage piles up in Beirut amid Hezbollah protests",
+    "resumo": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T14:22:23.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "The first live-action Zelda movie footage is coming next week",
+    "resumo": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage from the film, giving a first look at the [&#8230;]",
+    "link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T14:21:39.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "IPL vs PSL: The battle for cricket’s biggest stars",
+    "resumo": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T14:18:33.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+    "resumo": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A [&#8",
+    "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T14:18:28.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form",
+    "resumo": "Fresh off reaching the League Cup semifinal, fourth-placed Liverpool host 12th-placed Spurs in the Premier League.",
+    "link": "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T14:16:22.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Whistleblower warns FAA&apos;s &apos;hasty&apos; rollout of AI tool puts flying public at risk",
+    "resumo": "A longtime air traffic controller alleges the FAA&apos;s rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2Fc3%2F4917b815415c8da5a3cd826fe4ad%2Fgettyimages-2306835412.jpg",
+    "data": "2026-12-18T14:15:36.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "&apos;Artificial,&apos; ChatGPT&apos;s origin story, is the year&apos;s funniest horror or scariest comedy",
+    "resumo": "Luca Guadagnino&apos;s film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F93%2F75%2Fd4500bc14afebfc353deb5bf5f8b%2Fandrew-garfield-as-sam-altman-and-yura-borisov-as-ilya-sutskever-in-artificial-courtesy-of-neon.jpg",
+    "data": "2026-12-18T14:01:47.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
+    "titulo": "007 will return - James Bond game sequel revealed to be in the works",
+    "resumo": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+    "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "data": "2026-12-18T14:00:56.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Silksong’s first expansion feels like a grand pirate adventure",
+    "resumo": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green [&#82",
+    "link": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_505522.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T14:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><str",
+    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
+    "imagem": null,
+    "data": "2026-12-18T13:58:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/625a3116-9ab3-423d-9087-edc71c6855e3,1797611165095/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C141%2C4094%2C2302%29%3B",
+    "data": "2026-12-18T13:55:23.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+    "resumo": "One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T13:54:52.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+    "resumo": "Syria has pushed back on claims that the strike was a &#039;mistake&#039;, pointing to hundreds of recent Israeli incursions.",
+    "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T13:45:57.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "PF prende Leonardo Valverde, apontado como elo entre Ibaneis e Vorcaro",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>A Pol",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro",
+    "imagem": null,
+    "data": "2026-12-18T13:41:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Why Iran is demanding compensation from five Arab countries over Iran war",
+    "resumo": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+    "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-18T13:38:16.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Contas externas têm déficit de US$ 4,4 bilhões em novembro",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>As co",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+    "imagem": null,
+    "data": "2026-12-18T13:27:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Remembering artist, writer and filmmaker Frank Miller",
+    "resumo": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include <em>Sin City, The Amazing Spider-Man and Daredevil</em>. <em>Originally broadcast in 2005.</em>",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6083906",
+    "data": "2026-12-18T13:12:39.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
+    "resumo": "Elizabeth Holmes, the disgraced founder of Theranos, has launched another effort to get out of prison after accessing what her lawyers describe as \"critical data\" for her defence, according to court documents filed on Thursday.",
+    "link": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/1bc6b669-62b8-402f-bc83-90f06c77ef8e,1797597473514/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3511%2C1974%29%3B",
+    "data": "2026-12-18T13:11:51.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Ucrânia lança novo ataque contra ponte da Crimeia, diz Rússia",
+    "resumo": "Kremlin disse que ataque com drones interrompeu temporariamente o tráfego ferroviário na estrutura que liga a península anexada ao território russo. No mês passado, outro ataque destruiu via rodoviária da ponte.",
+    "link": "https://www.dw.com/pt-br/ucrânia-lança-novo-ataque-contra-ponte-da-crimeia-diz-rússia/a-80261874?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-18T13:08:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "The organization Charlie Kirk founded looks to a post-Trump future",
+    "resumo": "An uneasy time for Turning Point USA&apos;s annual event for young conservatives, as Trump suffers setbacks in Washington.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2688x1792+0+0/resize/2688x1792!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F09%2F39%2F421c84f24b11ac7265341093ee1d%2Fap26352049240273.jpg",
+    "data": "2026-12-18T13:03:38.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+    "resumo": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
+    "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
+    "data": "2026-12-18T13:03:06.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Mulheres de 15 a 49 anos avaliam saúde física e mental como muito boa",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa",
+    "imagem": null,
+    "data": "2026-12-18T13:03:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: ",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
+    "imagem": null,
+    "data": "2026-12-18T13:01:00.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "resumo": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T13:00:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste",
+    "imagem": null,
+    "data": "2026-12-18T12:51:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Justin Timberlake tells documentary he was abused as a toddler",
+    "resumo": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+    "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
+    "data": "2026-12-18T12:49:23.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Fachin faz apelo para TSE definir situação de Dallagnol",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>O presi",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol",
+    "imagem": null,
+    "data": "2026-12-18T12:43:00.000Z"
+  },
+  {
+    "categoria": "Ciência",
+    "fonte": "ScienceDaily",
+    "titulo": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+    "resumo": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+    "imagem": null,
+    "data": "2026-12-18T12:40:54.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Eight people die as floods hit Tanzania's main city",
+    "resumo": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+    "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "data": "2026-12-18T12:34:50.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Congress overrides Trump&apos;s Epstein bill veto. And, Luigi Mangione faces sentencing",
+    "resumo": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.<br>",
+    "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+    "imagem": null,
+    "data": "2026-12-18T12:24:39.000Z"
   },
   {
     "categoria": "Economia",
     "fonte": "BBC Business",
-    "titulo": "Flood of console sales for GTA 6 drives up UK retail activity",
+    "titulo": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "resumo": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+    "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "data": "2026-12-18T12:20:42.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Alemanha obriga serviços de streaming a investir em produções locais",
+    "resumo": "Plataformas como Netflix, Disney+ e Amazon Prime Video serão obrigadas a investir 8% de suas receitas anuais na Alemanha em produções cinematográficas e televisivas locais.",
+    "link": "https://www.dw.com/pt-br/alemanha-obriga-serviços-de-streaming-a-investir-em-produções-locais/a-80261680?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-18T12:19:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "How does parental leave affect consumption habits?",
+    "resumo": "How do babies change their parent&apos;s consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+    "imagem": null,
+    "data": "2026-12-18T12:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Alberta asks feds to increase tourism industry competition in Banff, Jasper",
+    "resumo": "Alberta's tourism minister is calling on the federal government to increase competition among tourism operators in Banff and Jasper national parks. He's proposing changes to how Parks Canada operates, citing concerns about visitor affordability and a lack of choice.",
+    "link": "https://www.cbc.ca/news/canada/calgary/alberta-banff-competition-monopoly-9.7465241?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/1.6930565,1797556493467/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C5195%2C2922%29%3B",
+    "data": "2026-12-18T12:00:00.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "In 2026, we asked what TVs were really doing with our data",
+    "resumo": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems [&#8230;]",
+    "link": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T12:00:00.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+    "resumo": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the space while [&#8230;]",
+    "link": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T12:00:00.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Quebec premier suspends Anne Nguyen from ministerial duties after résumé controversy",
+    "resumo": "In a written statement on social media, Premier Paul St-Pierre Plamondon said that he has decided to suspend Nguyen from her duties until he is able to receive further clarification about her résumé. Quebec Conservative Leader Éric Duhaime and leader of Québec Solidaire Ruba Ghazal wrote on X that they agreed with the decision.",
+    "link": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/6ac1452c-5319-4852-8dc0-1e30bee34ab4,1792609970366/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C22%2C800%2C450%29%3B",
+    "data": "2026-12-18T11:56:57.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "TP-Link changed its name to Arqorem in the US",
+    "resumo": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development ",
+    "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-18T11:55:56.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+    "resumo": "Medida é celebrada por sindicatos e montadoras americanas, que veem competição chinesa no setor como ameaça. China crítica \"politização\" de questões comerciais e promete defender interesses de suas empresas.",
+    "link": "https://www.dw.com/pt-br/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-até-2042/a-80261181?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-18T11:04:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "U.N. chief António Guterres bids farewell &apos;deeply troubled by the state of our world&apos;",
+    "resumo": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x5000+0+0/resize/7500x5000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg",
+    "data": "2026-12-18T11:00:00.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Huge demand for Grand Theft Auto VI drives up shop sales",
     "resumo": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
     "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg",
     "data": "2026-12-18T10:28:56.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Após cancelamento da leitura integral de relatório e suspensão da sessão, julgamento de prefeita de Bauru é retomado nesta sexta na Câmara",
-    "resumo": "Suéllen Rosim (PSD) chegou ao plenário às 21h30 para participar do segundo dia de julgamento Gabriel Pelosi/TV TEM A sessão de julgamento da prefeita de Bauru (SP), Suéllen Rosim (PSD), será retomada na tarde desta sexta-feira (18), na Comissão Processante do Lixo. A processo de votação do pedido de cassação do mandato de Suéllen foi inic",
-    "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/18/apos-cancelamento-da-leitura-integral-de-relatorio-e-suspensao-da-sessao-julgamento-de-prefeita-de-bauru-e-retomado-nesta-sexta-na-camara.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/PGXiSsixjlpARKZR_EL8DTL0raM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/5/MjiKxUSM6P0au30iNdUA/whatsapp-image-2026-12-17-at-22.02.01.jpeg",
-    "data": "2026-12-18T10:28:30.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Previsão do tempo hoje para Lagoa Grande (PE): Sol com algumas nuvens; não chove",
-    "resumo": "Previsão do tempo hoje em Lagoa Grande g1 A previsão do tempo para esta sexta-feira (18) para Lagoa Grande (PE) é de sol com algumas nuvens. Não chove. As máximas são de 38°C e as mínimas de 27°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No período da tarde, sol com algumas nuvens. À noite",
-    "link": "https://g1.globo.com/pe/petrolina-regiao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-lagoa-grande-pe-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/lwqufx4eJHNYmru_5-4Cll8A0-s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/o/oJyfYaSKKW8sieol60pA/previsao-tempo-lagoa-grande-2026-12-18-image-today.jpeg",
-    "data": "2026-12-18T10:27:34.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ciee oferece mais de 60 vagas de estágio e jovem aprendiz no Alto Tietê; veja lista",
-    "resumo": "CIEE tem mais de 60 vagas no Alto Tietê Divulgação O Centro de Integração Empresa - Escola (Ciee) tem 69 vagas no Alto Tietê nesta sexta-feira (18). Deste total, 62 são para estágio e 7 para jovem aprendiz. As oportunidades são para estudantes do ensino médio, técnico e superior. As vagas estão disponíveis em Mogi das Cruzes. As principai",
-    "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/18/ciee-oferece-mais-de-60-vagas-de-estagio-e-jovem-aprendiz-no-alto-tiete-veja-lista.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Y4BXovAr04Bi8uTKmqNa5VVKwgE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/P/bAdOZZS22HAyjnYT4ADA/foto-ciee-divulgacao.jpg",
-    "data": "2026-12-18T10:26:26.000Z"
   },
   {
     "categoria": "Internacional",
@@ -142,33 +763,6 @@
     "link": "https://www.dw.com/pt-br/mercado-de-natal-economiza-com-música-gerada-por-ia-na-alemanha/a-80260130?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-18T10:11:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-    "resumo": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
-    "link": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T10:10:17.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "How Trump’s Immigration Policies Slowed U.S. Population Growth",
-    "resumo": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
-    "link": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-immig-census-2-qtgb/17nat-immig-census-2-qtgb-mediumSquareAt3X.jpg",
-    "data": "2026-12-18T10:03:15.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "So Many Protested Liang Death, Even Asian American Activists Are Stunned",
-    "resumo": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
-    "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
-    "data": "2026-12-18T10:02:54.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -191,92 +785,11 @@
   {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
-    "titulo": "Five Stunning Prices Approved by Medical Arbitrators",
-    "resumo": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
-    "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
-    "data": "2026-12-18T10:02:12.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "The Surprising Prices of Medical Procedures",
-    "resumo": "A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.",
-    "link": "https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html",
-    "imagem": null,
-    "data": "2026-12-18T10:01:43.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
     "titulo": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
     "resumo": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.",
     "link": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
     "imagem": "https://static01.nyt.com/images/2026/12/09/multimedia/00dc-arbitrators-top-gtlq/00dc-arbitrators-top-gtlq-mediumSquareAt3X.jpg",
     "data": "2026-12-18T10:00:50.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Lobster salads, famous Justins and a bucket — it&apos;s 2026&apos;s last news quiz!",
-    "resumo": "Plus: How well do you know the Ten Commandments?",
-    "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F50%2Fddae77b049119770ab92fb0232e0%2Faiko-nicky-james.jpg",
-    "data": "2026-12-18T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Washington ditched a plan to teach kids to read. New research suggests it was working",
-    "resumo": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5520x3339+0+0/resize/5520x3339!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F65%2Fe4%2F2ae18f6a436cb27a3093964e70f4%2Fgettyimages-494330475.jpg",
-    "data": "2026-12-18T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-    "resumo": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
-    "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2415x1358+0+0/resize/2415x1358!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe9%2Fc1753cdd4663b095ee81f32b13af%2Fbest-stories-quad2.jpg",
-    "data": "2026-12-18T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-    "resumo": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2001+0+0/resize/3000x2001!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg",
-    "data": "2026-12-18T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Large states say they won&apos;t enforce the federal hemp THC ban. How will that work?",
-    "resumo": "The states&apos; actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5064x3376+0+0/resize/5064x3376!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2F6a%2Fcbcb57734549972ce95ec8930eca%2Fgettyimages-2283702093.jpg",
-    "data": "2026-12-18T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Ahead of Luigi Mangione&apos;s sentencing, Brian Thompson&apos;s family voices sorrow and loss",
-    "resumo": "The killing of UnitedHealthcare CEO Brian Thompson has been described by prosecutors as a political execution. Letters from Thompson&apos;s family and Mangione&apos;s relatives detail personal devastation.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7776x5184+0+0/resize/7776x5184!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F5f%2F1085648f4126b6021f6b1f405be7%2Fap26344559778486.jpg",
-    "data": "2026-12-18T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Jacky Liang&apos;s family and community gather to mourn his death in Brooklyn",
-    "resumo": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8989x6226+0+0/resize/8989x6226!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F1d%2F200551e441deb4ff2c61bed14688%2F2026-12-17-liangboroughpark-67.jpg",
-    "data": "2026-12-18T10:00:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -288,60 +801,6 @@
     "data": "2026-12-18T09:55:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "India mine blast exposes safety lapses as death toll climbs",
-    "resumo": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T09:45:03.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta",
-    "imagem": null,
-    "data": "2026-12-18T09:45:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "In the country that renamed Christmas, what place is left for the Church?",
-    "resumo": "In Uruguay, the Church retains a social role, even as its influence over public life and personal choices has waned.",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/18/in-the-country-that-renamed-christmas-what-place-is-left-for-the-church?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T09:34:04.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "resumo": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-    "data": "2026-12-18T09:30:56.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
-    "resumo": "The former PM bears responsibility for &#039;rampant&#039; post-election violence, says the new government.",
-    "link": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T09:12:12.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "British Prime Minister proposes abolishing the unelected House of Lords",
-    "resumo": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of parliament with an elected \"Senate of the Nations and Regions.\"",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2333+0+0/resize/3500x2333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fe7%2Fec5ac24c44c593097287570ce914%2Fap19353393659588.jpg",
-    "data": "2026-12-18T09:06:24.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "How we stopped a global crypto scam powered by AI code",
@@ -349,15 +808,6 @@
     "link": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/985d0fb0-97d0-4b4b-93e1-c5bfdfd301c0,1797552333177/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-12-18T09:04:24.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Morning news brief",
-    "resumo": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President&apos;s veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
-    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6075972",
-    "data": "2026-12-18T09:01:41.000Z"
   },
   {
     "categoria": "Canadá",
@@ -371,16 +821,7 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Supreme Court to rule today on random police stops in landmark Quebec case",
-    "resumo": "The Supreme Court of Canada will decide Friday morning whether to uphold a Quebec court ruling that invalidated random police stops — a case that could reshape policing across the country.",
-    "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/4c205dfd-21a1-46b7-8cd5-06ec262a4335,1797434381234/full/max/0/default.jpg?im=Crop%2Crect%3D%28230%2C489%2C3554%2C1999%29%3B",
-    "data": "2026-12-18T09:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Ryan Wedding's network linked to more than 100 murders, court told",
+    "titulo": "Ryan Wedding's drug ring linked to more than 100 murders, court told",
     "resumo": "The cocaine smuggling network allegedly led by Canadian Ryan Wedding carried out more than 100 killings before it was dismantled, a prosecutor has told a U.S. federal court. It's the first time the staggering estimate has been revealed publicly.",
     "link": "https://www.cbc.ca/news/world/ryan-wedding-100-murders-9.7466312?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/0e044394-c6e1-4acb-a593-4226ed0746f7,1797542742695/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C393%2C666%2C374%29%3B",
@@ -389,29 +830,20 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
-    "resumo": "One of the family-owned funeral homes sanctioned by the U.S. government over alleged links to the Mafia has leased from a Canadian senator's family company for more than 20 years, CBC News has learned.",
-    "link": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/b2eb50b5-9d54-492b-8627-f8d45ec55395,1797466022646/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C57%2C3066%2C1724%29%3B",
+    "titulo": "Thousands of asylum seekers live in this Montreal neighbourhood, and deportation fears are rising",
+    "resumo": "Several Parc-Extension residents with precarious immigration status say they're uneasy and living in fear, watching the number of deportations from Montreal's multicultural neighbourhood grow.",
+    "link": "https://www.cbc.ca/news/canada/montreal/cbsa-food-bank-visit-deportations-park-ex-asylum-seekers-9.7463956?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/65d31361-5976-4703-ada6-7e3e06e8a73c,1797532463321/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C343%2C1309%2C736%29%3B",
     "data": "2026-12-18T09:00:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-    "resumo": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T08:59:27.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Japan hikes interest rates to highest level since 1995",
-    "resumo": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T08:44:43.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Many Montreal-area hospitals still without bedside TVs after supplier’s bankruptcy",
+    "resumo": "Natalina Melillo's 89-year-old mother spent more than two weeks at Montreal's Royal Victoria Hospital recently. She couldn't believe her mom didn't have access to a bedside TV. Since August 2025, private television rentals have been suspended at hospitals overseen by the McGill University Health Centre after the supplier went bankrupt. So",
+    "link": "https://www.cbc.ca/news/canada/montreal/many-montreal-area-hospitals-still-without-bedside-tvs-9.7464444?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/4b8cde0f-feb8-4813-9035-efdd04b4aec8,1797450313175/full/max/0/default.jpg?im=Crop%2Crect%3D%284%2C0%2C890%2C500%29%3B",
+    "data": "2026-12-18T09:00:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -423,49 +855,13 @@
     "data": "2026-12-18T08:22:27.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
+    "categoria": "Economia",
+    "fonte": "BBC Business",
     "titulo": "Japan lifts interest rate again, ending the year with most hikes since 1989",
     "resumo": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
     "data": "2026-12-18T08:12:12.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "World Arabic Language Day: The push to promote Modern Standard Arabic",
-    "resumo": "This year, the &#039;rich linguistic and cultural heritage&#039; of the language spoken by 500 million is being celebrated.",
-    "link": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T08:11:17.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-    "resumo": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-    "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T07:57:35.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Expert picks apart Trump’s defence of Epstein files veto",
-    "resumo": "Expert picks apart Trump’s defence of Epstein files veto",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T07:54:49.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "UN envoys demand accountability over Israeli killing of peacekeepers",
-    "resumo": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T07:49:13.000Z"
   },
   {
     "categoria": "Internacional",
@@ -477,26 +873,8 @@
     "data": "2026-12-18T07:48:21.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
-    "resumo": "As European experts arrive in Serbia after deadly blasts, here’s how the EU disaster relief mechanism works.",
-    "link": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T07:47:21.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-    "resumo": "The greenback still has no serious challenger, despite the efforts of Washington&#039;s rivals.",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-18T07:41:40.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "Anthropic unveils hundreds of potential biological AI discoveries",
     "resumo": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
     "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
@@ -522,13 +900,13 @@
     "data": "2026-12-18T06:03:57.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
-    "resumo": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
-    "data": "2026-12-18T04:44:29.000Z"
+    "categoria": "Ciência",
+    "fonte": "ScienceDaily",
+    "titulo": "This australian frog has a hidden color-shifting superpower",
+    "resumo": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+    "imagem": null,
+    "data": "2026-12-18T04:27:59.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -540,31 +918,13 @@
     "data": "2026-12-18T03:20:49.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Luigi Mangione faces up to life in prison at Friday sentencing",
-    "resumo": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-    "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg",
-    "data": "2026-12-18T03:13:59.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "D.C. Files Suit to Block Last-Minute Approvals of Trump Projects",
-    "resumo": "In a lawsuit filed Thursday, the city aimed to block a federal planning board from rushing votes authorizing three projects.",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-citysuit-zwcl/17dc-citysuit-zwcl-mediumSquareAt3X.jpg",
-    "data": "2026-12-18T02:45:31.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "California Adopts Ban on Quartz Countertop Production",
-    "resumo": "The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.",
-    "link": "https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-quartz-countertop-zhgb/17biz-quartz-countertop-zhgb-mediumSquareAt3X.jpg",
-    "data": "2026-12-18T02:22:03.000Z"
+    "categoria": "Ciência",
+    "fonte": "ScienceDaily",
+    "titulo": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+    "resumo": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+    "imagem": null,
+    "data": "2026-12-18T02:54:17.000Z"
   },
   {
     "categoria": "Economia",
@@ -576,51 +936,6 @@
     "data": "2026-12-18T02:13:28.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "OpenAI says evidence in B.C. will show a 'cascade of failures' involving Tumbler Ridge shooter",
-    "resumo": "OpenAI says witnesses, court records and evidence located in British Columbia will show that there was a \"cascade of failures\" involving the Tumbler Ridge shooter before she ever logged on to ChatGPT.",
-    "link": "https://www.cbc.ca/news/canada/british-columbia/openai-lawyers-tumbler-ridge-evidence-cascade-of-failures-9.7466782?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/b7bf302d-0d40-4626-88dc-b441d7731192,1797554311694/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C261%2C5000%2C2812%29%3B",
-    "data": "2026-12-18T02:12:44.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "resumo": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
-    "data": "2026-12-18T02:02:10.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "resumo": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Com",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-18T02:01:55.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
-    "imagem": null,
-    "data": "2026-12-18T01:41:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Former B.C. correctional officer pleads guilty to impersonating sister, accessing work database for own use",
-    "resumo": "Naila Sheikh pleaded guilty to impersonating her sister in an attempt to disguise visits to her brother at a minimum-security facility on Vancouver Island. She also pleaded guilty to accessing the provincial correctional database to gather information to help her brother, according to an agreed statement of facts.",
-    "link": "https://www.cbc.ca/news/north-fraser-pretrial-centre-ex-correctional-officer-pleads-guilty-9.7466572?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/fee2bc88-da6c-43f2-bd90-ac95ec5ec0db,1797549295544/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C172%2C1058%2C595%29%3B",
-    "data": "2026-12-18T01:30:55.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
@@ -630,31 +945,13 @@
     "data": "2026-12-18T01:30:09.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Fux manda restabelecer validade de diplomação de Deltan Dallagnol",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol",
-    "imagem": null,
-    "data": "2026-12-18T00:34:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "We have never seen this many cyber-attacks. This is why they're happening",
-    "resumo": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-    "data": "2026-12-18T00:32:48.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Mortes de bebês por vírus sincicial cai 38% entre 2025 e 2026",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><str",
-    "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mortes-de-bebes-por-virus-sincicial-cai-38-entre-2025-e-2026",
-    "imagem": null,
-    "data": "2026-12-18T00:15:00.000Z"
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+    "resumo": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
+    "data": "2026-12-18T00:42:47.000Z"
   },
   {
     "categoria": "Economia",
@@ -675,42 +972,6 @@
     "data": "2026-12-18T00:01:55.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-    "resumo": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
-    "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T23:52:44.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
-    "imagem": null,
-    "data": "2026-12-17T23:31:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Cristian Ribera fatura 2º ouro em Copa do Mundo de esqui cross-country",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/cristian-ribera-fatura-2o-ouro-em-copa-do-mundo-de-esqui-cross-country\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/cristian-ribera-fatura-2o-ouro-em-copa-do-mundo-de-esqui-cross-country",
-    "imagem": null,
-    "data": "2026-12-17T23:28:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Finep premia pesquisadores das empresas e da academia",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-premia-pesquisadores-das-empresas-e-da-academia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>Um sistema ",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-premia-pesquisadores-das-empresas-e-da-academia",
-    "imagem": null,
-    "data": "2026-12-17T23:26:00.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -718,105 +979,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
     "data": "2026-12-17T23:22:33.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "At Issue | What Carney did and didn’t get done at the G20",
-    "resumo": "At Issue this week: Prime Minister Mark Carney announces a major team-up with Brazil and Mexico after failing to secure a U.S. trade deal. The federal government warns Canadians to buckle up for AI-powered cyberattacks. And, reflecting on Paul Martin’s political legacy.",
-    "link": "https://www.cbc.ca/player/play/9.7466436?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/0477dcd7-b13e-4a08-a4ce-44b9e27dcb77,1797549512078/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-17T23:20:36.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
-    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
-    "imagem": null,
-    "data": "2026-12-17T23:06:00.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Dreame drops out of CES 2027 amid signs of financial trouble",
-    "resumo": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance [&#8230;]",
-    "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T23:05:35.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Netflix will stream the World Cup in 2030 and 2034",
-    "resumo": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on [&#8230;]",
-    "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T23:04:20.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
-    "imagem": null,
-    "data": "2026-12-17T22:59:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Lula destaca papel das Forças Armadas na defesa da democracia",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>",
-    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
-    "imagem": null,
-    "data": "2026-12-17T22:53:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-    "resumo": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/06730340-fac8-11f1-b462-6bbda1ac84cb.jpg",
-    "data": "2026-12-17T22:13:02.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "The EU fines TikTok $2 billion over its &apos;addictive&apos; design",
-    "resumo": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-    "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7020x4044+0+0/resize/7020x4044!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F85%2Fa098235d4b139587cad51735d9c1%2Fap26351383149372.jpg",
-    "data": "2026-12-17T22:09:22.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Googlebooks are getting a new Apps Lab for running Linux apps",
-    "resumo": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]",
-    "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T22:00:03.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Congress found a guy they’re madder at than Jensen Huang",
-    "resumo": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the ",
-    "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T21:56:23.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "I’ve tested many Switch 2 controllers, and these are the best",
-    "resumo": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling [&#8230;]",
-    "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T21:00:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -846,15 +1008,6 @@
     "data": "2026-12-17T20:15:00.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
-    "resumo": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefron",
-    "link": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T20:15:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
@@ -864,40 +1017,22 @@
     "data": "2026-12-17T19:23:00.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "The latest MacBook Air is now as cheap as it was on Black Friday",
-    "resumo": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB [&#8230;]",
-    "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T19:15:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
-    "titulo": "Quem será o novo secretário-geral da ONU?",
+    "titulo": "O impasse que dificulta a escolha do próximo secretário-geral da ONU",
     "resumo": "A poucos dias do fim do mandato de António Guterres, ONU enfrenta impasse inédito na escolha de seu próximo líder. Disputa entre potências com direito a veto ameaça deixar organização sem comando.",
-    "link": "https://www.dw.com/pt-br/quem-será-o-novo-secretário-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-rdf",
+    "link": "https://www.dw.com/pt-br/o-impasse-que-dificulta-a-escolha-do-próximo-secretário-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-17T19:01:00.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-    "resumo": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after ",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-17T18:53:08.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Ataque russo a museu ucraniano destrói navios de guerra do século 18",
-    "resumo": "Embarcações recuperadas do rio Dnipro após décadas de trabalho foram destruídas. Documentação digital é agora o principal registro das peças históricas. Funcionários relatam que o edifício foi um \"alvo deliberado\".",
-    "link": "https://www.dw.com/pt-br/ataque-russo-a-museu-ucraniano-destrói-navios-de-guerra-do-século-18/a-80256777?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-17T18:11:00.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "For the first time, EVs outsell gas vehicles in China over one year",
+    "resumo": "In this issue of our environmental newsletter, we see how China reached an EV milestone and what it means for Canada; get a last look at a bird that was just declared extinct; and visit a lab where scientists are testing ways to help Christmas trees fare better in a warming climate.",
+    "link": "https://www.cbc.ca/news/climate/what-on-earth-evs-china-9.7465108?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/2b54e1d4-3309-4f1b-9b0c-69cb54e1d62f,1797510517847/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B",
+    "data": "2026-12-17T19:00:00.000Z"
   },
   {
     "categoria": "Economia",
@@ -909,24 +1044,6 @@
     "data": "2026-12-17T17:26:57.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Operador de site de drogas é condenado a 9 anos de prisão na Alemanha",
-    "resumo": "Plataforma alemã com mais de 600 mil usuários movimentou toneladas de drogas, em transações que ultrapassaram R$ 1 bilhão. Homem de 31 anos obteve cerca de 20 milhões de euros com as vendas ilegais.",
-    "link": "https://www.dw.com/pt-br/operador-de-site-de-drogas-é-condenado-a-9-anos-de-prisão-na-alemanha/a-80258147?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-17T17:23:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Premier britânico propõe trocar Câmara dos Lordes por Senado eleito",
-    "resumo": "Trabalhista Andy Burnham dá passo em reforma legislativa, que argumenta por maior representatividade de regiões e nações. Casa remonta à Idade Média e tinha assentos hereditários até março.",
-    "link": "https://www.dw.com/pt-br/premier-britânico-propõe-trocar-câmara-dos-lordes-por-senado-eleito/a-80257985?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-17T16:53:00.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -936,26 +1053,8 @@
     "data": "2026-12-17T15:34:08.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Como o populismo de Trump e da AfD ameaça a ciência",
-    "resumo": "Ataques do governo dos EUA às universidades agradam a muitos no partido alemão de ultradireita AfD. A ciência e o populismo não costumam andar lado a lado, e há bons motivos para isso.",
-    "link": "https://www.dw.com/pt-br/como-o-populismo-de-trump-e-da-afd-ameaça-a-ciência/a-80224240?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-17T15:29:00.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-    "resumo": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg",
-    "data": "2026-12-17T14:04:59.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "TikTok fined €1.9bn and told to stop 'addictive features'",
     "resumo": "The social media platform said it strongly disagreed with the decision and would be appealing.",
     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
@@ -990,15 +1089,6 @@
     "data": "2026-12-17T11:43:09.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Blood Tribe accepts $842M settlement in land claim suit after nearly 50-year fight",
-    "resumo": "A long-running dispute reached a milestone after the Blood Tribe chief and council accepted Ottawa’s take-it-or-leave-it offer. The $842-million settlement covers two claims related to land rights.",
-    "link": "https://www.cbc.ca/news/canada/calgary/blood-tribe-settlement-9.7464744?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1.2946180,1529627338000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1919%2C1079%29%3B",
-    "data": "2026-12-17T11:00:00.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "BBC Technology",
     "titulo": "A company has been hacked and my data has been stolen - what should I do?",
@@ -1015,6 +1105,15 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
     "imagem": null,
     "data": "2026-12-17T08:16:48.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+    "resumo": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+    "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png",
+    "data": "2026-12-17T07:52:54.000Z"
   },
   {
     "categoria": "Ciência",
@@ -1044,24 +1143,6 @@
     "data": "2026-12-17T02:23:09.000Z"
   },
   {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "resumo": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-    "data": "2026-12-17T01:19:32.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "resumo": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg",
-    "data": "2026-12-17T00:18:13.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "146,000-year-old discovery reveals the hidden genius of ancient humans",
@@ -1073,47 +1154,11 @@
   {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
-    "titulo": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-    "resumo": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volc",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-    "imagem": null,
-    "data": "2026-12-16T12:15:43.000Z"
-  },
-  {
-    "categoria": "Ciência",
-    "fonte": "ScienceDaily",
-    "titulo": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-    "resumo": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-    "imagem": null,
-    "data": "2026-12-16T12:03:20.000Z"
-  },
-  {
-    "categoria": "Ciência",
-    "fonte": "ScienceDaily",
     "titulo": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
     "resumo": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor",
     "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
     "imagem": null,
     "data": "2026-12-16T11:41:05.000Z"
-  },
-  {
-    "categoria": "Ciência",
-    "fonte": "ScienceDaily",
-    "titulo": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-    "resumo": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-    "imagem": null,
-    "data": "2026-12-16T11:12:40.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/9be193c3-4e6d-462e-81a0-84bf88b2134d,1797557750645/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-15T20:03:46.000Z"
   },
   {
     "categoria": "Ciência",
@@ -1141,15 +1186,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
     "imagem": null,
     "data": "2026-12-15T02:53:57.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "'Hurting the country': Republicans join Democrats to pressure Lutnick for answers on Nvidia, China",
-    "resumo": "",
-    "link": "https://www.cbc.ca/news/world/analysis-lutnick-republicans-committee-hearing-nvidia-china-chips-9.7466600?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/f9bcc612-ee68-4252-a973-bc4e87909ce4,1797537064961/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-11-09T13:48:50.000Z"
   },
   {
     "categoria": "Canadá",
