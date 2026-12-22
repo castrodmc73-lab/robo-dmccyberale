@@ -1,21 +1,309 @@
 [
   {
     "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "resumo": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
-    "data": "2026-12-22T01:35:15.000Z"
+    "fonte": "Al Jazeera",
+    "titulo": "Famine to hit several areas of South Sudan imminently, experts warn",
+    "resumo": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T07:43:20.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Government borrows less than expected in November",
+    "resumo": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+    "data": "2026-12-22T07:38:43.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Conheça comidas típicas do Natal na Europa",
-    "resumo": "Europeus comemoram Natal com comidas típicas Na Europa, a correspondente Bianca Rothier mostra um passeio por alguns dos sabores mais típicos do Natal - por lá. A versão em miniatura de uma linda cidadezinha húngara com decoração natalina é comestível. A base: biscoito de gengibre. “Uma criança passou pela porta e exclamou: ‘Mãe, olha, is",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/conheca-comidas-tipicas-do-natal-na-europa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/pzfHIFIxe0ox85i_ZBMQ8Oo_9Dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/S/xDYYZjROypFtbWbfWvVg/globo-canal-4-20261221-2000-frame-139975.jpeg",
-    "data": "2026-12-22T01:34:43.000Z"
+    "titulo": "'Ele queria muito voltar para casa', diz mãe de jovem do Paraná que desapareceu após ataque com drone na Ucrânia",
+    "resumo": "Ucrânia e Rússia trocam prisioneiros de guerra Um dia antes de desaparecer na guerra da Ucrânia, o paranaense Carlos Eduardo Czerniaski, de 23 anos, contou à mãe que enfrentava dificuldades no país europeu e que estava arrependido de ter deixado o Brasil para lutar no conflito contra a Rússia. \"Ele queria muito voltar para casa, estava mu",
+    "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/22/ele-queria-muito-voltar-para-casa-diz-mae-de-jovem-do-parana-que-desapareceu.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/P66doDvx2Zx5qVokUKceKfR1_3M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/R/zYk7JGSHqBJasNzpbAyQ/g1-pr-2026-12-21t143823.552.jpg",
+    "data": "2026-12-22T07:31:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Valor da cana-de-açúcar cai 17,5%, e custo de produção supera receita em fazendas do interior de SP",
+    "resumo": "Cana vale 17% menos, e custo supera a receita no interior de SP O produtor Enio Garcia Barreiro, de Ribeirão Preto (SP), planta cana em terra própria e em áreas arrendadas. Nesta safra, mudou o jeito de adubar o canavial. Passou a usar o que sobrou do ano anterior, reduziu a dose e trocou os produtos de marca por genéricos. O adubo, que e",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/22/valor-da-cana-de-acucar-cai-175percent-e-custo-de-producao-supera-receita-em-fazendas-do-interior-de-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/55NsdIQyZ-BkCGDTfEGNFOAr1Ac=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/a/Yn1CS2RO6niNOPwyY9Tw/vlcsnap-2026-10-20-23h09m38s598.png",
+    "data": "2026-12-22T07:30:04.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Homem morre atropelado por caminhão enquanto trocava pneu de carro na BR-290, no RS; filha de 13 anos estava no veículo",
+    "resumo": "Homem morre atropelado por caminhão na BR-290, em Cachoeirinha (RS) Letícia Costa/ Grupo RBS Um homem de 39 anos morreu após ser atropelado por um caminhão enquanto trocava o pneu de um carro no acostamento da BR-290, a Freeway, em Cachoeirinha, na Região Metropolitana de Porto Alegre. A esposa dele, de 42 anos, também foi atingida e sofr",
+    "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/22/homem-morre-atropelado-caminhao-pneu-carro-br-290-rs-filha-veiculo.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/UZyqkFFP-tU_O5Vy2FJwLe_YYUs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/I/Web4cKRfKg1K85Y2Woqg/6239958-830d9cd9f1ddc422.jpg",
+    "data": "2026-12-22T07:30:00.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+    "resumo": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+    "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b4b/live/1accb570-fdd9-11f1-b2ba-512104b4ad08.png",
+    "data": "2026-12-22T07:28:17.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+    "resumo": "President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he&apos;d match it with another.",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7987x5325+0+0/resize/7987x5325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F26%2Fc3530c7e41aab913e718761d4398%2Fap26355750394839.jpg",
+    "data": "2026-12-22T07:19:02.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "As the AfD enters power, some in eastern Germany organise to resist",
+    "resumo": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T07:05:48.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+    "resumo": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T07:02:18.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Jovem cria carro natalino com 115 metros de pisca-pisca, fita adesiva e acendedor de cigarro: 'espalhar o espírito natalino'",
+    "resumo": "Com 115 metros de pisca-pisca, carro decorado para o Natal chama atenção no interior de SP Em época de Natal, é comum ver casas decoradas com pisca-piscas nas janelas, varandas e fachadas. Mas um morador de Vinhedo (SP) resolveu levar a tradição para outro lugar: o próprio carro. Para prender as luzes à lataria, Vinícius Roberto Siqueira ",
+    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/22/jovem-cria-carro-natalino-com-115-metros-de-pisca-pisca-fita-adesiva-e-acendedor-de-cigarro-espalhar-o-espirito-natalino.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/MfVPeY-55IYcFRR7qtB8sQ69eSk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/A/atB3NZT9acPjY9WjAP3A/design-sem-nome-34-.png",
+    "data": "2026-12-22T07:00:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Rachaduras, estalos e portas emperradas: veja sinais que podem indicar risco de desabamentos de casas",
+    "resumo": "Casa desabou na rua José Romão Guedes, no Bairro Granbery, em Juiz de Fora Reprodução/Redes Sociais Com os desabamentos de imóveis registrados em Juiz de Fora durante as fortes chuvas, a atenção aos sinais de risco se torna ainda mais importante, principalmente para quem mora em áreas de encosta. Rachaduras nas paredes, muros inclinados, ",
+    "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/22/rachaduras-estalos-e-portas-emperradas-veja-sinais-que-podem-indicar-risco-de-desabamentos-de-casas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/x8NjaNt3lWN0VuVQY6i0DxpyQ80=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/A/qA5JOWSQ2RiZ9SLr8uIw/globo-canal-4-20260224-2000-frame-60435.jpeg",
+    "data": "2026-12-22T07:00:01.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Beber água entre os drinks evita a ressaca? O que a hidratação faz pelo corpo durante as festas",
+    "resumo": "Reprodução/EPTV Uma taça de vinho, um copo de água. Uma cerveja, mais um copo de água. Nas confraternizações de fim de ano, intercalar bebidas alcoólicas com água é uma das estratégias mais conhecidas para tentar evitar a ressaca e o mal-estar do dia seguinte. Mas até que ponto esse hábito funciona? A hidratação ajuda a compensar parte da",
+    "link": "https://g1.globo.com/saude/noticia/2026/12/22/beber-agua-entre-os-drinks-evita-a-ressaca-o-que-a-hidratacao-faz-pelo-corpo-durante-as-festas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/L8OjH_VDIwlEUx7_6m6Ins1qfco=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/R/Z34myMSfWgleqKWRv8gg/edicao-imagens-g1-2026-10-22t090859.021.png",
+    "data": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "De pré-candidato de direita barrado pelo partido a governador eleito de MG tachado de 'socialista': como foi o 2026 de Cleitinho",
+    "resumo": "Cleitinho Azevedo (Republicanos) Carlos Moura/Agência Senado Cleitinho Azevedo (Republicanos) começou 2026 como favorito ao governo de Minas Gerais, chegou a ficar fora da disputa por decisão do próprio partido e agora termina o ano como governador eleito, tendo sido diplomado na última quinta-feira (17). Às vésperas de assumir o comando ",
+    "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/22/de-pre-candidato-de-direita-barrado-pelo-partido-a-governador-eleito-de-mg-tachado-de-socialista-como-foi-o-2026-de-cleitinho.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gWUYV39NDInyhHi7_vKdr_CljHk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/C/c/AgTrL6QuyKuFQ5ypmfBQ/cleitinho-lula.jpg",
+    "data": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Pesquisa do Procon aponta diferença de até 145% nos preços de produtos da ceia de Natal em São José dos Campos",
+    "resumo": "Pesquisa do Procon aponta variação de preços de itens da ceia de Natal TV Subaé Uma pesquisa realizada pelo Procon-SP identificou diferenças de até 145,59% nos preços de produtos para a ceia de Natal em supermercados de São José dos Campos. O levantamento comparou 130 itens de diferentes marcas e categorias em oito estabelecimentos da cid",
+    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/22/pesquisa-do-procon-aponta-diferenca-de-ate-145percent-nos-precos-de-produtos-da-ceia-de-natal-em-sao-jose-dos-campos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/yoeh9nRHLde3tat6T_i2XTozbAk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/S/g/v1fqEBRMyAdH9MDSfk2w/texto-do-seu-paragrafo-2025-12-16t163157.498.png",
+    "data": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Não estamos tentando refazer os filmes', diz Nick Frost, Hagrid da série 'Harry Potter'",
+    "resumo": "g1 entrevista Nick Frost e Daniel Rigby, o Hagrid e o Válter da nova série Harry Potter Em \"Harry Potter e a Pedra Filosofal\", dois personagens funcionam logo de início como contrapontos diretos na vida do protagonista: Tio Válter Dursley, que faz de tudo para impedir que o sobrinho descubra a magia, e Rúbeo Hagrid, responsável por aprese",
+    "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/22/nao-estamos-tentando-refazer-os-filmes-diz-nick-frost-hagrid-da-serie-harry-potter.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/UD6Wj85HKk9F44dEPrI75AE0Pwo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/K/z55j3cQ5OAA0UVAM8s0g/harrypotter-hagrid2.jpg",
+    "data": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "UEM divulga lista de aprovados no Vestibular de Verão e no Processo de Avaliação Seriada nesta terça (22); confira",
+    "resumo": "Universidade Estadual de Maringá José Fernando Ogura/AEN A Universidade Estadual de Maringá (UEM), no Norte do Paraná, divulga a lista de aprovados do Vestibular de Verão e Processo de Avaliação Seriada (PAS) 2026 nesta terça-feira (22). O resultado estará disponível a partir das 10h no site da instituição. O desempenho individual nas pro",
+    "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/22/aprovados-vestibular-uem.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/g_LjpN9YeltZ0xrCDX_yF4qsBsQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/k/a1exu0QYaaNxUQuJnUwg/uem-1-.jpg",
+    "data": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Homem flagrado por câmera agredindo ex a facadas fingiu prestar socorro e ameaçou testemunhas, diz MPSC; mulher morreu",
+    "resumo": "Mulher é morta a facadas e ex-companheiro é preso em Herval d'Oeste O homem de 32 anos preso em flagrante por matar a ex-companheira Vanessa Aparecida da Silva, de 34, fingiu prestar socorro à vítima e ameaçou testemunhas, de acordo com o Ministério Público de Santa Catarina (MPSC). Ele teve a prisão convertida em preventiva após audiênci",
+    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/22/homem-agredindo-ex-facadas-fingiu-prestar-socorro-ameacou-testemunhas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/jE6RuFF3WsSHno5VRCO0zvFZeMo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/y/33xACDR7mNVA0pAXOBeg/cena-feminicidio-herval-doeste.jpeg",
+    "data": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Incêndio atinge 24 mil hectares de reserva na Amazônia; brigadistas enfrentam calor extremo e isolamento no combate às chamas",
+    "resumo": "Incêndio já atingiu 24 mil hectares de reserva na Amazônia Um incêndio florestal já atingiu mais de 24 mil hectares da Reserva Extrativista do Rio Cajari, no sul do Amapá, segundo o Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio). O fogo avança desde outubro por áreas isoladas da Amazônia, onde brigadistas dependem de hel",
+    "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/22/incendio-atinge-24-mil-hectares-de-reserva-na-amazonia-brigadistas-enfrentam-calor-extremo-e-isolamento-no-combate-as-chamas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/VDOhoZtkAnaQ0aLbgW_wVJk7IiA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/d/m7NmdARqabFLeQgTD5nQ/jabutis.jpg",
+    "data": "2026-12-22T07:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "resumo": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+    "data": "2026-12-22T06:54:51.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Why cleaning human waste in Pakistan is a question of caste",
+    "resumo": "They descend into sewers, clear human waste with their bare hands and risk dying from toxic gases.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T06:01:05.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+    "resumo": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7143/live/ac9a9320-f94f-11f1-a11e-7d1d67700488.jpg",
+    "data": "2026-12-22T06:00:17.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "House Unanimously Votes to Tighten Chip Export Restrictions",
+    "resumo": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+    "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
+    "data": "2026-12-22T05:42:29.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+    "resumo": "In its first full week, Israel&#039;s new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T05:30:27.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "UN appoints caretaker chief as search for Guterres successor stalls",
+    "resumo": "Catherine Pollard will serve as caretaker UN secretary-general from January 1.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T05:11:45.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "NASA chief urges Space Force protection amid ‘threatening assets’",
+    "resumo": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of &#039;unsettling things&#039; in space.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T05:06:16.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Death toll rises to 19 as search for Ecuador flood victims continues",
+    "resumo": "The death toll from flash floods in Ecuador has more than doubled to 19.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T05:05:02.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+    "resumo": "Israel&#039;s new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T05:00:41.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
+    "resumo": "The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.",
+    "link": "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/22/multimedia/22xp-boebert-zpjq/22xp-boebert-zpjq-mediumSquareAt3X.jpg",
+    "data": "2026-12-22T04:46:47.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+    "resumo": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T04:15:33.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Palestinian man saves puppy after Israeli demolition",
+    "resumo": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T03:58:42.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "New York mass shooter convicted of hate crimes, may face death penalty",
+    "resumo": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-22T03:40:06.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "US passes bill to ban prediction market bets on death and war",
+    "resumo": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
+    "data": "2026-12-22T02:55:57.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "U.S. House approves legislation to tighten AI export controls",
+    "resumo": "The U.S. House of Representatives on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia's technology making its way into China.",
+    "link": "https://www.cbc.ca/news/world/us-lawmakers-ai-export-controls-nvidia-9.7471254?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/a2e179e7-fcb4-42da-9c7f-5c38e6a6af22,1797906211800/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B",
+    "data": "2026-12-22T02:44:02.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+    "resumo": "A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.",
+    "link": "https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/00obit-gothard-jgfm/00obit-gothard-jgfm-mediumSquareAt3X.jpg",
+    "data": "2026-12-22T01:55:38.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -27,112 +315,22 @@
     "data": "2026-12-22T01:26:43.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Gestos de solidariedade transformam a vida de quem recebe e também de quem ajuda",
-    "resumo": "Brasileiros encontram na solidariedade uma forma de fazer a diferença neste Natal Na época do Natal, muita gente encontra um jeito de fazer o bem a quem precisa. Gestos de solidariedade que transformam a vida de quem recebe e também de quem ajuda. Com o tempo, os voluntários passam a conhecer as pessoas, já que a maioria vai todo dia toma",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/gestos-de-solidariedade-transformam-a-vida-de-quem-recebe-e-tambem-de-quem-ajuda.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/B8-W8nxQ0ffa7gdEsSHcRFyv6GE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/V/UIeSqLTNC4vZuZucTYUw/globo-canal-4-20261221-2000-frame-131735.jpeg",
-    "data": "2026-12-22T01:26:32.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
+    "resumo": "Kevin Durant's business relationship with Nike came to a sudden end on Monday, after the sneaker giant terminated its deal with the NBA's No. 5 all-time scorer and Houston Rockets star after nearly two decades.",
+    "link": "https://www.cbc.ca/sports/basketball/nba/kevin-durant-terminated-nike-deal-9.7471228?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/bd7602a5-eec2-4a29-b408-12bb6b8d836a,1797902435933/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C625%2C6000%2C3375%29%3B",
+    "data": "2026-12-22T01:22:23.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Após fogo atingir comunidade, moradores seguem em alerta e ponte fica comprometida em Parintins",
-    "resumo": "Incêndio atinge área de mata em Parintins e mobiliza bombeiros e moradores A área atingida pelo incêndio na comunidade do Aninga, nos arredores de Parintins, no interior do Amazonas, continua sendo monitorada pelo Corpo de Bombeiros e pela Defesa Civil. As chamas destruíram aproximadamente 500 mil metros quadrados de vegetação e ameaçaram",
-    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/21/apos-fogo-atingir-comunidade-moradores-seguem-em-alerta-e-ponte-fica-comprometida-em-parintins.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/tu9lVp1E8R6dV6341kgjSAWq4xA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/5/rcZKofTNaM5mnDxWmlBQ/20261220-130158.jpg.jpeg",
-    "data": "2026-12-22T01:20:37.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Frankie Valli, vocalista do The Four Seasons, morre aos 92 anos",
-    "resumo": "Morre, aos 92 anos, o cantor americano Frankie Valli Morreu, aos 92 anos, o cantor americano Frank Valli, vocalista do grupo The Four Seasons e dono da voz que eternizou a canção \"Can't Take My Eyes Off You\". Uma estrela que, inspirada em outra, aprendeu a brilhar. Frankie Valli nunca se esqueceu do momento em que decidiu ser cantor. Foi ",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/frankie-valli-vocalista-do-the-four-seasons-morre-aos-92-anos.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/8ovDERuhte2WtBXbHb8wg9U0t0k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/T/JsFezLTgGjOo0TFBnzoQ/globo-canal-4-20261221-2000-frame-123591.jpeg",
-    "data": "2026-12-22T01:19:18.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Poland detains four suspected of Russia-linked arson plots",
-    "resumo": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a &#039;prepared ambush&#039;.",
-    "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+    "fonte": "Agência Brasil",
+    "titulo": "Motta diz que inquérito no caso Master comprovará correção de conduta",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> ",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta",
     "imagem": null,
-    "data": "2026-12-22T01:12:23.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Motorista embriagado invade ciclofaixa, atropela e mata vendedor ambulante em Guarujá, no litoral paulista",
-    "resumo": "Motorista embriagado invade ciclofaixa, atropela e mata ambulante em Guarujá (SP) Um motorista foi preso em Guarujá, litoral paulista, depois de atropelar e matar um vendedor ambulante. Câmeras de monitoramento registraram o atropelamento. Um carro invadiu a ciclovia e atingiu Edinaldo Paulo da Silva, de 48 anos. Com o impacto, Edinaldo f",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/motorista-embriagado-invade-ciclofaixa-atropela-e-mata-vendedor-ambulante-em-guaruja-no-litoral-paulista.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/WUPKTUDLcX3vKdS57AxCgf4kU1s=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/c/gBW7CoTH2Bdr2XDuoTxg/globo-canal-4-20261221-2000-frame-114046.jpeg",
-    "data": "2026-12-22T01:11:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Em Mato Grosso do Sul, 45 cidades estão em emergência por causa das enchentes",
-    "resumo": "Chuvas bloqueiam 39 pontos de rodovias em Mato Grosso do Sul No Centro-Oeste, 45 cidades de Mato Grosso do Sul stão em emergência por causa das enchentes. Uma mulher está desaparecida. A cheia do Rio Dourados engoliu o bairro Navegantes, em Fátima do Sul. Os barcos viraram o principal meio de transporte. Setenta e seis moradores estão des",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/em-mato-grosso-do-sul-45-cidades-estao-em-emergencia-por-causa-das-enchentes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/LKAewIdH1m92dYFtcEksYlhcl-w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/v/p3HeAkQhasBlBSSIXbyA/globo-canal-4-20261221-2000-frame-103935.jpeg",
-    "data": "2026-12-22T01:03:24.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Festival Virada Salvador terá Zona Azul de R$ 20 e mudanças no trânsito da Boca do Rio; confira esquema",
-    "resumo": "Palco do Festival Virada Salvador 2025 Joilson Cesar/Ag. Picnews Um esquema especial de trânsito e estacionamento foi montado para a realização do Festival Virada Salvador, na região do bairro da Boca do Rio. Os detalhes foram publicados no Diário Oficial do Município desta segunda-feira (21). Entre as medidas divulgadas pela Superintendê",
-    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/esquema-transito-e-estacionamento-festival-virada-salvador.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/4N9boXrzwQrt6wGG4IjOuQWNP7E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/W/K/ILXRxATlaf0AmsVKlQVg/whatsapp-image-2024-12-31-at-06.11.17-1-.jpeg",
-    "data": "2026-12-22T00:58:08.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Circo Portugal terá programação especial neste final de ano",
-    "resumo": "Espetáculo de águas dançantes entra na programação do Circo Portugal Divulgação O Circo Portugal, montado na Avenida Paralela, terá sessões em horários especiais entre os dias 25 e 27 de dezembro. Entre as novidades neste período está a atração das águas dançantes, que chega para ampliar a experiência do público. Esse espetáculo com luzes",
-    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/21/circo-portugal-tera-programacao-especial-neste-final-de-ano.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/FrZhisYXmZu7g1aPCl0_uRA5u7U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/E/7SlYI7Qru6DBRr5ryofQ/aguas-dancantes.jpg",
-    "data": "2026-12-22T00:53:56.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Justiça suspende concurso com 58 vagas em prefeitura e câmara de MT após questionar contratação de empresa",
-    "resumo": "Prefeitura de Rio Branco (MT) Google Maps A Justiça de Mato Grosso determinou a suspensão do concurso público da Prefeitura e da Câmara Municipal de Rio Branco, a 367 km de Cuiabá, após questionar a contratação da empresa responsável pela organização do certame. A decisão atende a um pedido liminar do Ministério Público de Mato Grosso (MP",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/21/justica-suspende-concurso-com-58-vagas-em-prefeitura-e-camara-de-mt-apos-questionar-contratacao-de-empresa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/2tAHeQD5o80cSH8fUFV3GqRJcm0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/a/YY1cxURBO76sZOtpkVCQ/foto-g1-75-.png",
-    "data": "2026-12-22T00:48:53.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Grupo do PCC suspeito de atentados a tiros e assassinato de adolescente em Boa Vista é preso",
-    "resumo": "Delegacia Geral de Homicídios de Roraima Polícia Civil/ Divulgação Oito homens integrantes do Primeiro Comando da Capital (PCC) foram presos durante operação que investiga o assassinato de Anny Karolynny Tomaz Peres, de 17 anos. O corpo dela foi encontrado nu e carbonizado no Anel Viário da BR-174, em Boa Vista. A operação divulgada nesta",
-    "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/21/grupo-do-pcc-suspeito-de-atentados-a-tiros-e-assassinato-de-adolescente-em-boa-vista-e-preso.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/TH5xJXyHioM9UhzozDMOJtokbMo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/J/FWdvC0TWKHrnMMmkLmeA/delegaacia-geral-de-homicidios.jpeg",
-    "data": "2026-12-22T00:47:07.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Moradores do Rio sofrem com a falta de luz dois dias depois da tempestade que atingiu a cidade",
-    "resumo": "Moradores do Rio sofrem com a falta de luz, dois dias depois do temporal do último sábado Moradores do Rio ainda sofrem com a falta de luz dois dias depois da tempestade que atingiu a cidade no sábado (19). A sombra da arvorezinha é o único refúgio. Sem energia, os moradores não têm nem uma água gelada para se refrescar. O calor chegou co",
-    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/moradores-do-rio-sofrem-com-a-falta-de-luz-dois-dias-depois-da-tempestade-que-atingiu-a-cidade.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/kMqepqUAWCYV4Bj2640a1bPDghU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/x/09XrIzS7eNwDMhAn1qlg/globo-canal-4-20261221-2000-frame-103344.jpeg",
-    "data": "2026-12-22T00:46:51.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Dois homens ficam soterrados após desmoronamento de barranco durante obra na Grande Fortaleza",
-    "resumo": "Dois homens ficam soterrados após desmoronamento de barranco durante obra em Maracanaú Dois homens ficaram soterrados pelo desmoronamento de um barranco durante uma obra de saneamento particular em Maracanaú, na Região Metropolitana de Fortaleza, nesta segunda (21). Uma das vítimas foi retirada por populares. O Corpo de Bombeiros Militar ",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/21/dois-homens-ficam-soterrados-apos-desmoronamento-de-barranco-durante-obra-na-grande-fortaleza.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Ayp1zhPe4-J2NDiPNO-gymvgccQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/t/M9BkFRQIAv1FzFaRzGaw/caso-37-.jpg",
-    "data": "2026-12-22T00:45:45.000Z"
+    "data": "2026-12-22T01:10:00.000Z"
   },
   {
     "categoria": "Brasil",
@@ -162,15 +360,6 @@
     "data": "2026-12-22T00:26:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Sirens sound as Kuwait comes under Iranian attack",
-    "resumo": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-22T00:20:07.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
@@ -189,15 +378,6 @@
     "data": "2026-12-22T00:01:13.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-    "resumo": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-22T00:00:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "In This U.S. Boat Strike, a Rare Case of Survivors",
@@ -207,49 +387,13 @@
     "data": "2026-12-21T23:59:29.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "North Korea adopts new measures to strengthen nuclear arsenal",
-    "resumo": "Leader Kim Jong Un reaffirms stance that North&#039;s nuclear status is irreversible.",
-    "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T23:43:42.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-    "resumo": "Son of powerful commander of Libya&#039;s eastern military forces eyes presidency amid efforts to reunify country.",
-    "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T23:42:12.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
     "resumo": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
     "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
     "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-assess-top-zgcl/21dc-assess-top-zgcl-mediumSquareAt3X.jpg",
-    "data": "2026-12-21T23:38:06.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Iraq condemns drone strike amid suspicion of assassination",
-    "resumo": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T23:38:01.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-    "resumo": "Iraq&#039;s PM al-Zaidi called the attack a &#039;flagrant violation&#039; of international law and ordered an immediate investigation.",
-    "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T23:35:31.000Z"
+    "data": "2026-12-21T23:38:07.000Z"
   },
   {
     "categoria": "Brasil",
@@ -259,24 +403,6 @@
     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
     "imagem": null,
     "data": "2026-12-21T23:32:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "House Unanimously Votes to Tighten Chip Export Restrictions",
-    "resumo": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
-    "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
-    "data": "2026-12-21T23:27:11.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
-    "resumo": "A Lebanese judge issued a wave of indictments and arrest warrants on Monday against former senior government officials over the 2020 port blast that killed more than 200 people and devastated the country's capital city.",
-    "link": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/84f27878-d4c3-4931-95ad-152e50296b80,1797891385016/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B",
-    "data": "2026-12-21T23:21:34.000Z"
   },
   {
     "categoria": "Brasil",
@@ -405,33 +531,6 @@
     "data": "2026-12-21T22:15:37.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Mulheres obtiveram 163% mais medidas protetivas no TJ-RJ em 10 anos",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54p",
-    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/mulheres-obtiveram-163-mais-medidas-protetivas-no-tj-rj-em-10-anos",
-    "imagem": null,
-    "data": "2026-12-21T22:10:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-    "resumo": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T22:07:32.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-    "resumo": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T21:55:59.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Chiefs say B.C. private property owners in disputed land area should only be able to sell to Crown",
@@ -448,33 +547,6 @@
     "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-12-21T21:42:20.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Famine threatens South Sudan as millions face worsening hunger",
-    "resumo": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T21:41:29.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-    "resumo": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T21:37:11.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Manchester United go rock bottom of the Premier League",
-    "resumo": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-21T21:28:35.000Z"
   },
   {
     "categoria": "Internacional",
@@ -513,15 +585,6 @@
     "data": "2026-12-21T20:45:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
-    "resumo": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty.",
-    "link": "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/9873001d-1e12-4c5b-b57a-8f0ac78f485d,1797879137541/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C263%2C5052%2C2841%29%3B",
-    "data": "2026-12-21T20:41:31.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "2026: The images that stayed with us",
@@ -549,6 +612,15 @@
     "data": "2026-12-21T20:03:00.000Z"
   },
   {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Costa Rican swim coach of 3-time Olympic medallist Claudia Poll barred for life",
+    "resumo": "Costa Rican swimming coach Francisco Rivas was handed a lifetime ban by World Aquatics on Monday for breaking safeguarding-related rules.",
+    "link": "https://www.cbc.ca/sports/olympics/summer/aquatics/swimming/francisco-rivas-lifetime-ban-swim-coach-claudia-poll-olympics-9.7470701?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/9e6ad876-93d6-42ee-94d4-1413b16b00bd,1797882372983/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B",
+    "data": "2026-12-21T20:01:34.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Britânico é condenado a 24 anos de prisão por sedar e estuprar esposa",
@@ -556,15 +628,6 @@
     "link": "https://www.dw.com/pt-br/britânico-é-condenado-a-24-anos-de-prisão-por-sedar-e-estuprar-esposa/a-80273074?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-21T19:37:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "'Looksmaxxing' streamer Clavicular pleads not guilty to rape of 17-year-old",
-    "resumo": "The \"looksmaxxing\" livestreamer known as Clavicular pleaded not guilty Monday to charges that he gave a 17-year-old girl alcohol and then raped her at his family's Cape Cod home. Braden Peters faces two counts of rape and one count of giving alcohol to a person under 21.",
-    "link": "https://www.cbc.ca/news/entertainment/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old-9.7470672?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/5ccc1da1-92dc-46a3-b80d-c031d94e286b,1797881669085/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C288%2C3768%2C2119%29%3B",
-    "data": "2026-12-21T19:35:26.000Z"
   },
   {
     "categoria": "Canadá",
@@ -630,15 +693,6 @@
     "data": "2026-12-21T18:35:49.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "‘Looksmaxxing’ Influencer Clavicular Pleads Not Guilty to a New Rape Charge",
-    "resumo": "The man, whose real name is Braden E. Peters, was first accused this fall. Now, he has been indicted by a grand jury over the same encounter.",
-    "link": "https://www.nytimes.com/2026/12/21/us/clavicular-rape-charges-arraignment.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-clavicular-arraignment-1-mvjf/21nat-clavicular-arraignment-1-mvjf-mediumSquareAt3X.jpg",
-    "data": "2026-12-21T18:27:35.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
@@ -698,7 +752,7 @@
     "titulo": "Greenland's PM says plan made in case he was seized by US",
     "resumo": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
     "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48b7/live/b1a3fee0-fd4d-11f1-846a-eb263a05727a.jpg",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35cc/live/78cb51f0-fdd8-11f1-b462-6bbda1ac84cb.jpg",
     "data": "2026-12-21T16:47:35.000Z"
   },
   {
@@ -709,15 +763,6 @@
     "link": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/1.7231653,1718132106000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4236%2C2382%29%3B",
     "data": "2026-12-21T16:43:47.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence",
-    "resumo": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
-    "link": "https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-mississippi-special-kzgf/21nat-mississippi-special-kzgf-mediumSquareAt3X.jpg",
-    "data": "2026-12-21T16:22:35.000Z"
   },
   {
     "categoria": "Internacional",
@@ -799,15 +844,6 @@
     "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3640+0+0/resize/5654x3640!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fdf%2Fb54e5d424ed098589349ec056b92%2Fgettyimages-2284230978.jpg",
     "data": "2026-12-21T14:02:39.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Four Seasons singer Frankie Valli dies aged 92",
-    "resumo": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-    "data": "2026-12-21T13:26:08.000Z"
   },
   {
     "categoria": "Internacional",
@@ -918,24 +954,6 @@
     "data": "2026-12-21T10:00:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Struggling Americans turn to &apos;buy now, pay later&apos; loans for groceries",
-    "resumo": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4402x2934+0+0/resize/4402x2934!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F74%2F8e%2F22e616ec4216ba10bffcd3d2f08e%2Fbnpl-loans-woo-woa-0795.jpg",
-    "data": "2026-12-21T10:00:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-    "resumo": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-    "data": "2026-12-21T09:41:29.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Familiares alemães de Trump foram membros do partido nazista",
@@ -990,15 +1008,6 @@
     "data": "2026-12-21T00:43:14.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "We're optimistic about the new Spanish government",
-    "resumo": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-    "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
-    "data": "2026-12-21T00:27:51.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
@@ -1033,15 +1042,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
     "imagem": null,
     "data": "2026-12-20T12:30:54.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Iran bans sale of GTA 6 over violence and nudity",
-    "resumo": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-    "data": "2026-12-20T09:37:08.000Z"
   },
   {
     "categoria": "Economia",
@@ -1098,15 +1098,6 @@
     "data": "2026-12-18T15:20:54.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    "resumo": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-    "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-    "data": "2026-12-18T12:20:42.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "BBC Technology",
     "titulo": "Anthropic unveils hundreds of potential biological AI discoveries",
@@ -1132,15 +1123,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
     "data": "2026-12-18T00:02:50.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "resumo": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-    "data": "2026-12-17T23:22:33.000Z"
   },
   {
     "categoria": "Ciência",
