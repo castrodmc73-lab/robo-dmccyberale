@@ -1,12 +1,381 @@
 [
   {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Serbia's student-led movement declares victory in presidential election",
+    "resumo": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+    "data": "2026-12-27T20:57:47.000Z"
+  },
+  {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Mogi-Bertioga registra 19 quilômetros de lentidão no retorno do feriado de Natal",
-    "resumo": "Motoristas enfrentam lentidão na Mogi-Bertioga Luiz Carlos Barradas/TV Diário A Rodovia Dom Paulo Rolim Loureiro (SP-098), mais conhecida como Mogi-Bertioga, registrou 19 quilômetros de lentidão no sentido Mogi das Cruzes na tarde deste domingo (27). Segundo a Concessionária Novo Litoral (CNL), o trecho com mais trânsito fica entre os qui",
-    "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/27/mogi-bertioga-registra-19-quilometros-de-lentidao-no-retorno-do-feriado-de-natal.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/K47wsQtVfEBeZDDexHvjGZeqgCo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/u/4qa3yMTIAP1kUMRexuvQ/whatsapp-image-2026-11-20-at-12.13.57.jpeg",
-    "data": "2026-12-27T16:37:56.000Z"
+    "titulo": "Onda de calor: 3 cidades do Triângulo Mineiro estão entre as 70 mais quentes do Brasil, aponta Inmet",
+    "resumo": "Onda de calor do verão atinge 15 estados e o DF Três municípios do Triângulo Mineiro estão entre as 70 cidades mais quentes do Brasil nas últimas 24 horas, segundo dados do Instituto Nacional de Meteorologia (Inmet). Ituiutaba, Campina Verde e Conceição das Alagoas registraram temperaturas entre 38°C e 38,3°C neste sábado (26), em meio à ",
+    "link": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/27/onda-de-calor-3-cidades-do-triangulo-mineiro-estao-entre-as-70-mais-quentes-do-brasil-aponta-inmet.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/GKziehe03vDDWhaN-byZUG6fRdE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/b/5/lt5OBdQaW3fmVsy5RHbg/sol-udi-02.jpg",
+    "data": "2026-12-27T20:55:13.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEO: Novos tremores de terra são registrados em Barretos, SP, e voltam a assustar moradores",
+    "resumo": "Novos tremores de terra são registrados em Barretos, SP, e voltam a assustar população Novos tremores de terra foram registrados em Barretos (SP) na noite de sábado (26) e voltaram a assustar a população do bairro Mais Parque. Segundo a prefeitura, foi um tremor de baixa magnitude, preliminarmente estimado em torno de 2 pontos, inferior a",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/27/novos-tremores-de-terra-sao-registrados-em-barretos-sp-e-voltam-a-assustar-populacao.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/-e8fIVP_tcIo3Ce2zzwjHYNvCqY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/A/jClxuxQJmZnCbTy8CxvA/design-sem-nome-5-.png",
+    "data": "2026-12-27T20:54:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Serra do Japi: grupo de jovens é resgatado após se perder em trilha de cachoeira em Jundiaí",
+    "resumo": "Cachoeira de Morungaba fica na Serra do Japi, em Jundiaí (SP) Prefeitura de Jundiaí / Divulgação Um grupo de 13 jovens foi resgatado por equipes da Divisão Florestal da Guarda Municipal de Jundiaí (SP) após se perder em uma trilha da Serra do Japi na tarde de sábado (26). Os jovens pediram ajuda por volta das 14h e foram encontrados duran",
+    "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/27/serra-do-japi-grupo-de-jovens-e-resgatado-apos-se-perder-em-trilha-de-cachoeira-em-jundiai.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/WpSeoy5PaA6-alGxvVIGGHzS8hU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/B/zP6IFLS7uD8txfQ9znXQ/14589804-2026-12-27t143644.097.png",
+    "data": "2026-12-27T20:53:50.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Jogadora Letícia Villar, presa na Rússia e libertada após troca de presos, chega ao ES e deixa aeroporto escondida",
+    "resumo": "Letícia Villar, jogadora brasileira de futebol de areia Redes sociais A jogadora brasileira de futebol de areia Letícia Villar chegou a Espírito Santo, na tarde deste domingo (27), e reencontrou familiares ao desembarcar no Aeroporto de Vitória, após permanecer presa na Rússia desde julho de 2025. Poucas pessoas a aguardavam no saguão pri",
+    "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/vX-EBOXp9NWnfclf00zOkuL_tSA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/P/kkdWj6QiGqDk2yByEXpg/thumb-videos-g1-2026-11-27t161344.959.jpg",
+    "data": "2026-12-27T20:53:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Motociclista morre após bater contra árvore na Rodovia Alcides Soares em Botucatu",
+    "resumo": "Motociclista morre após bater contra árvore na Rodovia Alcides Soares em Botucatu Reprodução/Facebook Um motociclista de 25 anos morreu após bater contra uma árvore na altura do quilômetro 3 da Rodovia Alcides Soares, próximo à entrada do bairro Lajeado, em Botucatu (SP), na tarde de sábado (26). A vítima, identificada como Renato Leandro",
+    "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/27/motociclista-morre-apos-bater-contra-arvore-na-rodovia-alcides-soares-em-botucatu.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/iN12AaE5x5l84XfMu2sAPuzRAgc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/C/w1RaKfToGRYfg7LCVk8w/design-sem-nome-2026-12-27t160101.524.png",
+    "data": "2026-12-27T20:49:22.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "'Não tinha uma sombra', diz morador que transformou praça em pomar junto com a esposa no TO",
+    "resumo": "'Não tinha uma sombra', diz morador que transformou praça em pomar no Tocantins Para o aposentado Francisco Oliveski, \"se não tiver sombra não é praça\". Foi pensando no bem-estar da comunidade da quadra 405 Sul, em Palmas, que ele e a esposa Iracema Oliveski transformaram a praça em um pomar. As árvores foram plantadas há 14 anos e já ofe",
+    "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/27/nao-tinha-uma-sombra-diz-morador-que-transformou-praca-em-pomar-junto-com-a-esposa-em-palmas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/0qsHr8xTMgyW3kdy3t3i2BetX4Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/Y/8XuC3qTOGFCHzghnAxFw/whatsapp-image-2026-12-27-at-12.22.39.jpeg",
+    "data": "2026-12-27T20:46:27.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Forte chuva volta a causar alagamentos em Campinas",
+    "resumo": "Forte chuva volta a causar alagamentos em Campinas Dois dias depois de viver uma noite caótica devido a um temporal, Campinas (SP) voltou a registrar pontos de alagamento neste domingo (27) após uma forte chuva, que teve início às 16h50. Segundo o Centro Integrado de Informações Agrometeorológicas (Ciiagro), até as 17h20 haviam sido conta",
+    "link": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/27/forte-chuva-volta-a-causar-alagamentos-campinas.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/46Kyo2i9PgQD4R8gR5UhMU8a_6g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/R/Z8qb6tQkA4CJkvxwfBnA/colagem-1798403958196.jpg",
+    "data": "2026-12-27T20:43:14.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEO: Arara brinca com jovem durante passeio de barco no Lago das Brisas, em Goiás",
+    "resumo": "Arara brinca com jovem durante passeio de barco no Lago das Brisas, em Goiás Um passeio de barco pelo Lago das Brisas, em Buriti Alegre, rendeu um encontro inesperado para uma família no feriado de Natal. Uma arara surpreendeu os ocupantes da embarcação ao se aproximar e interagir com Pedro, filho da empresária Talita Mendonça. O momento ",
+    "link": "https://g1.globo.com/go/goias/noticia/2026/12/27/video-arara-brinca-com-jovem-durante-passeio-de-barco-no-lago-das-brisas-em-goias.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/8x-HlQ6ssUb070JC3NYrXUzE7Ew=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/U/tN0WIoTcenXwWA1ieUog/copia-de-copia-de-copia-de-padrao-foto-g1-goias-2-.jpg",
+    "data": "2026-12-27T20:38:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ivete Sangalo ganha circuito de pré-carnaval em Salvador com nome inspirado em apelido de fãs: 'Circuito de Mainha'",
+    "resumo": "Ivete Sangalo pediu criação de 'Circuito da Mainha' durante coletiva de imprensa Camila Marinho/TV Bahia A Prefeitura de Salvador confirmou neste domingo (27) a liberação do \"Circuito de Mainha\", novo circuito de pré-carnaval criado para a cantora Ivete Sangalo desfilar. A festa, que já tinha sido autorizada no início do mês, é gratuita e",
+    "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/27/prefeitura-confirma-circuito-de-pre-carnaval-para-ivete-em-salvador.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/2NWSJexR0WF4GUoffSuJgfI0bkw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/E/W4pVlOQOCYyjsLSfdt1w/whatsapp-image-2026-12-04-at-18.58.55.jpg",
+    "data": "2026-12-27T20:35:06.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "What was the most important news story of 2026?",
+    "resumo": "",
+    "link": "https://www.cbc.ca/player/play/9.4228962?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/fd8635cd-e687-4752-9d90-121b4755a7b5,1798129729581/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C62%2C1200%2C675%29%3B",
+    "data": "2026-12-27T20:33:21.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Réveillon no litoral de SP, com ingressos que chegam a R$ 3 mil, é suspenso pela Justiça",
+    "resumo": "Réveillon no litoral de SP com ingresso a partir de R$ 3 mil é suspenso pela Justiça Reprodução A Justiça de São Paulo manteve, neste domingo (27), a suspensão do Réveillon Araxás, evento com ingressos a partir de R$ 3 mil que estava previsto para acontecer em São Sebastião, no Litoral Norte de São Paulo. A festa, organizada pela empresa ",
+    "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/27/reveillon-no-litoral-de-sp-com-ingressos-que-chegam-a-r-3-mil-e-suspenso-pela-justica.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/sm6KwAfr0mIFyTIe1JKca-WhDrk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/E/xLziJ7S32MGKQ7WssNuQ/ft-g1-9-.png",
+    "data": "2026-12-27T20:32:13.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Inmet emite alerta de baixa umidade para 34 municípios de Sergipe; veja lista",
+    "resumo": "Sol Aracaju Isabelle Marques/g1/Arquivo O Instituto Nacional de Meteorologia (Inmet) emitiu, neste domingo (27), um alerta amarelo de perigo para baixa umidade em 34 cidades de Sergipe. O aviso começou às 9h05 e segue válido até as 23h59 da próxima terça-feira (29). De acordo com o Inmet, a umidade relativa do ar deve variar entre 20% e 3",
+    "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/27/inmet-emite-alerta-de-baixa-umidade-para-34-municipios-de-sergipe-veja-lista.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/dS-cyIz15Dh9cBXiD06Xzfc8nxA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/D/V/9BVhTUQKCwC0tbZ1XD4Q/sol-aracaju.jpg",
+    "data": "2026-12-27T20:28:59.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Representante farmacêutica emociona fiéis com canto lírico em igrejas da região de Ribeirão Preto, SP",
+    "resumo": "Farmacêutica emociona fiéis com canto lírico em missas na região de Ribeirão Preto, SP Com mais de 130 mil seguidores nas redes sociais, a cantora lírica Luana Mendes, de 30 anos, tem emocionado fiéis com vídeos em que canta músicas católicas dentro de igrejas da região de Ribeirão Preto (SP). Uma gravação feita na igreja matriz de Brodow",
+    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/27/representante-farmaceutica-emociona-fieis-com-canto-lirico-em-igrejas-da-regiao-de-ribeirao-preto-sp.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/DisHy4aFxpsrwksBoW4aXZj_L7E=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/Z/zekELnSjefh9nSA1cxBg/molduras-g1-rp-68-.png",
+    "data": "2026-12-27T20:26:36.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Códigos Negros busca arte que use IA para reverter imaginário racista",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: ",
+    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
+    "imagem": null,
+    "data": "2026-12-27T20:03:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Rússia liberta atleta brasileira que relatou abusos em colônia penal",
+    "resumo": "Após mais de um ano presa na Rússia, Letícia Villar retorna ao Brasil com outros cinco brasileiros. Negociação diplomática teria envolvido a extradição de um suposto espião russo.",
+    "link": "https://www.dw.com/pt-br/rússia-liberta-atleta-brasileira-que-relatou-abusos-em-colônia-penal/a-80301967?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-27T20:02:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
+    "imagem": null,
+    "data": "2026-12-27T20:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Can Iraq’s PM bring armed factions under government control?",
+    "resumo": "He has pledged to end their activities within six months.",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T19:53:49.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+    "resumo": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T19:27:35.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+    "imagem": null,
+    "data": "2026-12-27T19:21:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+    "resumo": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+    "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T19:20:39.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "resumo": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+    "data": "2026-12-27T19:16:26.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "resumo": "On Sunday, Congo&apos;s Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg",
+    "data": "2026-12-27T19:07:38.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+    "resumo": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+    "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T19:04:23.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54p",
+    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+    "imagem": null,
+    "data": "2026-12-27T18:56:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+    "resumo": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T18:46:51.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+    "resumo": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention.",
+    "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/43093bc0-ac28-4c11-b470-573db879e261,1798395154806/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4032%2C2268%29%3B",
+    "data": "2026-12-27T18:29:32.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+    "imagem": null,
+    "data": "2026-12-27T18:24:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "resumo": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+    "data": "2026-12-27T18:18:37.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+    "resumo": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T18:04:36.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Ebola cases soar to 14,000 in DR Congo",
+    "resumo": "A sharp surge from the previous day&#039;s numbers and the latest in the country&#039;s fastest-growing Ebola outbreak.",
+    "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T18:01:45.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Helicopter crash in Nepal kills all four on board",
+    "resumo": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+    "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T17:59:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Antes de ser um país só, Alemanha já teve mais de 40 fronteiras",
+    "resumo": "A Alemanha como nação só passou a existir em 1871. Antes disso, reis e nobres brigavam entre si por cada pedacinho de terra. Fragmentação deixou marcas que persistem até hoje.",
+    "link": "https://www.dw.com/pt-br/antes-de-ser-um-país-só-alemanha-já-teve-mais-de-40-fronteiras/a-80301723?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-27T17:58:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Economia Circular vai integrar currículos da Educação Profissional",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a",
+    "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+    "imagem": null,
+    "data": "2026-12-27T17:57:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-loja-na-zona-norte-do-rio-deixa-dois-bombeiros-mortos",
+    "imagem": null,
+    "data": "2026-12-27T17:56:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Wartime budget leaves Iranian workers facing runaway inflation",
+    "resumo": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+    "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T17:54:48.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "resumo": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+    "data": "2026-12-27T17:51:10.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Secret Report Found Air Force Was Unprepared for Iran War",
+    "resumo": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
+    "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
+    "data": "2026-12-27T17:48:19.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+    "resumo": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.",
+    "link": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/8fa6c633-1c34-4a39-817f-7e538fd9cf82,1798389906004/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C80%2C4000%2C2250%29%3B",
+    "data": "2026-12-27T17:21:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "EBC esclarece atuação na cobertura da posse",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p>A <strong>Empresa B",
+    "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse",
+    "imagem": null,
+    "data": "2026-12-27T17:19:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+    "resumo": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+    "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-27T17:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Tumulto em show de rapper francês deixa dezenas de mortos em Camarões",
+    "resumo": "Multidão tentava entrar em estádio na capital do país para assistir a apresentação do rapper Tiakola. Incidente provocou mais de 20 mortes e deixou feridos. Espetáculo foi cancelado após a tragédia.",
+    "link": "https://www.dw.com/pt-br/tumulto-em-show-de-rapper-francês-deixa-dezenas-de-mortos-em-camarões/a-80301552?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-27T16:54:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -18,22 +387,13 @@
     "data": "2026-12-27T16:36:01.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Motorista de ônibus é esfaqueada por ex-companheiro dentro de coletivo em garagem na Zona Leste de SP; agressor foi preso",
-    "resumo": "Ônibus da empresa Ambiental Transportes Urbanos, que atual na Zona Leste de São Paulo. Divulgação Uma motorista de ônibus foi esfaqueada pelo ex-companheiro dentro de um coletivo na garagem da empresa Ambiental Transportes Urbanos, na Zona Leste de São Paulo. O caso foi registrado como tentativa de feminicídio. Segundo o registro da ocorr",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/motorista-de-onibus-e-esfaqueada-por-ex-companheiro-dentro-de-coletivo-em-garagem-na-zona-leste-de-sp-agressor-foi-preso.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/v4PtbAzW21H8kUbLsXfUQd80JMg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/y/yTbb6AQAmWtwAXqI2mew/fotojet-2026-12-27t132938.913.jpg",
-    "data": "2026-12-27T16:35:23.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "'Até o chão estava quente': vizinhos relatam corrente de ajuda para salvar idosos de incêndio em SC; 14 morreram",
-    "resumo": "Vizinhos se arriscaram para tirar idosos da casa de repouso em chamas O esforço de vizinhos foi fundamental para salvar idosos do incêndio na Casa de Repouso Lírios do Campo, em Porto Belo, no Litoral Norte de Santa Catarina, na sexta-feira (25). A tragédia causou a morte de 14 pessoas na noite de Natal. A sala da moradora Claudia Viviane",
-    "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/vizinhos-relatam-corrente-ajuda-para-salvar-idosos-incendio-sc-14-morreram.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/MY-C3L0S9lpuVxk8du1OBsU5450=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/w/BCf03aSnC3mI0DPg5QkQ/colagem-1798388994875.jpg",
-    "data": "2026-12-27T16:33:05.000Z"
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
+    "resumo": "Segundo o presidente Volodimir Zelenski, operação contra fábrica russa de armas envolveu mísseis de cruzeiro e o FP-7, míssil balístico​​​​​​​ desenvolvido recentemente no país.",
+    "link": "https://www.dw.com/pt-br/ucrânia-anuncia-ataque-inédito-à-rússia-usando-apenas-mísseis-próprios/a-80301595?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2026-12-27T16:32:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -45,121 +405,13 @@
     "data": "2026-12-27T16:31:03.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Corpo de jovem de 24 anos é encontrado no Rio Amazonas, em Santana",
-    "resumo": "CBM foi acionado para resgatar corpo de jovem do Rio Amazonas, em Santana. Mariana Ferreira/g1 O corpo de um jovem identificado como Elielton Machado Farias, de 24 anos, foi encontrado na manhã deste domingo (27), no Rio Amazonas, na região conhecida como Praia do Urubu, em Santana. Segundo o Corpo de Bombeiros Militar do Amapá (CBM-AP), ",
-    "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/27/corpo-de-jovem-e-encontrado-no-rio-amazonas-em-santana.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/oxPEYi0ALgk2ty2yBcHqoJp1Us8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/U/L/pDtaemQKABazdoIwmuTQ/aleixo-g1-2025-10-16t124710.902.jpg",
-    "data": "2026-12-27T16:30:37.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Russian attacks kill at least 12 across Ukraine",
-    "resumo": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-    "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T16:30:35.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Veja vídeos de manchas de óleo encontradas em praias do litoral do RN",
-    "resumo": "Manchas de óleo voltam a aparecer nas praias urbanas de Natal Novos registros de manchas de óleo foram identificados em diferentes pontos do litoral do Rio Grande do Norte neste domingo (27). Em Natal, os vestígios foram encontrados nas praias do Forte, do Meio, Redinha e Miami, além da Via Costeira. O material chamou a atenção de banhist",
-    "link": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/27/veja-videos-de-manchas-de-oleo-em-praias-do-litoral-do-rn.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/d1CZExVWLAN4ru1KLTc-7Mw4DGo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/1/FdF7DCT1OQwduvcU2nyw/captura-de-tela-2026-12-27-as-13.04.45.png",
-    "data": "2026-12-27T16:30:11.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-    "resumo": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-    "data": "2026-12-27T16:28:24.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: JL2 de sábado, 26 de dezembro de 2026",
-    "resumo": "Assista ao Jornal Liberal 2º edição deste sábado 26 de dezembro de 2026",
-    "link": "https://g1.globo.com/pa/para/edicao/2026/12/27/videos-jl2-de-sabado-26-de-dezembro-de-2026.ghtml",
-    "imagem": null,
-    "data": "2026-12-27T16:26:50.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Ex-açougueiro investe R$ 200 em churrasco americano e hoje fatura R$ 300 mil por mês",
-    "resumo": "Ex-açougueiro que vendia churrasco na garagem hoje fatura R$ 300 mil por mês O que começou com um investimento de apenas R$ 200 e uma churrasqueira improvisada na garagem de casa, hoje é uma marca consolidada com duas unidades de restaurante, 24 funcionários e um faturamento mensal de R$ 300 mil. Essa é a trajetória de Matheus Vitor, chef",
-    "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/27/ex-acougueiro-investe-r-200-em-churrasco-americano-e-hoje-fatura-r-300-mil-por-mes.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/9Gki4xiQk1rraqc4ZjWJFBUFWG4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/l/a1a1BnSFOYDaDwddABkQ/befunky-collage-6-.jpg",
-    "data": "2026-12-27T16:26:37.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Homem é preso por incendiar casa da ex por não aceitar fim da relação",
-    "resumo": "Homem é preso após incendiar casa da ex-companheira por não aceitar fim do relacionamento; Um homem de 40 anos foi preso por incendiar a casa da ex-companheira por não aceitar o fim do relacionamento. O crime aconteceu no bairro Messejana, em Fortaleza, na última sexta-feira (25), e ele foi capturado neste sábado (26) no mesmo bairro. O n",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/27/homem-e-preso-por-incendiar-casa-da-ex-por-nao-aceitar-fim-da-relacao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/V1ABwq35SJqsCSZN3WnXUzUk8MA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/H/6/JVOxgQTaSFJ0ljUAUyAQ/colagem-1798385649431.jpg",
-    "data": "2026-12-27T16:23:08.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Frank Ocean lança música inédita após seis anos sem novidades",
-    "resumo": "Frank Ocean lança música nova de surpresa Reprodução Frank Ocean surpreendeu os fãs neste domingo (27) ao lançar uma música nova nas redes sociais, ainda sem título. Ele não lançava faixas inéditas desde 2020. A música, que ainda não está nas plataformas de streaming, conta com um áudio da atriz Taylor Russell. Não há mais detalhes sobre ",
-    "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/27/frank-ocean-lanca-musica-inedita-apos-seis-anos-sem-novidades-ouca.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/6mqDEQueHn3ACt-HRT62_heCm50=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/b/QZJaMjSdCuOrAIF7uXDQ/e1115ce3feb10fd97900789ff8ba8b1a9e-23-frank-ocean-blond.2x.rhorizontal.w710.webp",
-    "data": "2026-12-27T16:21:49.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: Jornal do Acre 2ª Edição deste sábado, 26 de dezembro de 2026",
-    "resumo": "Assista aos vídeos do telejornal com as notícias do Acre",
-    "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-deste-sabado-26-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/3nHdQChQnxj7Kzl1a_zvJbhDesA=/s01.video.glbimg.com/deo/vi/32/60/15366032",
-    "data": "2026-12-27T16:20:33.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Jovem de 25 anos morre após acidente de motocicleta no interior do Piauí",
-    "resumo": "Acidente em Castelo do Piauí deixa jovem de 25 anos morta Divulgação/PM-PI A jovem Ana Lídia Ferreira Fernandes, de 25 anos, morreu após um acidente de motocicleta na manhã deste domingo (27), em Castelo do Piauí, no Centro-Norte do Piauí. A moto era conduzida por uma amiga da vítima, que perdeu o controle do veículo ao passar por uma cur",
-    "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/27/jovem-de-25-anos-morre-apos-acidente.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/9vBF9b5DJxKnI7YtEMof-GrNXDY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/S/5li7c3SBAxWSMzaAg9jA/design-sem-nome-8-.png",
-    "data": "2026-12-27T16:19:12.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Vídeos do g1 e TV Bahia - domingo, 27 de dezembro de 2026",
-    "resumo": "Veja os vídeos com as principais notícias do estado.",
-    "link": "https://g1.globo.com/ba/bahia/edicao/2026/12/27/videos-do-g1-e-tv-bahia-domingo-27-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/q4C5NXaw5c-8HxlJEf8J4ermv5k=/s01.video.glbimg.com/deo/vi/37/51/15365137",
-    "data": "2026-12-27T16:18:49.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Hezbollah holds funeral for commander killed in Israeli strike",
-    "resumo": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T16:17:30.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
     "resumo": "In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.",
     "link": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
     "imagem": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-guthrie-01-zbkt/00nat-guthrie-01-zbkt-mediumSquareAt3X.jpg",
-    "data": "2026-12-27T16:09:49.000Z"
+    "data": "2026-12-27T16:09:50.000Z"
   },
   {
     "categoria": "Internacional",
@@ -178,24 +430,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
     "imagem": null,
     "data": "2026-12-27T16:03:59.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "resumo": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-    "data": "2026-12-27T16:00:48.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Secret Report Found Air Force Was Unprepared for Iran War",
-    "resumo": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
-    "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
-    "data": "2026-12-27T15:53:20.000Z"
   },
   {
     "categoria": "Internacional",
@@ -225,33 +459,6 @@
     "data": "2026-12-27T15:37:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-    "resumo": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T15:23:21.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "‘US pressure on Cuba is causing enormous mental health crisis’",
-    "resumo": "A correspondent for The Guardian says increasing US pressure is taking a toll on ordinary people in Havana.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T15:23:16.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-    "resumo": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper’s show in Ivory Coast.",
-    "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T15:21:37.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
@@ -270,24 +477,6 @@
     "data": "2026-12-27T15:14:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-    "resumo": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T15:06:02.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-    "resumo": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T15:00:43.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Israel kills Hezbollah military chief in major attack in Lebanon",
@@ -297,22 +486,13 @@
     "data": "2026-12-27T14:56:47.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-    "resumo": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T14:54:31.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-    "resumo": "A crowd crush has killed at least nine concertgoers in Cameroon.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T14:50:32.000Z"
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
+    "resumo": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.",
+    "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/df96943e-9114-4732-bae0-d315c8fedfe7,1798388334268/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C115%2C480%2C270%29%3B",
+    "data": "2026-12-27T14:49:28.000Z"
   },
   {
     "categoria": "Internacional",
@@ -322,33 +502,6 @@
     "link": "https://www.dw.com/pt-br/de-quanta-água-o-organismo-precisa-e-para-quê/a-61989562?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-27T14:04:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Tracking the US warship spotted off Cuba",
-    "resumo": "On December 24 and 25, Al Jazeera tracked the USS Hershel &#039;Woody&#039; Williams as it approached the Cuban coast.",
-    "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-27T14:02:39.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "resumo": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-    "data": "2026-12-27T14:00:47.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
-    "imagem": null,
-    "data": "2026-12-27T14:00:00.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -369,15 +522,6 @@
     "data": "2026-12-27T13:58:31.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Rio enfrenta neste domingo o quinto dia em alerta máximo de calor",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor",
-    "imagem": null,
-    "data": "2026-12-27T13:48:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -389,20 +533,11 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-    "resumo": "Several people were killed in a stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola, authorities said early Sunday. No official death toll has been released yet.",
+    "titulo": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+    "resumo": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday.",
     "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/a3435977-c8e6-4f39-a252-08d4ab469cca,1798376811680/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C241%2C2500%2C1406%29%3B",
     "data": "2026-12-27T13:32:25.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
-    "imagem": null,
-    "data": "2026-12-27T13:17:00.000Z"
   },
   {
     "categoria": "Canadá",
@@ -423,15 +558,6 @@
     "data": "2026-12-27T13:00:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "This Montreal lab is preparing Canada for the next pandemic",
-    "resumo": "In reaction to the COVID-19 pandemic, a biomedicine laboratory at Polytechnique Montréal has been working to prepare the country for future outbreaks. The research is part of Canada’s federal initiative, Ramp Up, whose goal is to fast-track vaccines and biomedical processes.",
-    "link": "https://www.cbc.ca/player/play/9.7454145?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1366a001-22c5-43b0-9533-9cc9c3aa77bf,1797533390586/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B",
-    "data": "2026-12-27T13:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "O que é estresse térmico, causado por temperaturas extremas",
@@ -439,15 +565,6 @@
     "link": "https://www.dw.com/pt-br/o-que-é-estresse-térmico-causado-por-temperaturas-extremas/a-70322402?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-27T12:56:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> <",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
-    "imagem": null,
-    "data": "2026-12-27T12:49:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -626,7 +743,7 @@
     "titulo": "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
     "resumo": "",
     "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/52ac5068-267b-4199-a4c5-25c941c21cab,1797961736276/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C228%2C3600%2C2025%29%3B",
+    "imagem": "https://i.cbc.ca/ais/0c8786ab-5d7c-40ec-8285-583a8bc4e366,1797972681102/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-12-27T09:03:32.000Z"
   },
   {
@@ -648,15 +765,6 @@
     "data": "2026-12-27T09:00:00.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-    "resumo": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
-    "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/aaefcfde-0df1-4726-afa2-2e96e7bd734c,1798147598277/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-27T09:00:00.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -664,6 +772,15 @@
     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
     "data": "2026-12-27T08:33:11.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "Record rush to court before no-fault evictions ended",
+    "resumo": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
+    "data": "2026-12-27T08:03:38.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -684,15 +801,6 @@
     "data": "2026-12-27T04:25:20.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-    "resumo": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
-    "link": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/15addf7e-487c-4227-8ddc-c8048f7f07ff,1798334665893/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C66%2C5259%2C2958%29%3B",
-    "data": "2026-12-27T01:43:55.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
@@ -705,7 +813,7 @@
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Nor&apos;easter could disrupt travel as millions head home after Christmas",
-    "resumo": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+    "resumo": "A powerful nor&apos;easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
     "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8453x5635+0+0/resize/8453x5635!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff2%2F9a34a77141c9a1cc89679d05159e%2Fap26358752116764.jpg",
     "data": "2026-12-26T23:30:51.000Z"
@@ -729,15 +837,6 @@
     "data": "2026-12-26T20:45:16.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
-    "imagem": null,
-    "data": "2026-12-26T20:08:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
@@ -745,24 +844,6 @@
     "link": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
     "imagem": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-omar-aunt-cjzh/26nat-omar-aunt-cjzh-mediumSquareAt3X.jpg",
     "data": "2026-12-26T20:06:22.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Polícia do Rio apura morte de jovem na Cidade de Deus",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><strong>A P",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
-    "imagem": null,
-    "data": "2026-12-26T20:00:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-    "resumo": "<p><strong>Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026</strong>. A premiação é uma realização do jornal <em>El País</em>, do Uruguai. <img src=\"https://agenciabrasil.ebc.com.br/ebc.png?id=1713459&o=rss\" style=\"width:1",
-    "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
-    "imagem": null,
-    "data": "2026-12-26T19:04:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -774,15 +855,6 @@
     "data": "2026-12-26T19:03:59.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p",
-    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
-    "imagem": null,
-    "data": "2026-12-26T18:24:00.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "Boxing Day sales footfall down 11% year on year",
@@ -790,15 +862,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
     "data": "2026-12-26T18:08:04.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Criança é deportada com a mãe da Alemanha após drama em aeroporto",
-    "resumo": "Menina de quatro anos foi enviada com a mãe de volta para a Síria. Dupla ficou retida no aeroporto de Munique por semanas e teve pedido de reunião familiar com o pai, um refugiado sírio, negado.",
-    "link": "https://www.dw.com/pt-br/criança-é-deportada-com-a-mãe-da-alemanha-após-drama-em-aeroporto/a-80298904?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-26T18:04:00.000Z"
   },
   {
     "categoria": "Ciência",
@@ -819,42 +882,6 @@
     "data": "2026-12-26T17:13:16.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "resumo": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-    "data": "2026-12-26T16:48:08.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Japão vive momento decisivo na luta pelo casamento gay",
-    "resumo": "Com apoio de cerca de 70% da população, ativistas esperam que decisão da Suprema Corte em 2027 abra caminho para legalizar uniões entre pessoas do mesmo sexo.",
-    "link": "https://www.dw.com/pt-br/japão-vive-momento-decisivo-na-luta-pelo-casamento-gay/a-80298515?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-26T16:47:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Coreia do Norte quer atrair turistas com novo resort de esqui",
-    "resumo": "Público-alvo seriam chineses e russos. Regime de Kim Jong-un precisa de moeda estrangeira para compensar as sanções internacionais.",
-    "link": "https://www.dw.com/pt-br/coreia-do-norte-quer-atrair-turistas-com-novo-resort-de-esqui/a-80298513?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-26T16:23:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-    "resumo": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2596x1460+0+0/resize/2596x1460!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fdb%2F0ec1b11c42f5a73e6752ff29529b%2Fphoto-quad2.jpg",
-    "data": "2026-12-26T15:10:21.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
@@ -871,24 +898,6 @@
     "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2026-12-26T13:00:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
-    "resumo": "Passageiros de cruzeiro avistam embarcação militar americana a pouca distância da costa do país, onde crescem os temores de uma intervenção dos EUA. Washington afirma realizar exercícios militares no Caribe.",
-    "link": "https://www.dw.com/pt-br/navio-de-guerra-dos-eua-surge-perto-de-cuba-em-meio-a-tensões/a-80297925?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2026-12-26T12:54:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Builder of unopened Manitoba daycare completed in 2024 sues province, real estate trust",
-    "resumo": "A Winnipeg construction company is suing Manitoba's government and the Peguis First Nation Real Estate Trust over $2.4 million of work on a Winnipeg-area daycare that was built in 2024 but has yet to open.",
-    "link": "https://www.cbc.ca/news/canada/manitoba/derelict-daycare-lawsuit-east-st-paul-9.7473464?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/b453a9f2-c9c7-46d1-87e1-53f68e20cabe,1789081878528/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C285%2C5472%2C3078%29%3B",
-    "data": "2026-12-26T12:44:52.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -1035,15 +1044,6 @@
     "data": "2026-12-24T14:25:11.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Giant airship company goes into administration",
-    "resumo": "The company says it has been unable to secure the necessary funding to take it into production.",
-    "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
-    "data": "2026-12-24T13:34:28.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "The Verge",
     "titulo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -1150,15 +1150,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
     "imagem": null,
     "data": "2026-12-22T15:37:12.000Z"
-  },
-  {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Festive 1p supermarket veg sale causes farmer fury",
-    "resumo": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
-    "data": "2026-12-22T15:02:11.000Z"
   },
   {
     "categoria": "Ciência",
