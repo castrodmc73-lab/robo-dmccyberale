@@ -1,39 +1,417 @@
 [
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Pacientes reclamam de calor e falta de ar-condicionado em hospital da Zona Norte de SP",
-    "resumo": "Pacientes reclamam de calor em hospitais de SP Reprodução/TV Globo Após a TV Globo mostrar que o Hospital do Tatuapé, na Zona Leste de São Paulo, enfrenta problemas de climatização em diferentes setores, dezenas de pacientes denunciaram que o mesmo problema é enfrentando em pelo menos 10 hospitais e unidades de saúde diferentes da capital",
-    "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/pacientes-reclamam-de-calor-e-falta-de-ar-condicionado-em-hospital-da-zona-norte-de-sp.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/SeOHCpLPELw4FqCuhAZ9yYhyRXk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/t/d/daqdSoRoGUBqQ2AaXlKw/videoframe-534108.png",
-    "data": "2026-12-29T22:27:14.000Z"
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Four dead after storms in US northeast as West Coast braces for severe weather",
+    "resumo": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+    "data": "2026-12-30T02:28:36.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
+    "resumo": "Secretary of State Marco Rubio said on the call that the U.S. was still looking to strike a deal and could take further military action if there was no progress.",
+    "link": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-rubio-castro-gjtp/29dc-rubio-castro-gjtp-mediumSquareAt3X.jpg",
+    "data": "2026-12-30T02:25:00.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Família suspeita de desviar R$ 15 mi tem prisão convertida em preventiva; carros e itens de grife são apreendidos em imóveis de alto padrão em Jaú",
-    "resumo": "Operação Labirinto prende cinco pessoas da mesma família em Jaú As cinco pessoas da mesma família suspeitas de desviar quase R$ 15 milhões de uma concessionária de veículos tiveram a prisão convertida em preventiva após audiência de custódia nesta terça-feira (29), em Jaú (SP). Elas haviam sido presas na segunda (28) na Operação Labirinto",
-    "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/29/familia-suspeita-tem-prisao-convertida-em-preventiva-em-jau.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/Pxe6lgjT_K_dPN1L03wQVfvrcF0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/4/CB9nCTQvyDhpt8JBSZAA/design-sem-nome-2026-12-29t175904.187.png",
-    "data": "2026-12-29T22:22:50.000Z"
+    "titulo": "Bombeiros mantêm buscas pelo goleiro Diógenes no mar de Búzios com apoio de mergulhadores, motos aquáticas e drone",
+    "resumo": "Acidente com lanchas em Búzios deixa três mortos; goleiro do Santos está desaparecido O Corpo de Bombeiros divulgou, na noite desta terça-feira (29), que segue com as buscas, de forma ininterrupta, pelo único desaparecido no incidente com duas lanchas na Praia dos Ossos, em Armação dos Búzios, na Região dos Lagos do Rio. A Polícia Civil c",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/29/bombeiros-mantem-buscas-pelo-goleiro-diogenes-no-mar-de-buzios-com-apoio-de-mergulhadores-motos-aquaticas-e-drone.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/lLC5tqvpcBDolTz3y0nnJGL4gqg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/A/1X1fuHRCAXVRwWP3aAWg/colagem-1798589533015.jpg",
+    "data": "2026-12-30T02:24:38.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Nigerian presidential candidate pledges to restore fuel subsidies",
+    "resumo": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria&#039;s election.",
+    "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-30T02:19:40.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Google says cutting-edge AI code stolen in Christmas hack",
+    "resumo": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+    "data": "2026-12-30T02:07:18.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+    "resumo": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+    "data": "2026-12-30T02:07:07.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Reschny racks up 4 points as Canada wins 7-1 over Norway at world juniors",
+    "resumo": "Cole Reschny had a goal and three assists as Canada topped Norway 7-1 at the world junior hockey championship Tuesday.",
+    "link": "https://www.cbc.ca/news/canada/edmonton/world-junior-hockey-canada-win-norway-9.7476623?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/402d5cfb-bce4-4461-a665-88f8e0827ac9,1798594599382/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C408%2C6500%2C3656%29%3B",
+    "data": "2026-12-30T01:58:15.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Moradores de Teresópolis relatam aumento de até 400% nas contas de água após cobrança de tarifa de esgoto",
-    "resumo": "Morador mostra a diferença dos valores da sua conta de água. Arquivo pessoal Moradores de Teresópolis procuraram a produção do g1 nesta terça-feira (29) relatando um grande aumento nas suas contas de água com a cobrança da nova Tarifa Referencial de Esgoto (TRE), aplicada pela concessionária Águas da Imperatriz. Segundo relatos, houve fat",
-    "link": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/29/moradores-de-teresopolis-relatam-aumento-de-ate-400percent-nas-contas-de-agua-apos-cobranca-de-tarifa-de-esgoto.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zIuKIBFQcYAhpIjnS9W8i8Xm6ys=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/v/1zeXkPTx2yexPzlBbP7g/untitled-design-1-.png",
-    "data": "2026-12-29T22:22:36.000Z"
+    "titulo": "Rua Gastronômica de Manaus é inaugurada com bares, quiosques e homenagens",
+    "resumo": "Rua Gastronômica de Manaus abriga bares, restaurantes e barracas de comida em um calçadão aberto ao público. Marcela Orquiz/g1 AM A primeira etapa da Rua Gastronômica de Manaus foi inaugurada na noite desta terça-feira (29), na rua Ferreira Pena, no Centro Histórico da capital. O trecho passou por reformas que incluíram a instalação de fi",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/rua-gastronomica-de-manaus-e-inaugurada-com-bares-quiosques-e-homenagens.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/-SdW9TxBMct5JQ4s1xdrZxDDqRA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/A/RAOkNgTquksaovWYgIzw/rua-2.png",
+    "data": "2026-12-30T01:51:27.000Z"
   },
   {
     "categoria": "Brasil",
     "fonte": "G1",
-    "titulo": "Incêndio no Ceasa atinge quatro lojas; VÍDEO",
-    "resumo": "Incêndio atinge quatro lojas no Ceasa nesta terça-feira (29) Um incêndio atingiu lojas do Centro de Abastecimento e Logística de Pernambuco (Ceasa), no bairro do Curado, na Zona Oeste do Recife, no fim da tarde desta terça-feira (29). Vídeos do momento mostram muitas chamas e fumaça, além do barulho dos materiais sendo queimados e paredes",
-    "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/29/incendio-no-ceasa-atinge-quatro-lojas-video.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/KqhD8ypL6q2k9lMmtcJUEOx7Y60=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/y/iYVbivQiGKvbEnXRT3wQ/ceasa-fogo-1.png",
-    "data": "2026-12-29T22:22:27.000Z"
+    "titulo": "Neymar se manifesta sobre desaparecimento de goleiro do Santos em Búzios: 'Aparece, meu parceiro'",
+    "resumo": "Neymar e Diógenes Reprodução/Redes sociais O jogador Neymar Jr. se manifestou sobre o desaparecimento do goleiro Diógenes Vinicius da Silva, de 25 anos, companheiro de equipe no Santos Futebol Clube, após um acidente de lancha em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro, nesta terça-feira (29). Segundo a Polícia Civil, o ",
+    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/29/neymar-se-manifesta-sobre-desaparecimento-de-goleiro-do-santos-em-buzios-aparece-meu-parceiro.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/N5fFcDWcjdLW9rFgG_SRP_D_JQk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/B/b1ABOlRDm1QwOZu1RZAQ/edig1-2026-12-29t225816.691.png",
+    "data": "2026-12-30T01:49:54.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Piloto de lancha é preso após acidente com mortos em Búzios, no RJ",
+    "resumo": "Acidente com duas lanchas deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ O piloto da lancha envolvida em um acidente em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro, nesta terça-feira (29), foi preso em flagrante após testemunhas relatarem que ele não teria prestado socorro às vítimas do acidente. A informação",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/29/piloto-de-lancha-e-preso-apos-acidente-com-mortos-em-buzios-no-rj.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/vAYQjpeF6V4gQxtPF4xYIFDrojQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/V/0zUrCdT8GDTSHobwOseg/buzioos.jpg",
+    "data": "2026-12-30T01:45:37.000Z"
+  },
+  {
+    "categoria": "Economia",
+    "fonte": "BBC Business",
+    "titulo": "India's biggest corporate feuds that went public in 2026",
+    "resumo": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+    "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+    "data": "2026-12-30T01:40:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Cuba backlash puts distance between US and European allies",
+    "resumo": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg",
+    "data": "2026-12-30T01:33:11.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ministério Público investiga dívida de R$ 1,9 milhão em contas de energia da Prefeitura de Uarini",
+    "resumo": "Ministério Público do Amazonas (MPAM) Divulgação O Ministério Público do Estado do Amazonas (MPAM) instaurou um inquérito civil para investigar uma dívida de R$ 1,9 milhão em contas de energia elétrica da Prefeitura de Uarini, no Amazonas. As dívidas teriam sido feitas durante as duas gestôes do ex-prefeito Antônio Uchôa, entre 2017 e 202",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/ministerio-publico-investiga-divida-de-r-19-milhao-em-contas-de-energia-da-prefeitura-de-uarini.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/gtBx_-KV8wyGIhIBaPyM7M_iZ04=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/q/CPbiOWSrKkxslswpnvoA/ministerio-publico-do-amazonas-mpam-foto-divulgacao.jpg",
+    "data": "2026-12-30T01:27:21.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios",
+    "resumo": "Mãe do goleiro Diógenes, filho de 11 meses do jogador e babá morrem em acidente com lancha em Búzios A mãe do goleiro do Santos Diógenes Vinicius da Silva, o filho de 11 meses do jogador e a babá da família morreram em um acidente envolvendo lanchas nesta terça-feira (29), em Armação dos Búzios, na Região dos Lagos do Rio de Janeiro. O jo",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/29/mae-filho-de-1-ano-e-baba-de-goleiro-do-santos-morrem-em-acidente-com-lancha-em-buzios.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/lLC5tqvpcBDolTz3y0nnJGL4gqg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/A/1X1fuHRCAXVRwWP3aAWg/colagem-1798589533015.jpg",
+    "data": "2026-12-30T01:24:45.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Leaders of Sikh Temple Say Shooting Stemmed From a Rivalry",
+    "resumo": "The leaders of the temple in Northern California added that its members had no connection to the attack this week, which killed one and wounded five others.",
+    "link": "https://www.nytimes.com/2026/12/29/us/skih-temple-shooting-california.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-sikh-attack-bwzl/29nat-sikh-attack-bwzl-mediumSquareAt3X.jpg",
+    "data": "2026-12-30T01:22:22.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "resumo": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+    "data": "2026-12-30T01:21:28.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+    "resumo": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.",
+    "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-30T01:13:25.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+    "resumo": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+    "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg",
+    "data": "2026-12-30T01:13:03.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Imagens mostram o momento do bombardeio dos EUA a Cuba; governo prendeu opositores",
+    "resumo": "JN vai até o bairro da capital de Cuba bombardeado pelos EUA Organizações de direitos humanos denunciaram que a ditadura cubana prendeu pelo menos 7 opositores depois do ataque desta segunda-feira (29), dos Estados Unidos. A população cubana tenta seguir adiante com a sua rotina e o que a gente percebe por aqui é uma espécie de mistura de",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/imagens-mostram-o-momento-do-bombardeio-dos-eua-a-cuba.ghtml",
+    "imagem": null,
+    "data": "2026-12-30T01:04:31.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "The end of the world? Why some experts are worried - and others aren't",
+    "resumo": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
+    "data": "2026-12-30T01:03:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Quina 7198: duas apostas de MT acertam quatro números e ganham R$ 10,2 mil",
+    "resumo": "Canhoto da Quina sem preenchimento Augusto Castro Duas apostas feitas em Mato Grosso acertaram quatro dos cinco números sorteados no concurso 7198 da Quina, realizado nesta terça-feira (29). Cada aposta ganhou R$ 10.218,88. Os jogos foram registrados nas cidades de Barra do Garças e Sorriso. As duas apostas foram simples, feitas presencia",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/quina-7198-duas-apostas-de-mt-acertam-quatro-numeros-e-ganham-r-102-mil.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/cGlFVPuldhRSRXa09ZWwtWDXZHE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/P/P1a5CFQt6cPjEZoGbntQ/formato-g1-3-.jpg",
+    "data": "2026-12-30T01:01:02.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Acidente de lancha deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ",
+    "resumo": "Acidente de lancha deixa mortos e goleiro do Santos desaparecido em Búzios, no RJ Um acidente com duas lanchas deixou três pessoas mortas em Búzios, no Rio de Janeiro. O goleiro Diógenes Vinícius da Silva dos Santos está entre os desaparecidos Até o início da noite, eram 25 vítimas que foram atendidas a maioria delas com ferimentos leves.",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/acidente-de-lancha-deixa-mortos-e-goleiro-do-santos-desaparecido-em-buzios-no-rj.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Wx9XtPIcvfFoewEE6h69KUrcgPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/o/0/gSdDKjR4KReTHdocEBtw/goleiro.jpg",
+    "data": "2026-12-30T00:59:51.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Muslims in German town to lose prayer space after AfD resolution",
+    "resumo": "Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.",
+    "link": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-30T00:56:56.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest",
+    "resumo": "Olivia Kim Quinn was killed by an off-duty federal officer on Dec. 11 after an encounter at a four-way intersection led her to tail him through the city’s streets.",
+    "link": "https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-sf-shooting-02-wpqg/29nat-sf-shooting-02-wpqg-mediumSquareAt3X.jpg",
+    "data": "2026-12-30T00:55:41.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Arlindo Júnior ganha álbum acústico inédito com gravações originais de 2017",
+    "resumo": "Arlindo Júnior morreu na noite deste domingo (29), em Manaus Reprodução/Daniel Brandão A voz que marcou gerações, emocionou a Nação Azulada e ajudou a construir a história do Boi Caprichoso está de volta. Sete anos após sua partida, Arlindo Júnior ganha um registro especial que ultrapassa os limites de um lançamento musical: Arlindo Júnio",
+    "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/29/arlindo-junior-ganha-album-acustico-inedito-com-gravacoes-originais-de-2017.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/3z_JtKnHldv4iuQmOoJFT9jDiPI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/U/i/nk6j8cTDeZNnvk5Bp0jg/whatsapp-image-2019-12-30-at-07.34.22.jpeg",
+    "data": "2026-12-30T00:53:34.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Manchas de óleo atingem mais de 50 praias do Nordeste; Natal recolhe sete toneladas de resíduos",
+    "resumo": "Manchas de óleo avançaram no litoral do Rio Grande do Norte. Órgãos ambientais e a Polícia Federal investigam a origem dos resíduos. Só em Natal, nos últimos quatro dias, o volume de óleo misturado à areia coletado nas praias chegou a sete toneladas. Todo o material está armazenado em um depósito, na empresa responsável pela coleta de lix",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/29/manchas-oleo-praias-nordeste.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/yfSg_-e0m-LaUZNphdAdMwfjjw8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/h/EvuhnPS0AMunQWwBfGyw/oleo-praia-jn.jpg",
+    "data": "2026-12-30T00:51:49.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Lotáfacil 3866: nove apostas de MT acertam 14 números e ganham até R$ 3,4 mil",
+    "resumo": "Lotofácil Millena Sartori/g1 Nove apostas feitas em Mato Grosso acertaram 14 dos 15 números sorteados no concurso 3866 da Lotofácil, realizado nesta terça-feira (29). Os prêmios variam de R$ 1.704,26 a R$ 3.408,52. As apostas premiadas foram registradas em sete cidades: Alta Floresta, Barra do Garças, Cuiabá, Jaciara, Nova Lacerda, Sinop ",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/lotafacil-3866-nove-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-34-mil.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/bx77Bvf7OUj0LB_0AVRAt8Nhcvw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/k/XjWWbsSw2eKWY4E5RBsA/edicao-imagens-g1-11-.png",
+    "data": "2026-12-30T00:50:54.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Adoption rights campaigner Philomena Lee dies aged 93",
+    "resumo": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
+    "data": "2026-12-30T00:47:02.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+    "resumo": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+    "link": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-30T00:45:12.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "A Houseboat Floated into Logan Airport in Boston",
+    "resumo": "A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.",
+    "link": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-houseboat-lbct/29nat-houseboat-lbct-mediumSquareAt3X.jpg",
+    "data": "2026-12-30T00:14:57.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
+    "resumo": "The president provided no evidence for his assertions that Cuba funded Black Lives Matter and demonstrations in Minnesota. But they reflected administration thinking that Cuba nurtures the American left.",
+    "link": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-blm-jwkl/29dc-cuba-blm-jwkl-mediumSquareAt3X.jpg",
+    "data": "2026-12-30T00:09:55.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+    "resumo": "Border residents weigh security concerns against family ties and livelihoods.",
+    "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-30T00:01:08.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "resumo": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-30T00:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Astronauts complete spacewalk to repair ISS cooling system",
+    "resumo": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-29T23:58:34.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Manchester City draw at Everton to stumble in Premier League title race",
+    "resumo": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+    "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-29T23:52:07.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+    "resumo": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+    "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-29T23:44:52.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "resumo": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+    "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-29T23:42:03.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+    "resumo": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+    "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-29T23:24:49.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "resumo": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;",
+    "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-29T23:24:45.000Z"
+  },
+  {
+    "categoria": "Ciência",
+    "fonte": "ScienceDaily",
+    "titulo": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+    "resumo": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+    "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+    "imagem": null,
+    "data": "2026-12-29T23:18:10.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Palestinian-American father held in Israel’s Ofer prison without charge",
+    "resumo": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+    "imagem": null,
+    "data": "2026-12-29T23:12:08.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </",
+    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
+    "imagem": null,
+    "data": "2026-12-29T23:05:00.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "Agência Brasil",
+    "titulo": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></p><stro",
+    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+    "imagem": null,
+    "data": "2026-12-29T22:58:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+    "resumo": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
+    "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg",
+    "data": "2026-12-29T22:49:36.000Z"
+  },
+  {
+    "categoria": "Tecnologia",
+    "fonte": "The Verge",
+    "titulo": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "resumo": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "data": "2026-12-29T22:44:41.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Father, daughter killed in Montreal park crash had only recently arrived in Canada",
+    "resumo": "A father and daughter who died after being hit by a vehicle while walking in a Montreal park on Monday have been identified as Tajikistani nationals.",
+    "link": "https://www.cbc.ca/news/canada/montreal/macdonald-park-crash-victims-tajikistan-9.7476724?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/8f342164-d9a5-4314-885a-281deef6931b,1798584202735/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "data": "2026-12-29T22:33:17.000Z"
   },
   {
     "categoria": "Canadá",
@@ -46,75 +424,39 @@
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Justiça suspende redução do horário de lojas em shoppings de Cuiabá e Várzea Grande",
-    "resumo": "Justiça suspende redução do horário de lojas em shoppings de Cuiabá e Várzea Grande Evelyn Leite A Justiça do Trabalho de Mato Grosso suspendeu, nesta terça-feira (29), as regras que reduziriam o horário de funcionamento das lojas de shopping centers de Cuiabá e Várzea Grande a partir de janeiro de 2027. Com a decisão, os estabelecimentos",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/29/justica-suspende-reducao-do-horario-de-lojas-em-shoppings-de-cuiaba-e-varzea-grande.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/b1cH9k2aHUuq80AUgpQWJAZ53Dk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/E/j4rbkCR86ZYbkYANhKQw/enem-4-.png",
-    "data": "2026-12-29T22:17:40.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "VÍDEOS: NE2 de terça-feira, 29 de dezembro de 2026",
-    "resumo": "Assista aos vídeos do telejornal com as notícias de Pernambuco.",
-    "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-terca-feira-29-de-dezembro-de-2026.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/sZYPhoG4O-EB037B7wmuVdwUW-c=/s01.video.glbimg.com/deo/vi/03/10/15371003",
-    "data": "2026-12-29T22:14:47.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Assista aos telejornais da TV Liberal",
-    "resumo": "Assista aos telejornais da TV Liberal g1 transmite os telejornais Jornal Liberal 1ª e 2ª Edição.",
-    "link": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+    "fonte": "Agência Brasil",
+    "titulo": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a>",
+    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
     "imagem": null,
-    "data": "2026-12-29T22:12:01.000Z"
+    "data": "2026-12-29T22:19:00.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Grupo é detido suspeito de pichar muro de cemitério com mensagem política em Sorocaba",
-    "resumo": "Grupo foi flagrado durante a madrugada desta terça-feira (29), pichando o muro do Cemitério da Saudade com mensagens de cunho político Reprodução/GCM Sorocaba Quatro pessoas foram detidas pela Guarda Civil Municipal (GCM) suspeitas de pichar o muro do Cemitério da Saudade, em Sorocaba (SP), na madrugada desta terça-feira (29). O grupo ten",
-    "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/29/grupo-e-detido-suspeito-de-pichar-muro-de-cemiterio-com-mensagem-politica-em-sorocaba.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/6hnE2Iy-mZbqk741yP5KHWpfHro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/d/7nqzaOTuCvFALyCQM5zw/texto-do-seu-paragrafo-2026-12-29t144625.859.png",
-    "data": "2026-12-29T22:11:55.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54p",
+    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+    "imagem": null,
+    "data": "2026-12-29T22:18:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
-    "resumo": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
-    "link": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/29/arts/29vid-shooting-timmerman-v/29vid-shooting-timmerman-v-mediumSquareAt3X.jpg",
-    "data": "2026-12-29T22:11:31.000Z"
+    "fonte": "NPR",
+    "titulo": "UN Condemns U.S. Strikes while Miami cheers",
+    "resumo": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington&apos;s actions.",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6094504",
+    "data": "2026-12-29T22:11:00.000Z"
   },
   {
     "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Siga o EPTV 2 Ribeirão e Franca",
-    "resumo": "Siga o EPTV 2 Ribeirão e Franca Acompanhe as notícias desta terça-feira (29).",
-    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/4nJ1rXm8Nk5tISd6_Cqg47RgRtY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/V/h/hFmDSxS6m7LBBPA0SAlg/still0418-00010.jpg",
-    "data": "2026-12-29T22:10:10.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Polícia apreende celulares escondidos em fundo falso de carro em Presidente Prudente",
-    "resumo": "Polícia apreende celulares escondidos em fundo falso de carro em Presidente Prudente Um homem foi detido pela Polícia Militar Rodoviária após ser abordado na Rodovia Assis Chateaubriand, em Presidente Prudente (SP), na madrugada desta terça-feira (29). Durante a vistoria no carro, os policiais encontraram produtos de origem estrangeira se",
-    "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/29/policia-apreende-celulares-escondidos-em-fundo-falso-de-carro-em-presidente-prudente.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/3HODWW_ShnIQylFWw19nyntJBX0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/4/1CAQlUQoqFMvrw23I78Q/14589804-2026-12-29t164116.640.png",
-    "data": "2026-12-29T22:09:50.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Assista ao JAP2 desta terça (29)",
-    "resumo": "Assista ao JAP2 desta terça (29) O g1 transmite ao vivo, diariamente, os telejornais Bom Dia Amapá (7h), JAP1 (11h45) e JAP2 (19h05).",
-    "link": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap2-desta-segunda-28.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ALQUezTXzllkjkiEY4O-SBlXHl8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/1/xFETf0Sh6f4uVHPAUIKQ/whatsapp-image-2026-05-09-at-19.07.01.jpeg",
-    "data": "2026-12-29T22:08:55.000Z"
+    "fonte": "Agência Brasil",
+    "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
+    "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+    "imagem": null,
+    "data": "2026-12-29T22:10:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -126,24 +468,6 @@
     "data": "2026-12-29T22:08:49.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Assista ao Boa Noite Espírito Santo",
-    "resumo": "Assista ao Boa Noite Espírito Santo As principais notícias do dia no Espírito Santo.",
-    "link": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/t6wDTJhkEZH4oGMdnsLLCTXWPgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/J/E/FWHo3WQAWAXmBOAgYPgA/boa-noite-es.png",
-    "data": "2026-12-29T22:07:44.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-    "resumo": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-    "data": "2026-12-29T22:06:58.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "The New York Times",
     "titulo": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
@@ -153,13 +477,22 @@
     "data": "2026-12-29T22:04:05.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "resumo": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-    "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T21:44:57.000Z"
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Texas Landowners push back against the Trump administration&apos;s border wall plans",
+    "resumo": "The Trump administration wants to build border wall through these landowners&apos; property in south Texas.",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4005x2670+0+0/resize/4005x2670!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2Ff3%2F032d1d5c4ff9b957685dd73a7ad4%2Fphoto-one.jpg",
+    "data": "2026-12-29T21:46:38.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "The last working day for Link, the hospital dog",
+    "resumo": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children&apos;s hospital in Missouri",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+    "imagem": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069964",
+    "data": "2026-12-29T21:46:35.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -169,15 +502,6 @@
     "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
     "data": "2026-12-29T21:41:24.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Hezbollah supporters block Beirut roads over push to disarm group",
-    "resumo": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T21:39:58.000Z"
   },
   {
     "categoria": "Brasil",
@@ -207,33 +531,6 @@
     "data": "2026-12-29T21:20:31.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Driver rescued alive after four days buried under snow in Kashmir",
-    "resumo": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T21:17:55.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "How the Rush to War in Iran Led to Deadly Consequences",
-    "resumo": "U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.",
-    "link": "https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html",
-    "imagem": null,
-    "data": "2026-12-29T21:10:15.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Why Trump Ordered Strikes on Cuba",
-    "resumo": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the st",
-    "link": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
-    "imagem": null,
-    "data": "2026-12-29T21:08:17.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Justiça determina que Sabesp normalize fornecimento de água em Taubaté",
@@ -243,58 +540,13 @@
     "data": "2026-12-29T21:07:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Over 5,700 people died trying to reach Spain this year, aid group says",
-    "resumo": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-    "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T21:06:31.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
-    "resumo": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
-    "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg",
-    "data": "2026-12-29T20:57:15.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Mayor of low-lying Placentia, N.L., calls for urgent start on new seawall to protect town",
+    "titulo": "Mayor of Placentia, N.L., calls for urgent start on new seawall that protects town",
     "resumo": "Mayor Jamie Neville says there is urgent need in the Town of Placentia for a solution to its seawall concern. He says the key piece of infrastructure, protecting the town from historically devastating floods, needs replacement and the town needs enhanced protection in the face of climate change and growing threat from high tides and storm",
     "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/placentia-sea-wall-9.7476626?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/90624ee8-5aeb-4b98-ac59-62ba34f6082d,1798574510349/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
     "data": "2026-12-29T20:46:24.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Why a white man is fighting to keep a Caribbean island Black",
-    "resumo": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T20:45:22.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Why has Trump attacked Cuba now?",
-    "resumo": "Western allies say the US strike violates international law.",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T20:42:46.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "resumo": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-    "data": "2026-12-29T20:40:58.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -361,60 +613,6 @@
   },
   {
     "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest",
-    "resumo": "Olivia Kim Quinn was killed by an off-duty federal officer on Dec. 11 after an encounter at a four-way intersection led her to tail him through the city’s streets.",
-    "link": "https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-sf-shooting-02-wpqg/29nat-sf-shooting-02-wpqg-mediumSquareAt3X.jpg",
-    "data": "2026-12-29T20:18:18.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-    "resumo": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
-    "link": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T20:10:37.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Vigilância Sanitária interdita casa de repouso que pegou fogo em SP",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a><",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilancia-sanitaria-interdita-casa-de-repouso-que-pegou-fogo-em-sp",
-    "imagem": null,
-    "data": "2026-12-29T20:09:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Sabesp é multada por prefeitura de Itanhaém após esgoto chegar à praia",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sabesp-e-multada-por-prefeitura-de-itanhaem-apos-esgoto-chegar-praia",
-    "imagem": null,
-    "data": "2026-12-29T20:03:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "‘Hands off Cuba’: Protests continue over US air strikes",
-    "resumo": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T20:01:36.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "MSF suspends South Sudan clinics after staff attacks",
-    "resumo": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
-    "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T20:01:23.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "8,000-year-old cave art under threat from mining boom in Turkey",
     "resumo": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers&apos; health — at risk",
@@ -425,7 +623,7 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Nurse dies following stabbing at Ottawa mental hospital, police say",
+    "titulo": "Nurse dies following stabbing at Ottawa mental health centre, police say",
     "resumo": "A woman has died following a stabbing at the Royal Ottawa Mental Health Centre on Tuesday afternoon, according to Ottawa Police.",
     "link": "https://www.cbc.ca/news/canada/ottawa/nurse-hospital-police-9.7476586?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/95abf78d-3445-4c16-b629-8fa308069c43,1798582449433/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C756%2C4032%2C2268%29%3B",
@@ -441,15 +639,6 @@
     "data": "2026-12-29T19:57:00.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Banco do Brasil confirma indicação de Rossano Maranhão à presidência",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a",
-    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
-    "imagem": null,
-    "data": "2026-12-29T19:56:00.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Adam Grogan, Maple Leaf Foods president and chief operating officer, has died unexpectedly",
@@ -459,42 +648,6 @@
     "data": "2026-12-29T19:52:50.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "El Niño deve enfraquecer no primeiro semestre e dar lugar à La Niña",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\">",
-    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/el-nino-deve-enfraquecer-no-primeiro-semestre-e-dar-lugar-la-nina",
-    "imagem": null,
-    "data": "2026-12-29T19:51:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "Agência Brasil",
-    "titulo": "Copacabana terá esquema especial de segurança com 3,5 mil policiais",
-    "resumo": "<p><p style=\"text-align:center;\"><a class=\"\" href=\"https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais\"> <img src=\"https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg\" alt=\"Logo Agência Brasil\" style=\"height: 54px;\"> </a></",
-    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/copacabana-tera-esquema-especial-de-seguranca-com-35-mil-policiais",
-    "imagem": null,
-    "data": "2026-12-29T19:21:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "UN Security Council members spar over US strike on Cuba, international law",
-    "resumo": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
-    "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T19:15:05.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Israel joining UNICEF board despite killing over 20,000 children",
-    "resumo": "The Israeli military remains on the UN blacklist for grave violations against children.",
-    "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T19:13:28.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Alemanha quebra recorde de exportações de armas em 2026",
@@ -502,15 +655,6 @@
     "link": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exportações-de-armas-em-2026/a-80316863?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2026-12-29T19:03:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "US envoy likens Cuba to Houthis at emergency UN meeting",
-    "resumo": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-    "imagem": null,
-    "data": "2026-12-29T18:52:52.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -538,15 +682,6 @@
     "link": "https://www.cbc.ca/news/canada/manitoba/churchill-house-fire-9.7476427?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/6b5c250f-98d6-4ab3-a6eb-3859d107b82b,1798565262339/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C764%2C3024%2C1701%29%3B",
     "data": "2026-12-29T18:02:39.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-    "resumo": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-    "data": "2026-12-29T17:54:00.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -776,38 +911,11 @@
   {
     "categoria": "Internacional",
     "fonte": "BBC News",
-    "titulo": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "resumo": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
-    "data": "2026-12-29T11:22:35.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-    "resumo": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4270x2847+0+0/resize/4270x2847!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F01%2F8896809b44e19dbfae40e16bf788%2Fap26363593997932.jpg",
-    "data": "2026-12-29T11:20:54.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
     "titulo": "Pope welcomes Chow Chow puppy Max to Vatican",
     "resumo": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
     "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
     "data": "2026-12-29T11:19:52.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "Anthropic removes Claude feature that silently scanned your devices",
-    "resumo": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native sy",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-29T11:11:29.000Z"
   },
   {
     "categoria": "Internacional",
@@ -819,42 +927,6 @@
     "data": "2026-12-29T10:58:00.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
-    "resumo": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
-    "link": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/25/multimedia/00nat-newsom-legacy-zqlw/00nat-newsom-legacy-zqlw-mediumSquareAt3X.jpg",
-    "data": "2026-12-29T10:00:28.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Red Cross deal renews scrutiny over Trump&apos;s presidential library foundation donations",
-    "resumo": "Trump&apos;s presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2668+0+0/resize/4000x2668!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F44%2F4ed70f9f4134a055942d498dafb4%2Fgettyimages-2310910368.jpg",
-    "data": "2026-12-29T10:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "In Memoriam 2026: The Musicians We Lost",
-    "resumo": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
-    "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-    "imagem": null,
-    "data": "2026-12-29T10:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "‘Miraculous’ artifact sheds light on story of early Acadians",
-    "resumo": "After it spent hundreds of years buried in the earth, archaeologists have found a piece of jewelry they believe belonged to one of the earliest French settlers in what is now Nova Scotia.",
-    "link": "https://www.cbc.ca/news/canada/nova-scotia/miraculous-artifact-discovered-at-historical-acadian-settlement-9.7467974?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/2fe5e8e3-c773-4203-9b17-1957601ccaf9,1797625803759/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
-    "data": "2026-12-29T10:00:00.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Tim Hortons gets fancier treatment in South Korea than Canada, part of a lavish makeover",
@@ -862,24 +934,6 @@
     "link": "https://www.cbc.ca/news/business/tim-hortons-south-korea-9.7464960?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/d88d1019-2ed7-47f0-b183-34e219f760b9,1798056384736/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C269%2C5163%2C2904%29%3B",
     "data": "2026-12-29T09:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "New Hamilton research adds to evidence of 'man flu' — that males have worse symptoms from viral infections",
-    "resumo": "A study out of McMaster University in Hamilton has found differences in how male and female mice respond to viruses, adding to growing evidence that men experience worse inflammation and symptoms from a variety of viruses.",
-    "link": "https://www.cbc.ca/news/canada/hamilton/man-flu-sex-differences-in-viral-infections-9.7464415?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/67a9281e-7f14-407e-bce0-85c969538971,1797526154977/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4179%2C2350%29%3B",
-    "data": "2026-12-29T09:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations",
-    "resumo": "Darrell Steinberg, a former lawmaker, was confirmed to the state Supreme Court on Monday. He may be a swing vote as the court considers Gov. Gavin Newsom’s request to commute all death sentences.",
-    "link": "https://www.nytimes.com/2026/12/28/us/darrell-steinberg-california-supreme-court.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-ca-steinberg-mbvf/28nat-ca-steinberg-mbvf-mediumSquareAt3X.jpg",
-    "data": "2026-12-29T02:35:39.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -898,15 +952,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
     "data": "2026-12-29T01:41:10.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "The Verge",
-    "titulo": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-    "resumo": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
-    "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "data": "2026-12-28T17:16:06.000Z"
   },
   {
     "categoria": "Ciência",
@@ -936,15 +981,6 @@
     "data": "2026-12-28T10:42:26.000Z"
   },
   {
-    "categoria": "Ciência",
-    "fonte": "ScienceDaily",
-    "titulo": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-    "resumo": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
-    "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-    "imagem": null,
-    "data": "2026-12-28T09:53:23.000Z"
-  },
-  {
     "categoria": "Economia",
     "fonte": "BBC Business",
     "titulo": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -972,24 +1008,6 @@
     "data": "2026-12-28T03:37:58.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Serbia's student-led movement declares victory in presidential election",
-    "resumo": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-    "data": "2026-12-28T03:10:33.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-    "resumo": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-    "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-    "data": "2026-12-28T01:13:42.000Z"
-  },
-  {
     "categoria": "Tecnologia",
     "fonte": "BBC Technology",
     "titulo": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -1006,15 +1024,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
     "data": "2026-12-27T19:16:26.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "resumo": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-    "data": "2026-12-27T17:51:10.000Z"
   },
   {
     "categoria": "Economia",
@@ -1080,15 +1089,6 @@
     "data": "2026-12-25T14:01:20.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
-    "titulo": "Demand for cash jumps in Canada after cyber-attack warning",
-    "resumo": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-    "data": "2026-12-24T19:16:27.000Z"
-  },
-  {
     "categoria": "Ciência",
     "fonte": "ScienceDaily",
     "titulo": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -1098,8 +1098,8 @@
     "data": "2026-12-24T17:40:53.000Z"
   },
   {
-    "categoria": "Economia",
-    "fonte": "BBC Business",
+    "categoria": "Tecnologia",
+    "fonte": "BBC Technology",
     "titulo": "Sale of Meta smart glasses banned in Netherlands",
     "resumo": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
@@ -1204,15 +1204,6 @@
     "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
     "imagem": null,
     "data": "2026-12-22T13:59:40.000Z"
-  },
-  {
-    "categoria": "Tecnologia",
-    "fonte": "BBC Technology",
-    "titulo": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-    "resumo": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-    "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-    "data": "2026-12-22T11:56:42.000Z"
   },
   {
     "categoria": "Ciência",
