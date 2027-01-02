@@ -1,30 +1,345 @@
 [
   {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Ex-negociador nuclear do Irã foi morto em ataques, diz mídia estatal iraniana",
+    "resumo": "A emissora estatal iraniana Press TV informou que Saeed Jalili, conselheiro sênior do líder supremo do Irã e ex-negociador nuclear, e sua família foram mortos em um ataque conjunto dos Estados Unidos e de Israel.",
+    "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ex-negociador-nuclear-do-ira-foi-morto-em-ataques-diz-midia-estatal-iraniana.ghtml",
+    "imagem": null,
+    "data": "2027-01-02T02:07:01.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+    "resumo": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+    "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+    "imagem": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
+    "data": "2027-01-02T01:40:57.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+    "resumo": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-02T01:30:16.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+    "resumo": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-02T01:29:08.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Exposição coletiva 'Confluência' pode ser visitada até segunda no Palácio das Águias, em Cabo Frio",
+    "resumo": "Paulo Jorge é um dos 12 artistas que participam da exposição 'Confluência', no Palácio das Águias Reprodução redes sociais Arte, diversidade e diferentes formas de expressão se encontram na exposição coletiva “Confluência”, que segue aberta à visitação até segunda-feira (4), no Palácio das Águias, em Cabo Frio. A mostra reúne trabalhos de",
+    "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2027/01/01/exposicao-coletiva-confluencia-pode-ser-visitada-ate-segunda-no-palacio-das-aguias-em-cabo-frio.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/VDdX06oizZ8PXFCteMmMw0r6QjY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/C/r/qi2ZX5Qie6rM3gMxkggA/whatsapp-image-2026-12-09-at-13.41.21.jpeg",
+    "data": "2027-01-02T01:26:07.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Newsom Asks California Supreme Court to Reconsider Death Row Decision",
+    "resumo": "Gov. Gavin Newsom asked the court to re-evaluate its rejection of mass commutations, and blamed the court’s decision on a procedural failure. He leaves office on Monday.",
+    "link": "https://www.nytimes.com/2027/01/01/us/newsom-death-row-letter-california.html",
+    "imagem": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-newsom-jkmg/01nat-newsom-jkmg-mediumSquareAt3X.jpg",
+    "data": "2027-01-02T01:21:49.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Condition of 1 of 2 orcas trapped near Prince Rupert, B.C., dips below critical recovery threshold: non-profit",
+    "resumo": "The condition of the younger of two northern resident orcas trapped near Prince Rupert, B.C., has deteriorated to a point from which few killer whales are known to recover, raising concerns about both animals' chances of survival.",
+    "link": "https://www.cbc.ca/news/canada/british-columbia/trapped-whale-prince-rupert-recovery-9.7479105?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/9c59ef71-52f1-4bc4-834d-698078184fec,1798851402022/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C87%2C1674%2C941%29%3B",
+    "data": "2027-01-02T01:20:35.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "resumo": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6911x4404+0+0/resize/6911x4404!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2F81%2F186434c048e39355b4508886944c%2Fgettyimages-2312518243.jpg",
+    "data": "2027-01-02T01:13:46.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Milhões de brasileiros celebram a chegada de 2027 com shows e queima de fogos",
+    "resumo": "Em todo o país, milhões de pessoas comemoraram a chegada de 2027. Um milhão e meio de pessoas se juntaram na Praia de Iracema, em Fortaleza. O espetáculo de fogos durou 11 minutos. \"Só agradecer a Deus e que seja um 2027 abençoado\", disse uma pessoa que participou da festa. Uma multidão também se espalhou pela orla de Salvador. Foram dez ",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/milhoes-de-brasileiros-celebram-a-chegada-de-2027-com-shows-e-queima-de-fogos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/ganruNnZHM0yvPYem6gdKmFQx40=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/H/l/7lJL8lSWaHvVfO8PgrNw/captura-de-tela-2027-01-01-220924.png",
+    "data": "2027-01-02T01:11:53.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "California hit by flash floods on New Year’s Day",
+    "resumo": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-02T01:07:09.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Réveillon em Copacabana reúne 2,6 milhões de pessoas com shows, fogos e espetáculo de drones",
+    "resumo": "No Rio de Janeiro, 2,6 milhões pessoas assistiram à queima de fogos na praia de Copacabana No Rio de Janeiro, 2,6 milhões de pessoas assistiram à queima de fogos em Copacabana na virada do ano. A essa altura de 2027, você já deve ter visto que o Réveillon de Copacabana foi mais uma vez de encher os olhos. Mas, observando detalhes, é possí",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-em-copacabana-reune-26-milhoes-de-pessoas-com-shows-fogos-e-espetaculo-de-drones.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/fzbBd0O6K8NH5xr4fZ5i5I1YmZQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/g/g/TjgOZJQ7u9Mb58fpAeYg/captura-de-tela-2027-01-01-220528.png",
+    "data": "2027-01-02T01:07:07.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Réveillon na Avenida Paulista tem 14 horas de shows e 16 minutos de queima de fogos",
+    "resumo": "São Paulo celebrou a chega do ano novo com 14 horas de shows A festa de Réveillon na Avenida Paulista, em São Paulo, teve 14 horas de shows. Quando a noite chegou, não havia mais espaço vazio na Avenida Paulista. Quase 3 quilômetros de desejos reunidos. \"Que Deus possa estar cuidando de nosso corpo, dos brasileiros, do nosso planeta, que ",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/reveillon-na-avenida-paulista-tem-14-horas-de-shows-e-16-minutos-de-queima-de-fogos.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/cFw8SUCCe5F-I10aM0FyiHpLm2Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/i/y/YBPwMUTByp4j4bwvaGOQ/captura-de-tela-2027-01-01-215838.png",
+    "data": "2027-01-02T01:00:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Uganda’s Mount Elgon families fight to keep their land",
+    "resumo": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+    "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-02T00:55:24.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
+    "resumo": "Papa condena culto ao poder no primeiro dia do ano No primeiro dia do ano, nesta sexta-feira (1º), o papa Leão XIV fez um pedido pela paz e condenou o culto ao poder. Nesta primeira missa do ano, data em que a Igreja Católica celebra, há 60 anos, o Dia Mundial da Paz, a força da diplomacia estava toda ali, diante do papa. Entre os present",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/papa-leao-xiv-apelo-paz-condena-culto-ao-poder.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/UzvZz8dKK8VAJHethd1-Jg1NH7o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/4/n/stXyxCQYCXs0Rc3kAB1Q/captura-de-tela-2027-01-01-215235.png",
+    "data": "2027-01-02T00:54:40.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO de sexta-feira, 1º de janeiro de 2027",
+    "resumo": "Veja os destaques desta edição.",
+    "link": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-de-sexta-feira-1-de-janeiro-de-2027.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/TEicTke0_UnpfgUBJhDgvSJWFQo=/s01.video.glbimg.com/deo/vi/75/79/15377975",
+    "data": "2027-01-02T00:54:33.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "VÍDEOS: Jornal do Acre 2ª edição desta sexta-feira, 1º de janeiro de 2027",
+    "resumo": "Site g1 AC transmite os telejornais ao vivo.",
+    "link": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-sexta-1-de-janeiro-de-2027.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/FVPQGBEuf8ok-Q1NMIGBjdzciZ0=/s01.video.glbimg.com/deo/vi/69/79/15377969",
+    "data": "2027-01-02T00:54:32.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+    "resumo": "Licença-paternidade de 10 dias começa a valer Começou a valer nesta sexta-feira (1º) a licença-paternidade de dez dias no Brasil. Enquanto muita gente celebrava a chegada de 2027, o ajudente de obra Jacyelton Sousa Araújo comemorava o nascimento de Oliver Luis, bem no momento em que entrava em vigor o direito a mais tempo com o bebê. 📱Fa",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/licenca-paternidade-passa-de-cinco-para-dez-dias-a-partir-desta-sexta.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/Nw7bb1FBIi2JUtUDV1120ooOKmg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/h/k/cxtPcrTR2NleTyHmObBA/captura-de-tela-2027-01-01-214600.png",
+    "data": "2027-01-02T00:50:54.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Pai e filho de 15 anos morrem afogados em barragem, em Quixeramobim",
+    "resumo": "Pai e filho de 15 anos morrem afogados em barragem, em Quixeramobim (CE) Divulgação Um homem de 60 anos e o filho dele, um adolescente de 15 anos, morreram afogados em uma barragem no distrito de Belém, zona rural do município de Quixeramobim, no sertão central do Ceará, nesta sexta-feira, 1º de janeiro. O jovem de 15 anos vivia em Fortal",
+    "link": "https://g1.globo.com/ce/ceara/noticia/2027/01/01/pai-e-filho-de-15-anos-morrem-afogados-quixeramobim.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/LiW8as6-xmt3Il1MmsyzMTZlD7A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/q/F/byBPPnQQOJXlBSSURm7A/pai-e-filho-quixeramobim-barragem.jpg",
+    "data": "2027-01-02T00:50:06.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Oito pessoas são atingidas por fogos durante festa de Ano-Novo em Barra do Garças (MT), diz prefeitura",
+    "resumo": "Fogos atingem público durante festa de Ano-Novo em cidade de MT Oito pessoas foram atingidas por fogos de artifício durante a festa de Ano-Novo no Porto do Baé, em Barra do Garças, a 516 km de Cuiabá, na noite desta quinta-feira (31), segundo a prefeitura. Todas as vítimas receberam atendimento na Unidade de Pronto Atendimento (UPA), e al",
+    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2027/01/01/oito-pessoas-sao-atingidas-por-fogos-durante-festa-de-ano-novo-em-barra-do-garcas-mt-diz-prefeitura.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/I8tSq3FBOdLi1JMPufBZuUTKD1U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/p/Z/u6S9QASIOf0bdgqqd9wg/enem-65-.png",
+    "data": "2027-01-02T00:45:05.000Z"
+  },
+  {
+    "categoria": "Brasil",
+    "fonte": "G1",
+    "titulo": "Entra em vigor lei do Reino Unido que proíbe venda de cigarros a nascidos a partir de 2009",
+    "resumo": "Reino Unido implementa uma das leis mais rigorosas do mundo contra tabagismo No Reino Unido, entrou em vigor nesta sexta-feira (1º) uma das leis mais rigorosas do mundo contra o tabagismo. O objetivo é criar uma geração sem tabaco. Qualquer pessoa que tenha nascido a partir de 1º de janeiro de 2009 está proibida para sempre de comprar cig",
+    "link": "https://g1.globo.com/jornal-nacional/noticia/2027/01/01/lei-reino-unido-proibe-venda-cigarros-nascidos-a-partir-de-2009.ghtml",
+    "imagem": "https://s2-g1.glbimg.com/C3uMTJfMwCsCTffb0T5afO6GTlo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/R/8/od5ooNQrSbAND5BQb8Dg/captura-de-tela-2027-01-01-214051.png",
+    "data": "2027-01-02T00:44:05.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "Tehran fires retaliatory strikes after U.S., Israel renew attacks against Iran",
+    "resumo": "",
+    "link": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/ce2b66e9-8bf3-4b8b-9d9e-5e785bfad3f3,1798850746547/full/max/0/default.jpg?im=Crop%2Crect%3D%28648%2C442%2C4333%2C2437%29%3B",
+    "data": "2027-01-02T00:25:55.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Explosions reported in Tel Aviv and Jerusalem",
+    "resumo": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-02T00:24:43.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "EUA e Israel voltam a atacar o Irã",
+    "resumo": "Explosões são registradas no Irã, incluindo a capital, Teerã. Novos ataques miram liderança do regime e instalações nucleares e militares. Iranianos disparam mísseis contra Israel.",
+    "link": "https://www.dw.com/pt-br/eua-e-israel-voltam-a-atacar-o-irã/live-80333582?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2027-01-02T00:02:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+    "resumo": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+    "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-02T00:00:00.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "NPR",
+    "titulo": "The U.S. and Israel have launched new strikes against Iran",
+    "resumo": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2F15%2F50d90a3045339407b82cdbd086ec%2Fap27001471451475.jpg",
+    "data": "2027-01-01T23:48:46.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "resumo": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+    "data": "2027-01-01T23:42:46.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Trump says US and Israel have resumed strikes on Iran",
+    "resumo": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-01T23:42:40.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "O que há na Montanha Pickaxe, o bunker secreto do Irã?",
+    "resumo": "Complexo subterrâneo próximo a Natanz volta ao foco após novos ataques dos EUA e Israel. Sem acesso da AIEA, instalação cercada de sigilo alimenta especulações sobre o programa nuclear iraniano.",
+    "link": "https://www.dw.com/pt-br/o-que-há-na-montanha-pickaxe-o-bunker-secreto-do-irã/a-78105976?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2027-01-01T23:42:00.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "resumo": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+    "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-01T23:37:25.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+    "resumo": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+    "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-01T23:32:57.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Iran fires missiles after new joint US-Israeli attack",
+    "resumo": "US President Donald Trump says &#039;the long wait is over&#039; as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+    "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-01T23:14:56.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+    "resumo": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+    "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+    "imagem": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
+    "data": "2027-01-01T23:11:16.000Z"
+  },
+  {
+    "categoria": "Estados Unidos",
+    "fonte": "The New York Times",
+    "titulo": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind",
+    "resumo": "The outpost at Guantánamo Bay, on the extreme opposite end of the island from Havana, still exists in a bubble, with an undisclosed number of military reinforcements.",
+    "link": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
+    "imagem": "https://static01.nyt.com/images/2027/01/01/multimedia/01dc-gitmo-vmjt/01dc-gitmo-vmjt-mediumSquareAt3X.jpg",
+    "data": "2027-01-01T23:04:55.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "UK migrant crossings fall to lowest level in six years in 2026",
+    "resumo": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+    "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-01T22:52:42.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "Al Jazeera",
+    "titulo": "Did Iran supply Cuba with drones? What we know about US claims",
+    "resumo": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+    "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+    "imagem": null,
+    "data": "2027-01-01T22:32:50.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "BBC News",
+    "titulo": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "resumo": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "data": "2027-01-01T22:20:53.000Z"
+  },
+  {
+    "categoria": "Internacional",
+    "fonte": "DW Brasil",
+    "titulo": "Grécia é o 1° país da UE a proibir redes sociais a menores de 15 anos",
+    "resumo": "Medida visa combater o bullying online e o vício em redes sociais. Plataformas devem garantir o cumprimento das restrições, sob pena de multas e outras sanções.",
+    "link": "https://www.dw.com/pt-br/grécia-é-o-1°-país-da-ue-a-proibir-redes-sociais-a-menores-de-15-anos/a-80333186?maca=bra-rss-br-all-1030-rdf",
+    "imagem": null,
+    "data": "2027-01-01T22:15:00.000Z"
+  },
+  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
     "resumo": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
-    "data": "2027-01-01T21:44:49.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Jovem de 21 anos morre após colisão entre moto e caminhão em ramal no Acre",
-    "resumo": "Motociclista Lucas Filgueira da Cruz, de 21 anos, morreu nesta quinta-feira (31) Reprodução O motociclista Lucas Filgueira da Cruz, de 21 anos, morreu após uma colisão frontal entre a moto que conduzia e um caminhão na tarde dessa quinta-feira (31), no ramal do Belo Monte, na Comunidade Paraná Pentecoste, zona rural de Mâncio Lima, interi",
-    "link": "https://g1.globo.com/ac/acre/noticia/2027/01/01/jovem-de-21-anos-morre-apos-colisao-entre-moto-e-caminhao-em-ramal-no-acre.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/ENLXAO4Di01iaaeSrlg-ZGWcsxk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/6/F/JcFXTETdWwGG1pmN7RWQ/nao-apagar-montagem-estadual-2027-01-01t162100.022.jpg",
-    "data": "2027-01-01T21:36:44.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
-    "resumo": "Trump's opposition takes control of House and Senate next week. But some of his Canadian trade war's most punishing measures may be out of their legislative reach.",
-    "link": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/de3be40d-5b4b-459f-baf0-343151663291,1798836691336/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C5035%2C2832%29%3B",
-    "data": "2027-01-01T21:35:00.000Z"
+    "data": "2027-01-01T21:48:47.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -36,33 +351,6 @@
     "data": "2027-01-01T21:32:59.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Imagens mostram fogos de artifício explodindo em direção ao público em Réveillon no Paraná: 'Parecia cena de guerra'",
-    "resumo": "Imagens mostram fogos de artíficio explodindo em direção ao público em Réveillon no Paraná Nilson Nogueira começou a gravar a queima de fogos de artíficio em Toledo, no Oeste do Paraná, para guardar uma recordação da festa de Réveillon na noite de quinta-feira (31). Com 10 minutos de gravação, um artefato explosivo voou em direção a ele e",
-    "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2027/01/01/imagens-mostram-fogos-de-artificio-explodindo-em-direcao-ao-publico-em-reveillon-no-parana-parecia-cena-de-guerra.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/JkP9AcTCFSYkc0SuN4KFtPnOYdc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/R/t/WpYVirSwuStn8fuVIiQg/colagem-1798838571893.jpg",
-    "data": "2027-01-01T21:30:28.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Praia do Atalaia amanhece coberta de lixo após festas de Réveillon em Salinas",
-    "resumo": "Lixo toma conta da Praia do Atalaia após Réveillon O primeiro dia do ano começou com um cenário de degradação ambiental em Salinópolis, no nordeste do Pará. A Praia do Atalaia, um dos destinos mais procurados do estado, amanheceu nesta sexta-feira (1º) tomada por uma grande quantidade de lixo deixada por banhistas e frequentadores após as",
-    "link": "https://g1.globo.com/pa/para/noticia/2027/01/01/praia-do-atalaia-amanhece-coberta-de-lixo-apos-festas-de-reveillon-em-salinas.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/y2CQia4M_IheqoaS7ioT0En9Veg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/7/7/plBZ6LT46IdzMTjqhAAA/lixo-salinas.png",
-    "data": "2027-01-01T21:29:30.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "French police investigate new year explosion that injured dozens",
-    "resumo": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T21:27:54.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
@@ -70,78 +358,6 @@
     "link": "https://www.dw.com/pt-br/colômbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2027-01-01T21:27:00.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Câmaras de Cuiabá e Várzea Grande empossaram Mesas Diretoras no 1º dia do ano",
-    "resumo": "Integrantes das Mesas Diretoras das Câmaras de Cuiabá (acima) e de Várzea Grande (abaixo) tomaram posse nesta sexta-feira (1º) Reprodução As Câmaras Municipais de Cuiabá e Várzea Grande empossaram, nesta sexta-feira (1º), os integrantes das Mesas Diretoras que vão conduzir os trabalhos dos Legislativos pelos próximos dois anos. Na capital",
-    "link": "https://g1.globo.com/mt/mato-grosso/noticia/2027/01/01/camaras-de-cuiaba-e-varzea-grande-empossaram-mesas-diretoras-no-1o-dia-do-ano.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/pSVr2R0q4s8zRuZLTeAnBRYskig=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/0/YAcA0pQTm9yJ64BcL8aA/enem-64-.png",
-    "data": "2027-01-01T21:26:27.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "MPF cobra investigação sobre possível despejo de esgoto no mar em João Pessoa",
-    "resumo": "MPF cobra investigação sobre possível despejo de esgoto no mar em João Pessoa Reprodução/Instagram/@movimentoesgotei O Ministério Público Federal (MPF) solicitou à Superintendência de Administração do Meio Ambiente (Sudema), nesta sexta-feira (1º), a abertura de uma investigação sobre um possível derramamento de esgoto no mar de João Pess",
-    "link": "https://g1.globo.com/pb/paraiba/noticia/2027/01/01/mpf-cobra-investigacao-sobre-possivel-despejo-de-esgoto-no-mar-em-joao-pessoa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/bnUg9uYVPW-NwkQ2OfouTP3cpU4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/b/x/6BMCjJQZASIEFGYd6laQ/esgoto-mar-manaira.png",
-    "data": "2027-01-01T21:22:02.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Jovem morre afogado após ingerir bebida alcoólica em confraternização e tentar atravessar represa em Jundiaí",
-    "resumo": "Jovem de 19 anos morre afogado após ingerir bebida alcoólica em confraternização e tentar atravessar represa em Jundiaí (SP) Google Maps/Reprodução Um jovem de 19 anos morreu afogado na madrugada desta sexta-feira (1º), em Jundiaí (SP), após ingerir bebida alcoólica em uma confraternização e tentar atravessar uma represa de aproximadament",
-    "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2027/01/01/jovem-morre-afogado-apos-ingerir-bebida-alcoolica-em-confraternizacao-e-tentar-atravessar-represa-em-jundiai.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/W_-fB_076iZlMMW29bvgJrfJuHs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/P/r/VT2ChYQ6WawDbbIiyVfw/lago.jpg",
-    "data": "2027-01-01T21:19:44.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Primeiro bebê do ano nascido em Porto Velho é uma menina",
-    "resumo": "Maria Esther, primeira bebê de Porto Velho Acervo Pessoal Maiane O primeiro bebê de 2027 em Porto Velho nasceu às 5h07 desta sexta-feira (1º). Maria Esther veio ao mundo na Maternidade do Hospital de Base Dr. Ary Pinheiro (HB), pesando 3,555 quilos e medindo 50 centímetros. Ao g1, a mãe da menina, Maiane Oliveira, contou que a filha nasce",
-    "link": "https://g1.globo.com/ro/rondonia/noticia/2027/01/01/primeiro-bebe-do-ano-nascido-em-porto-velho-e-um-menina.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/n-SHUrgrvq-4N6HBqUF56iIqFBY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/x/t/3iA0ucQOmgJJxZw55tIg/whatsapp-image-2027-01-01-at-16.30.48.jpeg",
-    "data": "2027-01-01T21:18:06.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Mulher é morta a pauladas na véspera do Ano Novo; irmão é suspeito",
-    "resumo": "Homem é suspeito de matar irmã em Novo Oriente Uma mulher de 36 anos teria sido morta a pauladas pelo próprio irmão na última quinta-feira (31), véspera de Ano Novo. O crime aconteceu no distrito de Batista, zona rural do município de Novo Oriente, na divisa com o Piauí. Conforme apuração da TV Verdes Mares, a mulher e o irmão teriam disc",
-    "link": "https://g1.globo.com/ce/ceara/noticia/2027/01/01/mulher-morta-novo-oriente-vespera-ano-novo.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/zGw7lvH1xhnXtLf-qVhrpEBfHA8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/S/4/5TLOLIQLOl0knAid5UwA/mulher-morta-novo-oriente.jpg",
-    "data": "2027-01-01T21:16:10.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "EUA se preparam para novos ataques a Cuba, diz jornal",
-    "resumo": "Soldados e veículos militares posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha. A informação foi revelada nesta sexta-feira (1º) pelo jornal \"Wall Street Journal\"",
-    "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/tEIdO68Etfobkf6P0K-XnB90SFE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/7/D/XeuAIbRJqr0l3FHmIS8w/design-sem-nome-2026-12-31t133318.016.jpg",
-    "data": "2027-01-01T21:15:53.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Estação Verão Show começa nesta sexta-feira em Praia Grande; veja a programação completa",
-    "resumo": "Ana Castela estará na segunda noite do Estação Verão Show PG. Divulgação/Prefeitura de Praia Grande A 10ª edição do Estação Verão Show começa nesta sexta-feira (1º), em Praia Grande, no litoral de São Paulo. O evento será realizado até 30 de janeiro, com dez noites de apresentações musicais às sextas-feiras e aos sábados, no Kartódromo Mu",
-    "link": "https://g1.globo.com/sp/santos-regiao/o-que-fazer-em-santos/noticia/2027/01/01/estacao-verao-show-comeca-nesta-sexta-feira-em-praia-grande-veja-a-programacao-completa.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/lMdLzwBC_LlRnDa7i7VLdACrvYY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/A/Q/xTWUd4TwCEfj66rAzfAA/estacao-verao-show-paralamasdosucesso-fotofredcasagrande-04-01-20-14-scaled.jpg",
-    "data": "2027-01-01T21:11:22.000Z"
-  },
-  {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Praia Norte e Barrolândia definem candidatos para eleições suplementares no TO",
-    "resumo": "TRE define data das eleições suplementares de Praia Norte e Barrolândia Os eleitores de Praia Norte e Barrolândia devem retornar às urnas para escolher novos prefeitos e vice-prefeitos. As eleições suplementares devem ser realizadas no dia 14 de fevereiro de 2027. Os candidatos que se elegerem assumem o mandato até 2029. As novas eleições",
-    "link": "https://g1.globo.com/to/tocantins/noticia/2027/01/01/praia-norte-e-barrolandia-definem-candidatos-para-eleicoes-suplementares-no-to.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/mj3TOC1uFrLXZ3D3ZyqtPaL-KyE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/H/76UpjtSkujrdKPo2yudQ/foto-e-montagem-vertical-4-.png",
-    "data": "2027-01-01T21:09:05.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -153,15 +369,6 @@
     "data": "2027-01-01T21:08:31.000Z"
   },
   {
-    "categoria": "Brasil",
-    "fonte": "G1",
-    "titulo": "Dr. Furlan afirma que Amapá 'está na UTI' e anuncia ação judicial por relatórios da transição",
-    "resumo": "Dr Furlan afirma que houve falta de informações durante período de transição de governo O governador eleito do Amapá, Dr. Furlan (PSD), realizou uma coletiva de imprensa nesta sexta-feira (1º) para apresentar o balanço da transição de governo. Segundo ele, a situação financeira do estado exigirá medidas de austeridade fiscal, redução da m",
-    "link": "https://g1.globo.com/ap/amapa/noticia/2027/01/01/dr-furlan-afirma-que-amapa-esta-na-uti-e-anuncia-acao-judicial-por-relatorios-da-transicao.ghtml",
-    "imagem": "https://s2-g1.glbimg.com/K4iTzR4k5tqsvRpBp2VaBlzX_QM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/B/U/muXpmERIOuY1XXACPGMg/aleixo-g1-3-.jpg",
-    "data": "2027-01-01T21:08:09.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "DW Brasil",
     "titulo": "Medo de novos ataques dos EUA ainda paira sobre Havana",
@@ -169,33 +376,6 @@
     "link": "https://www.dw.com/pt-br/medo-de-novos-ataques-dos-eua-ainda-paira-sobre-havana/a-80332974?maca=bra-rss-br-all-1030-rdf",
     "imagem": null,
     "data": "2027-01-01T21:03:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-    "resumo": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
-    "data": "2027-01-01T20:52:08.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Goma residents cling to hope for 2027 amid persistent insecurity",
-    "resumo": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T20:41:10.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Cuba mostra drones após ataque dos EUA e nega ameaça",
-    "resumo": "Autoridades cubanas abrem instalação militar bombardeada à imprensa e afirmam que drones têm apenas função defensiva. Inteligência americana aponta expansão do arsenal, mas não menciona ameaça imediata aos EUA.",
-    "link": "https://www.dw.com/pt-br/cuba-mostra-drones-após-ataque-dos-eua-e-nega-ameaça/a-80333119?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2027-01-01T20:41:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -234,15 +414,6 @@
     "data": "2027-01-01T20:20:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-    "resumo": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
-    "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T20:18:34.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
@@ -250,33 +421,6 @@
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america",
     "imagem": null,
     "data": "2027-01-01T20:13:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "BBC News",
-    "titulo": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-    "resumo": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-    "data": "2027-01-01T20:09:27.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Thousands take part in Dutch new year dive into sea",
-    "resumo": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T20:00:43.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-    "resumo": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-    "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T19:59:05.000Z"
   },
   {
     "categoria": "Brasil",
@@ -293,7 +437,7 @@
     "titulo": "Kiefer Sutherland charged with 3 misdemeanours in assault case involving ride-share driver",
     "resumo": "A Los Angeles prosecutor has charged Canadian actor Kiefer Sutherland with three misdemeanour offences, one each for criminal threats, battery and assault likely to produce great bodily injury, related to an alleged incident dating back to January 2026.",
     "link": "https://www.cbc.ca/news/entertainment/kiefer-sutherland-assault-charges-9.7478999?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/f04c4c23-21e0-4ac6-aed0-df2ac5637436,1798832984887/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C275%2C5314%2C2989%29%3B",
+    "imagem": "https://i.cbc.ca/ais/f04c4c23-21e0-4ac6-aed0-df2ac5637436,1798842586991/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C275%2C5314%2C2989%29%3B",
     "data": "2027-01-01T19:58:27.000Z"
   },
   {
@@ -324,15 +468,6 @@
     "data": "2027-01-01T19:40:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-    "resumo": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T19:23:44.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Paulista reúne milhares com queima de fogos de 16 minutos",
@@ -351,15 +486,6 @@
     "data": "2027-01-01T19:17:13.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Venezuelan opposition leader Machado calls for protests demanding elections",
-    "resumo": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
-    "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T19:15:02.000Z"
-  },
-  {
     "categoria": "Brasil",
     "fonte": "Agência Brasil",
     "titulo": "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha",
@@ -375,7 +501,7 @@
     "resumo": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
     "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
     "imagem": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
-    "data": "2027-01-01T18:46:27.000Z"
+    "data": "2027-01-01T18:46:28.000Z"
   },
   {
     "categoria": "Canadá",
@@ -387,15 +513,6 @@
     "data": "2027-01-01T18:40:33.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "What might happen if the global cost of living crisis continues?",
-    "resumo": "Governments grapple with domestic impact of international crises.",
-    "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T18:37:02.000Z"
-  },
-  {
     "categoria": "Canadá",
     "fonte": "CBC News",
     "titulo": "Manitoba family gets purrfect Christmas present as cat missing for nearly 3 years returns home for holidays",
@@ -403,15 +520,6 @@
     "link": "https://www.cbc.ca/news/canada/manitoba/missing-cat-la-broquerie-9.7478933?cmp=rss",
     "imagem": "https://i.cbc.ca/ais/48ed173a-95d3-4958-8297-c0b803171103,1798824309634/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C7%2C639%2C359%29%3B",
     "data": "2027-01-01T18:30:46.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-    "resumo": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-    "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T18:19:04.000Z"
   },
   {
     "categoria": "Estados Unidos",
@@ -447,7 +555,7 @@
     "resumo": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
     "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
     "imagem": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg",
-    "data": "2027-01-01T18:15:09.000Z"
+    "data": "2027-01-01T18:15:10.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -460,21 +568,21 @@
   },
   {
     "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Cuba relying on China to develop drones, US intel assessment claims",
-    "resumo": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-    "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T17:42:13.000Z"
-  },
-  {
-    "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
     "resumo": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
     "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
     "data": "2027-01-01T17:37:50.000Z"
+  },
+  {
+    "categoria": "Canadá",
+    "fonte": "CBC News",
+    "titulo": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
+    "resumo": "Minister for Canada-U.S. Trade Dominic LeBlanc made the remarks in an interview with CBC Power & Politics host David Cochrane, following U.S. President Donald Trump's announcement that he intends to raise tariffs on Canadian passenger vehicles from 25 to 35 per cent at an undetermined date and extend that charge to auto parts, further esc",
+    "link": "https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/06123057-15a6-4b73-becf-f524d26528cf,1798819383282/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C589%2C5655%2C3180%29%3B",
+    "data": "2027-01-01T17:37:31.000Z"
   },
   {
     "categoria": "Brasil",
@@ -484,15 +592,6 @@
     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/jogador-brasileiro-morre-na-africa-do-sul-apos-acidente-em-treino",
     "imagem": null,
     "data": "2027-01-01T17:37:00.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-    "resumo": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-    "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T17:33:51.000Z"
   },
   {
     "categoria": "Internacional",
@@ -524,20 +623,11 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "Zebra on the loose in Hamilton, public should keep distance: police",
-    "resumo": "A zebra escaped from a horse facility on Thursday and is at large in rural Flamborough, Hamilton police said Friday.",
+    "titulo": "Baby zebra on the loose near Hamilton has been found, police say",
+    "resumo": "A four-month-old zebra that was on the loose in the Hamilton area for nearly a full day has now been safely tracked down, local police say.",
     "link": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/1.3416063,1453499387000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C29%2C817%2C459%29%3B",
+    "imagem": "https://i.cbc.ca/ais/220fc323-8b96-4d42-bf8c-1f2904cad3e4,1798840916162/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C1002%2C1034%2C581%29%3B",
     "data": "2027-01-01T17:22:40.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-    "resumo": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
-    "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X-v2.jpg",
-    "data": "2027-01-01T17:19:46.000Z"
   },
   {
     "categoria": "Internacional",
@@ -547,15 +637,6 @@
     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
     "data": "2027-01-01T17:12:38.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "Al Jazeera",
-    "titulo": "New Year floods and landslides hit Indonesia",
-    "resumo": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-    "imagem": null,
-    "data": "2027-01-01T17:11:11.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -619,15 +700,6 @@
     "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
     "imagem": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "data": "2027-01-01T14:00:00.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-    "resumo": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
-    "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-    "imagem": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
-    "data": "2027-01-01T13:48:22.000Z"
   },
   {
     "categoria": "Internacional",
@@ -711,15 +783,6 @@
     "data": "2027-01-01T12:16:00.000Z"
   },
   {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Ucrânia e Rússia trocam acusações de violações de trégua",
-    "resumo": "Ataques russos mataram pelo menos seis civis e deixaram outros 15 feridos desde o início da trégua de Ano-Novo, segundo o Estado-Maior das Forças Armadas da Ucrânia. Moscou acusa Kiev de lançar ataques com drones.",
-    "link": "https://www.dw.com/pt-br/ucrânia-e-rússia-trocam-acusações-de-violações-de-trégua/a-80331035?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2027-01-01T11:59:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "Pope urges peace and salvation for world dominated by &apos;worship of power&apos;",
@@ -736,15 +799,6 @@
     "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
     "data": "2027-01-01T11:47:07.000Z"
-  },
-  {
-    "categoria": "Internacional",
-    "fonte": "DW Brasil",
-    "titulo": "Alemanha: réveillon tem mais de 400 prisões e 2 mortos por fogos",
-    "resumo": "Noite de Ano-Novo foi mais uma vez marcada por fogos lançados contra pedestres e equipes de emergência, incêndios e feridos por artefatos pirotécnicos.",
-    "link": "https://www.dw.com/pt-br/alemanha-réveillon-tem-mais-de-400-prisões-e-2-mortos-por-fogos/a-80330778?maca=bra-rss-br-all-1030-rdf",
-    "imagem": null,
-    "data": "2027-01-01T11:34:00.000Z"
   },
   {
     "categoria": "Economia",
@@ -810,24 +864,6 @@
     "data": "2027-01-01T09:01:15.000Z"
   },
   {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Why Trump can't use the Venezuela model for regime change in Cuba",
-    "resumo": "U.S. President Donald Trump will face significant obstacles if he believes he can impose a new U.S.-friendly regime on to Cuba in much the same way he installed new leadership in Venezuela, some experts warn.",
-    "link": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/fe802206-97dd-46cd-b560-cfee88e858df,1798727706482/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C134%2C2570%2C1445%29%3B",
-    "data": "2027-01-01T09:00:00.000Z"
-  },
-  {
-    "categoria": "Canadá",
-    "fonte": "CBC News",
-    "titulo": "Going method: Stars dazzle by dressing the part on the red carpet",
-    "resumo": "Method dressing for movie premieres, where stars channel a film's vibes or themes in their outfits, was everywhere this past year. Here's a peek of some standout moments.",
-    "link": "https://www.cbc.ca/news/entertainment/2026-method-fashion-9.7461517?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/060d1fab-e41b-485b-8555-a23bcdbd2ec8,1797545261564/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C299%2C3728%2C2097%29%3B",
-    "data": "2027-01-01T09:00:00.000Z"
-  },
-  {
     "categoria": "Estados Unidos",
     "fonte": "NPR",
     "titulo": "California high court rejects governor&apos;s request to commute hundreds of death row sentences",
@@ -835,15 +871,6 @@
     "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
     "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/4877x3251!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
     "data": "2027-01-01T05:22:10.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "The year ahead: What the world can expect in 2027",
-    "resumo": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what&apos;s next for the world?",
-    "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg",
-    "data": "2027-01-01T05:00:00.000Z"
   },
   {
     "categoria": "Internacional",
@@ -855,24 +882,6 @@
     "data": "2027-01-01T04:10:27.000Z"
   },
   {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
-    "resumo": "A House Ethics Committee report said she had charged a special housing fund an extra $11,000 for expenses on a Washington townhouse she owned with her fiancé at the time.",
-    "link": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
-    "imagem": "https://static01.nyt.com/images/2026/03/25/multimedia/31xp-mace/31xp-mace-mediumSquareAt3X.jpg",
-    "data": "2027-01-01T02:28:27.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "The New York Times",
-    "titulo": "Newsom Opts California Into Trump’s Federal School Choice Program",
-    "resumo": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
-    "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
-    "imagem": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
-    "data": "2027-01-01T01:16:36.000Z"
-  },
-  {
     "categoria": "Internacional",
     "fonte": "BBC News",
     "titulo": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
@@ -880,15 +889,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
     "data": "2027-01-01T01:08:55.000Z"
-  },
-  {
-    "categoria": "Estados Unidos",
-    "fonte": "NPR",
-    "titulo": "Federal panel approves Trump&apos;s D.C. golf course plans and advances other pet projects",
-    "resumo": "A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year&apos;s Eve session. But some of the controversial projects are still blocked by a judge.",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-    "imagem": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg",
-    "data": "2026-12-31T23:16:36.000Z"
   },
   {
     "categoria": "Tecnologia",
@@ -1190,10 +1190,10 @@
   {
     "categoria": "Canadá",
     "fonte": "CBC News",
-    "titulo": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
+    "titulo": "Counting on Democrats to save Canada from Trump's tariffs? One trade lawyer calls it 'pure fantasy'",
     "resumo": "",
-    "link": "https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911?cmp=rss",
-    "imagem": "https://i.cbc.ca/ais/0af385f9-a9ff-42dc-999a-e7351d01c662,1798821349075/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+    "link": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss",
+    "imagem": "https://i.cbc.ca/ais/de3be40d-5b4b-459f-baf0-343151663291,1798836691336/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C262%2C5035%2C2832%29%3B",
     "data": "2025-10-10T10:26:20.000Z"
   }
 ]
